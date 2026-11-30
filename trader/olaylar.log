@@ -40,3 +40,4 @@
 {"symbol": "IVZ", "event": "stop", "level": 29.265, "time": "30.11 18:35", "entry": 29.45, "stop": 29.265, "target": 29.82}
 {"symbol": "KSS", "event": "stop", "level": 28.27, "time": "30.11 18:35", "entry": 28.73, "stop": 28.27, "target": 29.65}
 {"symbol": "SBS", "event": "stop", "level": 5.385, "time": "30.11 19:00", "entry": 5.41, "stop": 5.385, "target": 5.46}
+{"symbol": "SYM", "event": "stop", "level": 39.245, "time": "30.11 19:25", "entry": 39.79, "stop": 39.245, "target": 40.88}
