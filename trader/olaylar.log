@@ -34,3 +34,9 @@
 {"symbol": "XRP-USD", "event": "stop", "level": 0.92343, "time": "30.11 02:05", "entry": 0.9477, "stop": 0.92343, "target": 0.99624}
 {"symbol": "BTC-USD", "event": "stop", "level": 59027.37, "time": "30.11 02:05", "entry": 60390.28, "stop": 59027.37, "target": 63116.11}
 {"symbol": "BNB-USD", "event": "stop", "level": 546.129, "time": "30.11 02:05", "entry": 557.85, "stop": 546.129, "target": 581.292}
+{"symbol": "BB", "event": "target", "level": 9.45, "time": "30.11 18:55", "entry": 9.22, "stop": 9.105, "target": 9.45}
+{"symbol": "DOC", "event": "stop", "level": 20.87, "time": "30.11 18:35", "entry": 20.94, "stop": 20.87, "target": 21.08}
+{"symbol": "HONA", "event": "stop", "level": 168.02, "time": "30.11 18:35", "entry": 169.98, "stop": 168.02, "target": 173.9}
+{"symbol": "IVZ", "event": "stop", "level": 29.265, "time": "30.11 18:35", "entry": 29.45, "stop": 29.265, "target": 29.82}
+{"symbol": "KSS", "event": "stop", "level": 28.27, "time": "30.11 18:35", "entry": 28.73, "stop": 28.27, "target": 29.65}
+{"symbol": "SBS", "event": "stop", "level": 5.385, "time": "30.11 19:00", "entry": 5.41, "stop": 5.385, "target": 5.46}
