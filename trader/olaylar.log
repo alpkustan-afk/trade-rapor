@@ -58,3 +58,4 @@
 {"symbol": "ERAS", "event": "stop", "level": 17.1, "time": "30.11 23:25", "entry": 17.4, "stop": 17.1, "target": 18.0}
 {"symbol": "NWG", "event": "target", "level": 15.59, "time": "30.11 23:25", "entry": 15.53, "stop": 15.5, "target": 15.59}
 {"symbol": "WPM", "event": "stop", "level": 129.1, "time": "30.11 23:30", "entry": 130.48, "stop": 129.1, "target": 133.24}
+{"symbol": "DOGE-USD", "event": "triggered", "level": 0.05903, "time": "01.12 01:15", "entry": 0.05903, "stop": 0.05731, "target": 0.06246}
