@@ -47,3 +47,7 @@
 {"symbol": "SBS", "event": "stop", "level": 5.385, "time": "30.11 20:15", "entry": 5.41, "stop": 5.385, "target": 5.46}
 {"symbol": "ERAS", "event": "stop", "level": 17.1, "time": "30.11 20:15", "entry": 17.4, "stop": 17.1, "target": 18.0}
 {"symbol": "VERA", "event": "stop", "level": 34.53, "time": "30.11 20:15", "entry": 34.98, "stop": 34.53, "target": 35.88}
+{"symbol": "HONA", "event": "stop", "level": 168.02, "time": "30.11 21:50", "entry": 169.98, "stop": 168.02, "target": 173.9}
+{"symbol": "ERAS", "event": "stop", "level": 17.1, "time": "30.11 21:50", "entry": 17.4, "stop": 17.1, "target": 18.0}
+{"symbol": "VERA", "event": "stop", "level": 34.53, "time": "30.11 21:50", "entry": 34.98, "stop": 34.53, "target": 35.88}
+{"symbol": "BLMN", "event": "target", "level": 11.09, "time": "30.11 21:50", "entry": 10.86, "stop": 10.745, "target": 11.09}
