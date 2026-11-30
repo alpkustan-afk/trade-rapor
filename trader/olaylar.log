@@ -41,3 +41,9 @@
 {"symbol": "KSS", "event": "stop", "level": 28.27, "time": "30.11 18:35", "entry": 28.73, "stop": 28.27, "target": 29.65}
 {"symbol": "SBS", "event": "stop", "level": 5.385, "time": "30.11 19:00", "entry": 5.41, "stop": 5.385, "target": 5.46}
 {"symbol": "SYM", "event": "stop", "level": 39.245, "time": "30.11 19:25", "entry": 39.79, "stop": 39.245, "target": 40.88}
+{"symbol": "DOC", "event": "stop", "level": 20.87, "time": "30.11 21:30", "entry": 20.94, "stop": 20.87, "target": 21.08}
+{"symbol": "HONA", "event": "stop", "level": 168.02, "time": "30.11 20:15", "entry": 169.98, "stop": 168.02, "target": 173.9}
+{"symbol": "KSS", "event": "stop", "level": 28.27, "time": "30.11 20:15", "entry": 28.73, "stop": 28.27, "target": 29.65}
+{"symbol": "SBS", "event": "stop", "level": 5.385, "time": "30.11 20:15", "entry": 5.41, "stop": 5.385, "target": 5.46}
+{"symbol": "ERAS", "event": "stop", "level": 17.1, "time": "30.11 20:15", "entry": 17.4, "stop": 17.1, "target": 18.0}
+{"symbol": "VERA", "event": "stop", "level": 34.53, "time": "30.11 20:15", "entry": 34.98, "stop": 34.53, "target": 35.88}
