@@ -67,3 +67,6 @@
 {"symbol": "TRX-USD", "event": "stop", "level": 0.2909, "time": "01.12 04:45", "entry": 0.29324, "stop": 0.2909, "target": 0.29791}
 {"symbol": "BTC-USD", "event": "triggered", "level": 60899.97, "time": "01.12 11:55", "entry": 60899.97, "stop": 59248.75, "target": 64202.41}
 {"symbol": "BCH-USD", "event": "triggered", "level": 217.06, "time": "01.12 12:05", "entry": 217.06, "stop": 209.702, "target": 231.776}
+{"symbol": "ETH-USD", "event": "triggered", "level": 1705.74, "time": "01.12 12:30", "entry": 1705.74, "stop": 1656.08, "target": 1805.06}
+{"symbol": "XRP-USD", "event": "triggered", "level": 0.9576, "time": "01.12 12:15", "entry": 0.9576, "stop": 0.93241, "target": 1.008}
+{"symbol": "BNB-USD", "event": "triggered", "level": 565.32, "time": "01.12 12:10", "entry": 565.32, "stop": 552.682, "target": 590.595}
