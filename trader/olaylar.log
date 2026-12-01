@@ -63,3 +63,5 @@
 {"symbol": "NEAR-USD", "event": "triggered", "level": 3.13, "time": "01.12 03:00", "entry": 3.13, "stop": 3.004, "target": 3.383}
 {"symbol": "DOGE-USD", "event": "triggered", "level": 0.05911, "time": "01.12 03:00", "entry": 0.05911, "stop": 0.05734, "target": 0.06266}
 {"symbol": "SHIB-USD", "event": "triggered", "level": 3.7e-06, "time": "01.12 03:10", "entry": 3.7e-06, "stop": 3.6e-06, "target": 3.901e-06}
+{"symbol": "NEAR-USD", "event": "target", "level": 3.336, "time": "01.12 07:00", "entry": 3.069, "stop": 2.935, "target": 3.336}
+{"symbol": "TRX-USD", "event": "stop", "level": 0.2909, "time": "01.12 04:45", "entry": 0.29324, "stop": 0.2909, "target": 0.29791}
