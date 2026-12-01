@@ -70,3 +70,7 @@
 {"symbol": "ETH-USD", "event": "triggered", "level": 1705.74, "time": "01.12 12:30", "entry": 1705.74, "stop": 1656.08, "target": 1805.06}
 {"symbol": "XRP-USD", "event": "triggered", "level": 0.9576, "time": "01.12 12:15", "entry": 0.9576, "stop": 0.93241, "target": 1.008}
 {"symbol": "BNB-USD", "event": "triggered", "level": 565.32, "time": "01.12 12:10", "entry": 565.32, "stop": 552.682, "target": 590.595}
+{"symbol": "ETH-USD", "event": "triggered", "level": 1705.47, "time": "01.12 14:40", "entry": 1705.47, "stop": 1655.49, "target": 1805.43}
+{"symbol": "XRP-USD", "event": "triggered", "level": 0.9578, "time": "01.12 14:40", "entry": 0.9578, "stop": 0.93257, "target": 1.008}
+{"symbol": "BTC-USD", "event": "triggered", "level": 60904.57, "time": "01.12 14:40", "entry": 60904.57, "stop": 59316.62, "target": 64080.48}
+{"symbol": "SOL-USD", "event": "triggered", "level": 73.95, "time": "01.12 15:50", "entry": 73.95, "stop": 71.748, "target": 78.354}
