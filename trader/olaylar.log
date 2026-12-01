@@ -79,3 +79,11 @@
 {"symbol": "CRCL", "event": "stop", "level": 50.035, "time": "01.12 19:25", "entry": 51.05, "stop": 50.035, "target": 53.08}
 {"symbol": "EMR", "event": "target", "level": 166.72, "time": "01.12 19:25", "entry": 164.75, "stop": 163.765, "target": 166.72}
 {"symbol": "FIGR", "event": "stop", "level": 27.89, "time": "01.12 20:55", "entry": 28.42, "stop": 27.89, "target": 29.48}
+{"symbol": "AMSC", "event": "target", "level": 25.27, "time": "01.12 22:40", "entry": 24.67, "stop": 24.37, "target": 25.27}
+{"symbol": "CHKP", "event": "stop", "level": 166.735, "time": "01.12 22:40", "entry": 168.17, "stop": 166.735, "target": 171.04}
+{"symbol": "CRCL", "event": "stop", "level": 50.035, "time": "01.12 22:40", "entry": 51.05, "stop": 50.035, "target": 53.08}
+{"symbol": "EMR", "event": "target", "level": 166.72, "time": "01.12 22:40", "entry": 164.75, "stop": 163.765, "target": 166.72}
+{"symbol": "FDMT", "event": "stop", "level": 12.185, "time": "01.12 22:40", "entry": 12.58, "stop": 12.185, "target": 13.37}
+{"symbol": "FIGR", "event": "stop", "level": 27.89, "time": "01.12 22:50", "entry": 28.42, "stop": 27.89, "target": 29.48}
+{"symbol": "FN", "event": "target", "level": 349.91, "time": "01.12 22:40", "entry": 338.57, "stop": 332.9, "target": 349.91}
+{"symbol": "ATOM-USD", "event": "triggered", "level": 1.212, "time": "01.12 22:40", "entry": 1.212, "stop": 1.171, "target": 1.294}
