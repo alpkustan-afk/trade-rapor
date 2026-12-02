@@ -95,3 +95,6 @@
 {"symbol": "ASX", "event": "stop", "level": 34.12, "time": "02.12 19:35", "entry": 34.4, "stop": 34.12, "target": 34.96}
 {"symbol": "ATI", "event": "stop", "level": 194.325, "time": "02.12 19:35", "entry": 195.45, "stop": 194.325, "target": 197.7}
 {"symbol": "BAM", "event": "stop", "level": 54.795, "time": "02.12 19:35", "entry": 55.11, "stop": 54.795, "target": 55.74}
+{"symbol": "AESI", "event": "target", "level": 6.71, "time": "02.12 19:55", "entry": 6.24, "stop": 6.005, "target": 6.71}
+{"symbol": "BEKE", "event": "stop", "level": 18.715, "time": "02.12 20:00", "entry": 18.84, "stop": 18.715, "target": 19.09}
+{"symbol": "BNTX", "event": "stop", "level": 94.815, "time": "02.12 19:40", "entry": 95.64, "stop": 94.815, "target": 97.29}
