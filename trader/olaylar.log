@@ -91,3 +91,7 @@
 {"symbol": "FSLY", "event": "stop", "level": 17.855, "time": "01.12 23:55", "entry": 18.05, "stop": 17.855, "target": 18.44}
 {"symbol": "BNB-USD", "event": "triggered", "level": 567.84, "time": "01.12 23:40", "entry": 567.84, "stop": 555.653, "target": 592.213}
 {"symbol": "BNB-USD", "event": "triggered", "level": 572.25, "time": "02.12 11:00", "entry": 572.25, "stop": 560.031, "target": 596.687}
+{"symbol": "APG", "event": "stop", "level": 47.095, "time": "02.12 19:35", "entry": 47.41, "stop": 47.095, "target": 48.04}
+{"symbol": "ASX", "event": "stop", "level": 34.12, "time": "02.12 19:35", "entry": 34.4, "stop": 34.12, "target": 34.96}
+{"symbol": "ATI", "event": "stop", "level": 194.325, "time": "02.12 19:35", "entry": 195.45, "stop": 194.325, "target": 197.7}
+{"symbol": "BAM", "event": "stop", "level": 54.795, "time": "02.12 19:35", "entry": 55.11, "stop": 54.795, "target": 55.74}
