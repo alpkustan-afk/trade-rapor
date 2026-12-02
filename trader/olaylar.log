@@ -98,3 +98,9 @@
 {"symbol": "AESI", "event": "target", "level": 6.71, "time": "02.12 19:55", "entry": 6.24, "stop": 6.005, "target": 6.71}
 {"symbol": "BEKE", "event": "stop", "level": 18.715, "time": "02.12 20:00", "entry": 18.84, "stop": 18.715, "target": 19.09}
 {"symbol": "BNTX", "event": "stop", "level": 94.815, "time": "02.12 19:40", "entry": 95.64, "stop": 94.815, "target": 97.29}
+{"symbol": "AEP", "event": "target", "level": 130.72, "time": "02.12 22:50", "entry": 129.26, "stop": 128.53, "target": 130.72}
+{"symbol": "ALGM", "event": "target", "level": 31.92, "time": "02.12 22:55", "entry": 31.28, "stop": 30.96, "target": 31.92}
+{"symbol": "ATI", "event": "target", "level": 197.7, "time": "02.12 22:55", "entry": 195.45, "stop": 194.325, "target": 197.7}
+{"symbol": "BNTX", "event": "stop", "level": 94.815, "time": "02.12 22:40", "entry": 95.64, "stop": 94.815, "target": 97.29}
+{"symbol": "BWA", "event": "stop", "level": 51.84, "time": "02.12 22:40", "entry": 52.51, "stop": 51.84, "target": 53.85}
+{"symbol": "NEAR-USD", "event": "triggered", "level": 3.355, "time": "02.12 23:35", "entry": 3.355, "stop": 3.203, "target": 3.657}
