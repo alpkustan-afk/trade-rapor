@@ -106,3 +106,6 @@
 {"symbol": "NEAR-USD", "event": "triggered", "level": 3.355, "time": "02.12 23:35", "entry": 3.355, "stop": 3.203, "target": 3.657}
 {"symbol": "SOL-USD", "event": "stop", "level": 70.679, "time": "03.12 03:00", "entry": 72.66, "stop": 70.679, "target": 76.622}
 {"symbol": "BNB-USD", "event": "stop", "level": 550.3, "time": "03.12 10:45", "entry": 561.88, "stop": 550.3, "target": 585.04}
+{"symbol": "LTC-USD", "event": "stop", "level": 39.021, "time": "03.12 15:05", "entry": 40.305, "stop": 39.021, "target": 42.872}
+{"symbol": "BTC-USD", "event": "stop", "level": 54325.36, "time": "03.12 14:55", "entry": 56053.15, "stop": 54325.36, "target": 59508.73}
+{"symbol": "XLM-USD", "event": "stop", "level": 0.11275, "time": "03.12 14:55", "entry": 0.11627, "stop": 0.11275, "target": 0.12329}
