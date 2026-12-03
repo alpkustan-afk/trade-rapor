@@ -105,3 +105,4 @@
 {"symbol": "BWA", "event": "stop", "level": 51.84, "time": "02.12 22:40", "entry": 52.51, "stop": 51.84, "target": 53.85}
 {"symbol": "NEAR-USD", "event": "triggered", "level": 3.355, "time": "02.12 23:35", "entry": 3.355, "stop": 3.203, "target": 3.657}
 {"symbol": "SOL-USD", "event": "stop", "level": 70.679, "time": "03.12 03:00", "entry": 72.66, "stop": 70.679, "target": 76.622}
+{"symbol": "BNB-USD", "event": "stop", "level": 550.3, "time": "03.12 10:45", "entry": 561.88, "stop": 550.3, "target": 585.04}
