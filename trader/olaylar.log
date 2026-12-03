@@ -129,3 +129,4 @@
 {"symbol": "AZN", "event": "stop", "level": 186.245, "time": "03.12 22:35", "entry": 187.13, "stop": 186.245, "target": 188.9}
 {"symbol": "BDX", "event": "stop", "level": 213.94, "time": "03.12 22:35", "entry": 215.23, "stop": 213.94, "target": 217.81}
 {"symbol": "AHR", "event": "target", "level": 60.61, "time": "03.12 23:20", "entry": 59.84, "stop": 59.455, "target": 60.61}
+{"symbol": "NEAR-USD", "event": "triggered", "level": 3.532, "time": "04.12 01:30", "entry": 3.532, "stop": 3.28, "target": 4.034}
