@@ -111,3 +111,8 @@
 {"symbol": "XLM-USD", "event": "stop", "level": 0.11275, "time": "03.12 14:55", "entry": 0.11627, "stop": 0.11275, "target": 0.12329}
 {"symbol": "DOT-USD", "event": "target", "level": 0.65716, "time": "03.12 18:30", "entry": 0.6047, "stop": 0.57847, "target": 0.65716}
 {"symbol": "NEAR-USD", "event": "triggered", "level": 3.425, "time": "03.12 17:25", "entry": 3.425, "stop": 3.227, "target": 3.82}
+{"symbol": "XRP-USD", "event": "stop", "level": 0.86, "time": "03.12 20:55", "entry": 0.8896, "stop": 0.86, "target": 0.94881}
+{"symbol": "AM", "event": "stop", "level": 21.525, "time": "03.12 19:40", "entry": 21.64, "stop": 21.525, "target": 21.87}
+{"symbol": "AZN", "event": "stop", "level": 186.245, "time": "03.12 19:40", "entry": 187.13, "stop": 186.245, "target": 188.9}
+{"symbol": "BDX", "event": "stop", "level": 213.94, "time": "03.12 19:40", "entry": 215.23, "stop": 213.94, "target": 217.81}
+{"symbol": "BTI", "event": "stop", "level": 59.64, "time": "03.12 19:40", "entry": 59.9, "stop": 59.64, "target": 60.42}
