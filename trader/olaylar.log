@@ -141,3 +141,8 @@
 {"symbol": "CDP", "event": "stop", "level": 30.75, "time": "04.12 20:35", "entry": 30.98, "stop": 30.75, "target": 31.44}
 {"symbol": "GXO", "event": "stop", "level": 60.065, "time": "04.12 20:35", "entry": 60.33, "stop": 60.065, "target": 60.86}
 {"symbol": "HUN", "event": "stop", "level": 9.385, "time": "04.12 20:35", "entry": 9.51, "stop": 9.385, "target": 9.76}
+{"symbol": "GXO", "event": "stop", "level": 60.065, "time": "04.12 21:50", "entry": 60.33, "stop": 60.065, "target": 60.86}
+{"symbol": "HUN", "event": "stop", "level": 9.385, "time": "04.12 21:50", "entry": 9.51, "stop": 9.385, "target": 9.76}
+{"symbol": "PDO", "event": "stop", "level": 11.695, "time": "04.12 21:50", "entry": 11.73, "stop": 11.695, "target": 11.8}
+{"symbol": "AOS", "event": "stop", "level": 67.52, "time": "04.12 21:50", "entry": 67.84, "stop": 67.52, "target": 68.48}
+{"symbol": "CARR", "event": "stop", "level": 56.525, "time": "04.12 21:50", "entry": 57.17, "stop": 56.525, "target": 58.46}
