@@ -130,3 +130,5 @@
 {"symbol": "BDX", "event": "stop", "level": 213.94, "time": "03.12 22:35", "entry": 215.23, "stop": 213.94, "target": 217.81}
 {"symbol": "AHR", "event": "target", "level": 60.61, "time": "03.12 23:20", "entry": 59.84, "stop": 59.455, "target": 60.61}
 {"symbol": "NEAR-USD", "event": "triggered", "level": 3.532, "time": "04.12 01:30", "entry": 3.532, "stop": 3.28, "target": 4.034}
+{"symbol": "BNTX", "event": "stop", "level": 97.555, "time": "04.12 18:35", "entry": 98.28, "stop": 97.555, "target": 99.73}
+{"symbol": "PDO", "event": "stop", "level": 11.695, "time": "04.12 18:40", "entry": 11.73, "stop": 11.695, "target": 11.8}
