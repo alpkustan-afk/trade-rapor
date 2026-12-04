@@ -138,3 +138,6 @@
 {"symbol": "SILC", "event": "stop", "level": 38.695, "time": "04.12 18:50", "entry": 41.09, "stop": 38.695, "target": 45.88}
 {"symbol": "OLN", "event": "stop", "level": 17.115, "time": "04.12 20:15", "entry": 17.38, "stop": 17.115, "target": 17.91}
 {"symbol": "PDO", "event": "stop", "level": 11.695, "time": "04.12 19:35", "entry": 11.73, "stop": 11.695, "target": 11.8}
+{"symbol": "CDP", "event": "stop", "level": 30.75, "time": "04.12 20:35", "entry": 30.98, "stop": 30.75, "target": 31.44}
+{"symbol": "GXO", "event": "stop", "level": 60.065, "time": "04.12 20:35", "entry": 60.33, "stop": 60.065, "target": 60.86}
+{"symbol": "HUN", "event": "stop", "level": 9.385, "time": "04.12 20:35", "entry": 9.51, "stop": 9.385, "target": 9.76}
