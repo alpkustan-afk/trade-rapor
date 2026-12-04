@@ -1,8 +1,8 @@
 {
- "created_at": "2026-12-04T23:57+03:00",
+ "created_at": "2026-12-05T01:59+03:00",
  "crypto": [
   {
-   "symbol": "BTC-USD",
+   "symbol": "XRP-USD",
    "kind": "crypto",
    "bar": "4 saatlik",
    "rules": [
@@ -11,118 +11,18 @@
    "rule": "oversold",
    "rule_tr": "Asiri satim (RSI 30 alti)",
    "bar_close_utc": "2026-12-04T16:00:00+00:00",
-   "last_price": 48635.26,
-   "entry": 48652.0,
-   "stop": 45750.22,
-   "target": 54455.56,
-   "risk_pct": 5.96,
-   "reward_pct": 11.93,
-   "rsi": 26.6,
+   "last_price": 0.7267,
+   "entry": 0.7735,
+   "stop": 0.73523,
+   "target": 0.85005,
+   "risk_pct": 4.95,
+   "reward_pct": 9.9,
+   "rsi": 17.6,
    "history": {
-    "fired": 29,
-    "target": 1,
-    "stop": 21,
-    "neither": 7,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "BNB-USD",
-   "kind": "crypto",
-   "bar": "4 saatlik",
-   "rules": [
-    "oversold"
-   ],
-   "rule": "oversold",
-   "rule_tr": "Asiri satim (RSI 30 alti)",
-   "bar_close_utc": "2026-12-04T16:00:00+00:00",
-   "last_price": 477.97,
-   "entry": 481.91,
-   "stop": 460.289,
-   "target": 525.153,
-   "risk_pct": 4.49,
-   "reward_pct": 8.97,
-   "rsi": 27.3,
-   "history": {
-    "fired": 25,
-    "target": 1,
-    "stop": 18,
-    "neither": 6,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "ETC-USD",
-   "kind": "crypto",
-   "bar": "4 saatlik",
-   "rules": [
-    "oversold"
-   ],
-   "rule": "oversold",
-   "rule_tr": "Asiri satim (RSI 30 alti)",
-   "bar_close_utc": "2026-12-04T16:00:00+00:00",
-   "last_price": 4.952,
-   "entry": 5.0,
-   "stop": 4.776,
-   "target": 5.449,
-   "risk_pct": 4.49,
-   "reward_pct": 8.97,
-   "rsi": 28.3,
-   "history": {
-    "fired": 13,
-    "target": 4,
-    "stop": 6,
-    "neither": 3,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "LTC-USD",
-   "kind": "crypto",
-   "bar": "4 saatlik",
-   "rules": [
-    "oversold"
-   ],
-   "rule": "oversold",
-   "rule_tr": "Asiri satim (RSI 30 alti)",
-   "bar_close_utc": "2026-12-04T16:00:00+00:00",
-   "last_price": 37.605,
-   "entry": 37.982,
-   "stop": 36.313,
-   "target": 41.32,
-   "risk_pct": 4.39,
-   "reward_pct": 8.79,
-   "rsi": 27.6,
-   "history": {
-    "fired": 17,
+    "fired": 26,
     "target": 0,
-    "stop": 10,
-    "neither": 7,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "TRX-USD",
-   "kind": "crypto",
-   "bar": "4 saatlik",
-   "rules": [
-    "oversold"
-   ],
-   "rule": "oversold",
-   "rule_tr": "Asiri satim (RSI 30 alti)",
-   "bar_close_utc": "2026-12-04T16:00:00+00:00",
-   "last_price": 0.27126,
-   "entry": 0.27201,
-   "stop": 0.26738,
-   "target": 0.28126,
-   "risk_pct": 1.7,
-   "reward_pct": 3.4,
-   "rsi": 23.0,
-   "history": {
-    "fired": 23,
-    "target": 3,
-    "stop": 17,
-    "neither": 3,
+    "stop": 20,
+    "neither": 6,
     "look": 12
    }
   }
@@ -136,7 +36,7 @@
    "rule": "watch",
    "rule_tr": "Izleme: 20 mumluk zirve kirilimi bekleniyor",
    "bar_close_utc": "2026-12-04T16:00:00+00:00",
-   "last_price": 3.238,
+   "last_price": 2.944,
    "entry": 3.555,
    "stop": 3.306,
    "target": 4.053,
@@ -160,7 +60,7 @@
    "rule": "watch",
    "rule_tr": "Izleme: 20 mumluk zirve kirilimi bekleniyor",
    "bar_close_utc": "2026-12-04T16:00:00+00:00",
-   "last_price": 1534.78,
+   "last_price": 1405.11,
    "entry": 1723.14,
    "stop": 1650.16,
    "target": 1869.1,
@@ -184,7 +84,7 @@
    "rule": "watch",
    "rule_tr": "Izleme: 20 mumluk zirve kirilimi bekleniyor",
    "bar_close_utc": "2026-12-04T16:00:00+00:00",
-   "last_price": 0.05376,
+   "last_price": 0.04733,
    "entry": 0.06024,
    "stop": 0.05768,
    "target": 0.06536,
@@ -208,7 +108,7 @@
    "rule": "watch",
    "rule_tr": "Izleme: 20 mumluk zirve kirilimi bekleniyor",
    "bar_close_utc": "2026-12-04T16:00:00+00:00",
-   "last_price": 5.943,
+   "last_price": 5.407,
    "entry": 6.663,
    "stop": 6.369,
    "target": 7.25,
@@ -232,7 +132,7 @@
    "rule": "watch",
    "rule_tr": "Izleme: 20 mumluk zirve kirilimi bekleniyor",
    "bar_close_utc": "2026-12-04T16:00:00+00:00",
-   "last_price": 0.13493,
+   "last_price": 0.12203,
    "entry": 0.15204,
    "stop": 0.14512,
    "target": 0.16589,
@@ -256,7 +156,7 @@
    "rule": "watch",
    "rule_tr": "Izleme: 20 mumluk zirve kirilimi bekleniyor",
    "bar_close_utc": "2026-12-04T16:00:00+00:00",
-   "last_price": 0.04714,
+   "last_price": 0.04259,
    "entry": 0.05288,
    "stop": 0.05031,
    "target": 0.05803,
@@ -280,7 +180,7 @@
    "rule": "watch",
    "rule_tr": "Izleme: 20 mumluk zirve kirilimi bekleniyor",
    "bar_close_utc": "2026-12-04T16:00:00+00:00",
-   "last_price": 8.181,
+   "last_price": 7.46,
    "entry": 9.313,
    "stop": 8.933,
    "target": 10.074,
@@ -304,7 +204,7 @@
    "rule": "watch",
    "rule_tr": "Izleme: 20 mumluk zirve kirilimi bekleniyor",
    "bar_close_utc": "2026-12-04T16:00:00+00:00",
-   "last_price": 194.05,
+   "last_price": 174.92,
    "entry": 218.5,
    "stop": 208.009,
    "target": 239.482,
@@ -328,7 +228,7 @@
    "rule": "watch",
    "rule_tr": "Izleme: 20 mumluk zirve kirilimi bekleniyor",
    "bar_close_utc": "2026-12-04T16:00:00+00:00",
-   "last_price": 3.3e-06,
+   "last_price": 2.97e-06,
    "entry": 3.75e-06,
    "stop": 3.603e-06,
    "target": 4.044e-06,
@@ -352,7 +252,7 @@
    "rule": "watch",
    "rule_tr": "Izleme: 20 mumluk zirve kirilimi bekleniyor",
    "bar_close_utc": "2026-12-04T16:00:00+00:00",
-   "last_price": 0.1114,
+   "last_price": 0.10225,
    "entry": 0.12708,
    "stop": 0.12221,
    "target": 0.13681,
@@ -376,7 +276,7 @@
    "rule": "watch",
    "rule_tr": "Izleme: 20 mumluk zirve kirilimi bekleniyor",
    "bar_close_utc": "2026-12-04T16:00:00+00:00",
-   "last_price": 1.062,
+   "last_price": 0.9462,
    "entry": 1.217,
    "stop": 1.162,
    "target": 1.327,
@@ -400,7 +300,7 @@
    "rule": "watch",
    "rule_tr": "Izleme: 20 mumluk zirve kirilimi bekleniyor",
    "bar_close_utc": "2026-12-04T16:00:00+00:00",
-   "last_price": 0.579,
+   "last_price": 0.5086,
    "entry": 0.6832,
    "stop": 0.64613,
    "target": 0.75733,
@@ -424,7 +324,7 @@
    "rule": "watch",
    "rule_tr": "Izleme: 20 mumluk zirve kirilimi bekleniyor",
    "bar_close_utc": "2026-12-04T16:00:00+00:00",
-   "last_price": 62.18,
+   "last_price": 56.45,
    "entry": 74.09,
    "stop": 70.597,
    "target": 81.076,
@@ -448,7 +348,7 @@
    "rule": "watch",
    "rule_tr": "Izleme: 20 mumluk zirve kirilimi bekleniyor",
    "bar_close_utc": "2026-12-04T16:00:00+00:00",
-   "last_price": 0.4452,
+   "last_price": 0.3978,
    "entry": 0.5429,
    "stop": 0.51124,
    "target": 0.60623,
@@ -467,7 +367,7 @@
  ],
  "stocks": [
   {
-   "symbol": "NET",
+   "symbol": "FTNT",
    "kind": "stock",
    "bar": "gunluk",
    "rules": [
@@ -475,49 +375,24 @@
    ],
    "rule": "breakout_20",
    "rule_tr": "20 mumluk zirve kirilimi",
-   "bar_close_utc": "2026-12-03T14:30:00+00:00",
-   "last_price": 380.89,
-   "entry": 373.65,
-   "stop": 337.984,
-   "target": 444.982,
-   "risk_pct": 9.55,
-   "reward_pct": 19.09,
-   "rsi": 67.4,
+   "bar_close_utc": "2026-12-04T14:30:00+00:00",
+   "last_price": 178.25,
+   "entry": 178.25,
+   "stop": 165.189,
+   "target": 204.373,
+   "risk_pct": 7.33,
+   "reward_pct": 14.65,
+   "rsi": 73.2,
    "history": {
-    "fired": 16,
-    "target": 0,
-    "stop": 8,
-    "neither": 8,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "CRWD",
-   "kind": "stock",
-   "bar": "gunluk",
-   "rules": [
-    "breakout_20"
-   ],
-   "rule": "breakout_20",
-   "rule_tr": "20 mumluk zirve kirilimi",
-   "bar_close_utc": "2026-12-03T14:30:00+00:00",
-   "last_price": 267.43,
-   "entry": 271.62,
-   "stop": 246.709,
-   "target": 321.443,
-   "risk_pct": 9.17,
-   "reward_pct": 18.34,
-   "rsi": 65.3,
-   "history": {
-    "fired": 26,
-    "target": 12,
-    "stop": 10,
+    "fired": 30,
+    "target": 14,
+    "stop": 12,
     "neither": 4,
     "look": 12
    }
   },
   {
-   "symbol": "PANW",
+   "symbol": "PG",
    "kind": "stock",
    "bar": "gunluk",
    "rules": [
@@ -525,194 +400,19 @@
    ],
    "rule": "breakout_20",
    "rule_tr": "20 mumluk zirve kirilimi",
-   "bar_close_utc": "2026-12-03T14:30:00+00:00",
-   "last_price": 467.315,
-   "entry": 461.91,
-   "stop": 423.502,
-   "target": 538.727,
-   "risk_pct": 8.32,
-   "reward_pct": 16.63,
-   "rsi": 74.0,
-   "history": {
-    "fired": 25,
-    "target": 12,
-    "stop": 11,
-    "neither": 2,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "CSCO",
-   "kind": "stock",
-   "bar": "gunluk",
-   "rules": [
-    "breakout_20"
-   ],
-   "rule": "breakout_20",
-   "rule_tr": "20 mumluk zirve kirilimi",
-   "bar_close_utc": "2026-12-03T14:30:00+00:00",
-   "last_price": 109.575,
-   "entry": 109.06,
-   "stop": 102.909,
-   "target": 121.363,
-   "risk_pct": 5.64,
-   "reward_pct": 11.28,
-   "rsi": 62.1,
-   "history": {
-    "fired": 19,
-    "target": 10,
-    "stop": 8,
-    "neither": 1,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "IBM",
-   "kind": "stock",
-   "bar": "gunluk",
-   "rules": [
-    "breakout_20"
-   ],
-   "rule": "breakout_20",
-   "rule_tr": "20 mumluk zirve kirilimi",
-   "bar_close_utc": "2026-12-03T14:30:00+00:00",
-   "last_price": 270.345,
-   "entry": 274.67,
-   "stop": 262.305,
-   "target": 299.399,
-   "risk_pct": 4.5,
-   "reward_pct": 9.0,
-   "rsi": 72.2,
+   "bar_close_utc": "2026-12-04T14:30:00+00:00",
+   "last_price": 175.88,
+   "entry": 175.88,
+   "stop": 171.606,
+   "target": 184.429,
+   "risk_pct": 2.43,
+   "reward_pct": 4.86,
+   "rsi": 69.4,
    "history": {
     "fired": 13,
-    "target": 3,
-    "stop": 9,
-    "neither": 1,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "NBIS",
-   "kind": "stock",
-   "bar": "gunluk",
-   "rules": [
-    "reclaim_ma20"
-   ],
-   "rule": "reclaim_ma20",
-   "rule_tr": "20'lik ortalamanin ustune donus",
-   "bar_close_utc": "2026-12-03T14:30:00+00:00",
-   "last_price": 101.765,
-   "entry": 114.85,
-   "stop": 92.479,
-   "target": 159.592,
-   "risk_pct": 19.48,
-   "reward_pct": 38.96,
-   "rsi": 46.9,
-   "history": {
-    "fired": 12,
-    "target": 3,
-    "stop": 3,
-    "neither": 6,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "SNDK",
-   "kind": "stock",
-   "bar": "gunluk",
-   "rules": [
-    "reclaim_ma20"
-   ],
-   "rule": "reclaim_ma20",
-   "rule_tr": "20'lik ortalamanin ustune donus",
-   "bar_close_utc": "2026-12-03T14:30:00+00:00",
-   "last_price": 102.61,
-   "entry": 101.12,
-   "stop": 82.934,
-   "target": 137.493,
-   "risk_pct": 17.98,
-   "reward_pct": 35.97,
-   "rsi": 44.7,
-   "history": {
-    "fired": 4,
-    "target": 2,
-    "stop": 0,
-    "neither": 2,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "AMD",
-   "kind": "stock",
-   "bar": "gunluk",
-   "rules": [
-    "reclaim_ma20"
-   ],
-   "rule": "reclaim_ma20",
-   "rule_tr": "20'lik ortalamanin ustune donus",
-   "bar_close_utc": "2026-12-03T14:30:00+00:00",
-   "last_price": 451.57,
-   "entry": 490.43,
-   "stop": 429.729,
-   "target": 611.832,
-   "risk_pct": 12.38,
-   "reward_pct": 24.75,
-   "rsi": 50.7,
-   "history": {
-    "fired": 12,
-    "target": 2,
+    "target": 5,
     "stop": 6,
-    "neither": 4,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "LRCX",
-   "kind": "stock",
-   "bar": "gunluk",
-   "rules": [
-    "reclaim_ma20"
-   ],
-   "rule": "reclaim_ma20",
-   "rule_tr": "20'lik ortalamanin ustune donus",
-   "bar_close_utc": "2026-12-03T14:30:00+00:00",
-   "last_price": 196.58,
-   "entry": 210.94,
-   "stop": 186.57,
-   "target": 259.68,
-   "risk_pct": 11.55,
-   "reward_pct": 23.11,
-   "rsi": 47.1,
-   "history": {
-    "fired": 14,
-    "target": 6,
-    "stop": 4,
-    "neither": 4,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "TSM",
-   "kind": "stock",
-   "bar": "gunluk",
-   "rules": [
-    "reclaim_ma20"
-   ],
-   "rule": "reclaim_ma20",
-   "rule_tr": "20'lik ortalamanin ustune donus",
-   "bar_close_utc": "2026-12-03T14:30:00+00:00",
-   "last_price": 358.71,
-   "entry": 376.05,
-   "stop": 346.062,
-   "target": 436.027,
-   "risk_pct": 7.97,
-   "reward_pct": 15.95,
-   "rsi": 48.7,
-   "history": {
-    "fired": 12,
-    "target": 4,
-    "stop": 3,
-    "neither": 5,
+    "neither": 2,
     "look": 12
    }
   },
@@ -725,19 +425,44 @@
    ],
    "rule": "oversold",
    "rule_tr": "Asiri satim (RSI 30 alti)",
-   "bar_close_utc": "2026-12-03T14:30:00+00:00",
-   "last_price": 64.07,
-   "entry": 70.96,
-   "stop": 58.076,
-   "target": 96.728,
-   "risk_pct": 18.16,
-   "reward_pct": 36.31,
-   "rsi": 27.4,
+   "bar_close_utc": "2026-12-04T14:30:00+00:00",
+   "last_price": 64.4,
+   "entry": 64.4,
+   "stop": 51.64,
+   "target": 89.92,
+   "risk_pct": 19.81,
+   "reward_pct": 39.63,
+   "rsi": 25.0,
    "history": {
-    "fired": 14,
+    "fired": 15,
     "target": 0,
-    "stop": 6,
-    "neither": 8,
+    "stop": 11,
+    "neither": 4,
+    "look": 12
+   }
+  },
+  {
+   "symbol": "CRCL",
+   "kind": "stock",
+   "bar": "gunluk",
+   "rules": [
+    "oversold"
+   ],
+   "rule": "oversold",
+   "rule_tr": "Asiri satim (RSI 30 alti)",
+   "bar_close_utc": "2026-12-04T14:30:00+00:00",
+   "last_price": 44.7,
+   "entry": 44.7,
+   "stop": 38.01,
+   "target": 58.08,
+   "risk_pct": 14.97,
+   "reward_pct": 29.93,
+   "rsi": 27.6,
+   "history": {
+    "fired": 11,
+    "target": 0,
+    "stop": 5,
+    "neither": 6,
     "look": 12
    }
   },
@@ -750,19 +475,19 @@
    ],
    "rule": "oversold",
    "rule_tr": "Asiri satim (RSI 30 alti)",
-   "bar_close_utc": "2026-12-03T14:30:00+00:00",
+   "bar_close_utc": "2026-12-04T14:30:00+00:00",
    "last_price": 84.46,
-   "entry": 87.75,
-   "stop": 80.106,
-   "target": 103.037,
-   "risk_pct": 8.71,
-   "reward_pct": 17.42,
-   "rsi": 27.9,
+   "entry": 84.46,
+   "stop": 76.808,
+   "target": 99.763,
+   "risk_pct": 9.06,
+   "reward_pct": 18.12,
+   "rsi": 25.4,
    "history": {
-    "fired": 15,
+    "fired": 16,
     "target": 1,
     "stop": 8,
-    "neither": 6,
+    "neither": 7,
     "look": 12
    }
   }
