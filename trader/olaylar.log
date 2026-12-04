@@ -132,3 +132,7 @@
 {"symbol": "NEAR-USD", "event": "triggered", "level": 3.532, "time": "04.12 01:30", "entry": 3.532, "stop": 3.28, "target": 4.034}
 {"symbol": "BNTX", "event": "stop", "level": 97.555, "time": "04.12 18:35", "entry": 98.28, "stop": 97.555, "target": 99.73}
 {"symbol": "PDO", "event": "stop", "level": 11.695, "time": "04.12 18:40", "entry": 11.73, "stop": 11.695, "target": 11.8}
+{"symbol": "CDP", "event": "stop", "level": 30.75, "time": "04.12 19:35", "entry": 30.98, "stop": 30.75, "target": 31.44}
+{"symbol": "GXO", "event": "stop", "level": 60.065, "time": "04.12 19:05", "entry": 60.33, "stop": 60.065, "target": 60.86}
+{"symbol": "HUN", "event": "stop", "level": 9.385, "time": "04.12 19:30", "entry": 9.51, "stop": 9.385, "target": 9.76}
+{"symbol": "SILC", "event": "stop", "level": 38.695, "time": "04.12 18:50", "entry": 41.09, "stop": 38.695, "target": 45.88}
