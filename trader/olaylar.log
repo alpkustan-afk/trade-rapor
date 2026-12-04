@@ -146,3 +146,8 @@
 {"symbol": "PDO", "event": "stop", "level": 11.695, "time": "04.12 21:50", "entry": 11.73, "stop": 11.695, "target": 11.8}
 {"symbol": "AOS", "event": "stop", "level": 67.52, "time": "04.12 21:50", "entry": 67.84, "stop": 67.52, "target": 68.48}
 {"symbol": "CARR", "event": "stop", "level": 56.525, "time": "04.12 21:50", "entry": 57.17, "stop": 56.525, "target": 58.46}
+{"symbol": "XRP-USD", "event": "stop", "level": 0.76489, "time": "04.12 23:05", "entry": 0.8019, "stop": 0.76489, "target": 0.87592}
+{"symbol": "OLN", "event": "stop", "level": 17.115, "time": "04.12 22:45", "entry": 17.38, "stop": 17.115, "target": 17.91}
+{"symbol": "VIRT", "event": "stop", "level": 60.035, "time": "04.12 23:05", "entry": 60.69, "stop": 60.035, "target": 62.0}
+{"symbol": "BB", "event": "stop", "level": 10.705, "time": "04.12 22:55", "entry": 10.87, "stop": 10.705, "target": 11.2}
+{"symbol": "IMAX", "event": "target", "level": 50.65, "time": "04.12 22:45", "entry": 49.6, "stop": 49.075, "target": 50.65}
