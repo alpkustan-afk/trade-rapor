@@ -173,3 +173,4 @@
 {"symbol": "BCH-USD", "event": "stop", "level": 156.162, "time": "05.12 15:25", "entry": 169.09, "stop": 156.162, "target": 194.947}
 {"symbol": "ETC-USD", "event": "stop", "level": 4.05, "time": "05.12 15:55", "entry": 4.343, "stop": 4.05, "target": 4.93}
 {"symbol": "ETH-USD", "event": "stop", "level": 1288.29, "time": "05.12 18:50", "entry": 1376.97, "stop": 1288.29, "target": 1554.33}
+{"symbol": "HBAR-USD", "event": "triggered", "level": 0.05269, "time": "06.12 02:40", "entry": 0.05269, "stop": 0.04936, "target": 0.05935}
