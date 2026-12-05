@@ -162,3 +162,13 @@
 {"symbol": "ETC-USD", "event": "stop", "level": 4.776, "time": "05.12 03:00", "entry": 5.0, "stop": 4.776, "target": 5.449}
 {"symbol": "LTC-USD", "event": "stop", "level": 36.313, "time": "05.12 03:00", "entry": 37.982, "stop": 36.313, "target": 41.32}
 {"symbol": "TRX-USD", "event": "stop", "level": 0.26738, "time": "05.12 03:00", "entry": 0.27201, "stop": 0.26738, "target": 0.28126}
+{"symbol": "DOGE-USD", "event": "stop", "level": 0.04262, "time": "05.12 15:50", "entry": 0.04618, "stop": 0.04262, "target": 0.0533}
+{"symbol": "BTC-USD", "event": "stop", "level": 41367.81, "time": "05.12 15:55", "entry": 44766.5, "stop": 41367.81, "target": 51563.88}
+{"symbol": "AVAX-USD", "event": "stop", "level": 5.109, "time": "05.12 15:50", "entry": 5.478, "stop": 5.109, "target": 6.217}
+{"symbol": "SHIB-USD", "event": "stop", "level": 2.792e-06, "time": "05.12 15:55", "entry": 2.99e-06, "stop": 2.792e-06, "target": 3.385e-06}
+{"symbol": "LINK-USD", "event": "stop", "level": 7.067, "time": "05.12 15:45", "entry": 7.557, "stop": 7.067, "target": 8.537}
+{"symbol": "LTC-USD", "event": "stop", "level": 31.811, "time": "05.12 15:55", "entry": 33.99, "stop": 31.811, "target": 38.348}
+{"symbol": "BNB-USD", "event": "stop", "level": 414.551, "time": "05.12 15:55", "entry": 442.65, "stop": 414.551, "target": 498.848}
+{"symbol": "ETH-USD", "event": "stop", "level": 1318.48, "time": "05.12 15:30", "entry": 1407.43, "stop": 1318.48, "target": 1585.33}
+{"symbol": "BCH-USD", "event": "stop", "level": 156.162, "time": "05.12 15:25", "entry": 169.09, "stop": 156.162, "target": 194.947}
+{"symbol": "ETC-USD", "event": "stop", "level": 4.05, "time": "05.12 15:55", "entry": 4.343, "stop": 4.05, "target": 4.93}

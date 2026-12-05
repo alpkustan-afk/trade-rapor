@@ -1,29 +1,28 @@
 {
- "created_at": "2026-12-05T13:28+03:00",
+ "created_at": "2026-12-05T16:08+03:00",
  "crypto": [
   {
    "symbol": "FIL-USD",
    "kind": "crypto",
    "bar": "4 saatlik",
    "rules": [
-    "oversold_bounce",
     "oversold"
    ],
-   "rule": "oversold_bounce",
-   "rule_tr": "Asiri satimdan yukari donus",
-   "bar_close_utc": "2026-12-05T04:00:00+00:00",
-   "last_price": 0.4054,
-   "entry": 0.408,
-   "stop": 0.37074,
-   "target": 0.48252,
-   "risk_pct": 9.13,
-   "reward_pct": 18.26,
-   "rsi": 28.0,
+   "rule": "oversold",
+   "rule_tr": "Asiri satim (RSI 30 alti)",
+   "bar_close_utc": "2026-12-05T08:00:00+00:00",
+   "last_price": 0.3738,
+   "entry": 0.397,
+   "stop": 0.36008,
+   "target": 0.47083,
+   "risk_pct": 9.3,
+   "reward_pct": 18.6,
+   "rsi": 26.2,
    "history": {
-    "fired": 16,
-    "target": 1,
-    "stop": 11,
-    "neither": 4,
+    "fired": 29,
+    "target": 0,
+    "stop": 13,
+    "neither": 16,
     "look": 12
    }
   },
@@ -32,76 +31,23 @@
    "kind": "crypto",
    "bar": "4 saatlik",
    "rules": [
-    "oversold_bounce",
     "oversold"
    ],
-   "rule": "oversold_bounce",
-   "rule_tr": "Asiri satimdan yukari donus",
-   "bar_close_utc": "2026-12-05T04:00:00+00:00",
-   "last_price": 0.5066,
-   "entry": 0.5075,
-   "stop": 0.46277,
-   "target": 0.59696,
-   "risk_pct": 8.81,
-   "reward_pct": 17.63,
-   "rsi": 23.6,
+   "rule": "oversold",
+   "rule_tr": "Asiri satim (RSI 30 alti)",
+   "bar_close_utc": "2026-12-05T08:00:00+00:00",
+   "last_price": 0.4663,
+   "entry": 0.4959,
+   "stop": 0.45188,
+   "target": 0.58395,
+   "risk_pct": 8.88,
+   "reward_pct": 17.75,
+   "rsi": 22.2,
    "history": {
-    "fired": 7,
+    "fired": 15,
     "target": 1,
-    "stop": 2,
-    "neither": 4,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "DOGE-USD",
-   "kind": "crypto",
-   "bar": "4 saatlik",
-   "rules": [
-    "oversold_bounce",
-    "oversold"
-   ],
-   "rule": "oversold_bounce",
-   "rule_tr": "Asiri satimdan yukari donus",
-   "bar_close_utc": "2026-12-05T04:00:00+00:00",
-   "last_price": 0.04553,
-   "entry": 0.04618,
-   "stop": 0.04262,
-   "target": 0.0533,
-   "risk_pct": 7.71,
-   "reward_pct": 15.41,
-   "rsi": 24.6,
-   "history": {
-    "fired": 10,
-    "target": 0,
-    "stop": 6,
-    "neither": 4,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "BTC-USD",
-   "kind": "crypto",
-   "bar": "4 saatlik",
-   "rules": [
-    "oversold_bounce",
-    "oversold"
-   ],
-   "rule": "oversold_bounce",
-   "rule_tr": "Asiri satimdan yukari donus",
-   "bar_close_utc": "2026-12-05T04:00:00+00:00",
-   "last_price": 44345.26,
-   "entry": 44766.5,
-   "stop": 41367.81,
-   "target": 51563.88,
-   "risk_pct": 7.59,
-   "reward_pct": 15.18,
-   "rsi": 23.3,
-   "history": {
-    "fired": 16,
-    "target": 0,
-    "stop": 10,
-    "neither": 6,
+    "stop": 5,
+    "neither": 9,
     "look": 12
    }
   },
@@ -110,24 +56,23 @@
    "kind": "crypto",
    "bar": "4 saatlik",
    "rules": [
-    "oversold_bounce",
     "oversold"
    ],
-   "rule": "oversold_bounce",
-   "rule_tr": "Asiri satimdan yukari donus",
-   "bar_close_utc": "2026-12-05T04:00:00+00:00",
-   "last_price": 0.12119,
-   "entry": 0.1223,
-   "stop": 0.11316,
-   "target": 0.14059,
-   "risk_pct": 7.48,
-   "reward_pct": 14.95,
-   "rsi": 29.2,
+   "rule": "oversold",
+   "rule_tr": "Asiri satim (RSI 30 alti)",
+   "bar_close_utc": "2026-12-05T08:00:00+00:00",
+   "last_price": 0.11408,
+   "entry": 0.11963,
+   "stop": 0.11058,
+   "target": 0.13773,
+   "risk_pct": 7.57,
+   "reward_pct": 15.13,
+   "rsi": 27.2,
    "history": {
-    "fired": 6,
+    "fired": 13,
     "target": 0,
-    "stop": 2,
-    "neither": 4,
+    "stop": 5,
+    "neither": 8,
     "look": 12
    }
   },
@@ -136,24 +81,23 @@
    "kind": "crypto",
    "bar": "4 saatlik",
    "rules": [
-    "oversold_bounce",
     "oversold"
    ],
-   "rule": "oversold_bounce",
-   "rule_tr": "Asiri satimdan yukari donus",
-   "bar_close_utc": "2026-12-05T04:00:00+00:00",
-   "last_price": 56.82,
-   "entry": 57.7,
-   "stop": 53.433,
-   "target": 66.235,
-   "risk_pct": 7.4,
-   "reward_pct": 14.79,
-   "rsi": 28.6,
+   "rule": "oversold",
+   "rule_tr": "Asiri satim (RSI 30 alti)",
+   "bar_close_utc": "2026-12-05T08:00:00+00:00",
+   "last_price": 53.54,
+   "entry": 56.39,
+   "stop": 52.136,
+   "target": 64.898,
+   "risk_pct": 7.54,
+   "reward_pct": 15.09,
+   "rsi": 26.9,
    "history": {
-    "fired": 11,
-    "target": 0,
-    "stop": 7,
-    "neither": 4,
+    "fired": 20,
+    "target": 1,
+    "stop": 11,
+    "neither": 8,
     "look": 12
    }
   },
@@ -162,72 +106,22 @@
    "kind": "crypto",
    "bar": "4 saatlik",
    "rules": [
-    "oversold_bounce"
+    "oversold"
    ],
-   "rule": "oversold_bounce",
-   "rule_tr": "Asiri satimdan yukari donus",
-   "bar_close_utc": "2026-12-05T04:00:00+00:00",
-   "last_price": 0.9622,
-   "entry": 0.9826,
-   "stop": 0.91217,
-   "target": 1.123,
-   "risk_pct": 7.17,
-   "reward_pct": 14.34,
-   "rsi": 30.8,
+   "rule": "oversold",
+   "rule_tr": "Asiri satim (RSI 30 alti)",
+   "bar_close_utc": "2026-12-05T08:00:00+00:00",
+   "last_price": 0.9151,
+   "entry": 0.959,
+   "stop": 0.88813,
+   "target": 1.101,
+   "risk_pct": 7.39,
+   "reward_pct": 14.78,
+   "rsi": 28.4,
    "history": {
-    "fired": 11,
-    "target": 2,
+    "fired": 14,
+    "target": 4,
     "stop": 3,
-    "neither": 6,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "HBAR-USD",
-   "kind": "crypto",
-   "bar": "4 saatlik",
-   "rules": [
-    "oversold_bounce"
-   ],
-   "rule": "oversold_bounce",
-   "rule_tr": "Asiri satimdan yukari donus",
-   "bar_close_utc": "2026-12-05T04:00:00+00:00",
-   "last_price": 0.0445,
-   "entry": 0.0449,
-   "stop": 0.04177,
-   "target": 0.05117,
-   "risk_pct": 6.98,
-   "reward_pct": 13.96,
-   "rsi": 33.3,
-   "history": {
-    "fired": 9,
-    "target": 1,
-    "stop": 4,
-    "neither": 4,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "AVAX-USD",
-   "kind": "crypto",
-   "bar": "4 saatlik",
-   "rules": [
-    "oversold_bounce"
-   ],
-   "rule": "oversold_bounce",
-   "rule_tr": "Asiri satimdan yukari donus",
-   "bar_close_utc": "2026-12-05T04:00:00+00:00",
-   "last_price": 5.447,
-   "entry": 5.478,
-   "stop": 5.109,
-   "target": 6.217,
-   "risk_pct": 6.74,
-   "reward_pct": 13.49,
-   "rsi": 30.3,
-   "history": {
-    "fired": 9,
-    "target": 0,
-    "stop": 2,
     "neither": 7,
     "look": 12
    }
@@ -237,228 +131,23 @@
    "kind": "crypto",
    "bar": "4 saatlik",
    "rules": [
-    "oversold_bounce",
-    "oversold"
-   ],
-   "rule": "oversold_bounce",
-   "rule_tr": "Asiri satimdan yukari donus",
-   "bar_close_utc": "2026-12-05T04:00:00+00:00",
-   "last_price": 0.7532,
-   "entry": 0.7467,
-   "stop": 0.69684,
-   "target": 0.84643,
-   "risk_pct": 6.68,
-   "reward_pct": 13.36,
-   "rsi": 24.1,
-   "history": {
-    "fired": 13,
-    "target": 0,
-    "stop": 11,
-    "neither": 2,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "SHIB-USD",
-   "kind": "crypto",
-   "bar": "4 saatlik",
-   "rules": [
-    "oversold_bounce",
-    "oversold"
-   ],
-   "rule": "oversold_bounce",
-   "rule_tr": "Asiri satimdan yukari donus",
-   "bar_close_utc": "2026-12-05T04:00:00+00:00",
-   "last_price": 2.97e-06,
-   "entry": 2.99e-06,
-   "stop": 2.792e-06,
-   "target": 3.385e-06,
-   "risk_pct": 6.61,
-   "reward_pct": 13.22,
-   "rsi": 26.5,
-   "history": {
-    "fired": 4,
-    "target": 0,
-    "stop": 1,
-    "neither": 3,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "LINK-USD",
-   "kind": "crypto",
-   "bar": "4 saatlik",
-   "rules": [
-    "oversold_bounce",
-    "oversold"
-   ],
-   "rule": "oversold_bounce",
-   "rule_tr": "Asiri satimdan yukari donus",
-   "bar_close_utc": "2026-12-05T04:00:00+00:00",
-   "last_price": 7.48,
-   "entry": 7.557,
-   "stop": 7.067,
-   "target": 8.537,
-   "risk_pct": 6.48,
-   "reward_pct": 12.96,
-   "rsi": 28.2,
-   "history": {
-    "fired": 5,
-    "target": 0,
-    "stop": 3,
-    "neither": 2,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "LTC-USD",
-   "kind": "crypto",
-   "bar": "4 saatlik",
-   "rules": [
-    "oversold_bounce",
-    "oversold"
-   ],
-   "rule": "oversold_bounce",
-   "rule_tr": "Asiri satimdan yukari donus",
-   "bar_close_utc": "2026-12-05T04:00:00+00:00",
-   "last_price": 33.786,
-   "entry": 33.99,
-   "stop": 31.811,
-   "target": 38.348,
-   "risk_pct": 6.41,
-   "reward_pct": 12.82,
-   "rsi": 19.3,
-   "history": {
-    "fired": 11,
-    "target": 1,
-    "stop": 5,
-    "neither": 5,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "BNB-USD",
-   "kind": "crypto",
-   "bar": "4 saatlik",
-   "rules": [
-    "oversold_bounce",
-    "oversold"
-   ],
-   "rule": "oversold_bounce",
-   "rule_tr": "Asiri satimdan yukari donus",
-   "bar_close_utc": "2026-12-05T04:00:00+00:00",
-   "last_price": 439.61,
-   "entry": 442.65,
-   "stop": 414.551,
-   "target": 498.848,
-   "risk_pct": 6.35,
-   "reward_pct": 12.7,
-   "rsi": 25.7,
-   "history": {
-    "fired": 15,
-    "target": 2,
-    "stop": 9,
-    "neither": 4,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "ETH-USD",
-   "kind": "crypto",
-   "bar": "4 saatlik",
-   "rules": [
-    "oversold_bounce"
-   ],
-   "rule": "oversold_bounce",
-   "rule_tr": "Asiri satimdan yukari donus",
-   "bar_close_utc": "2026-12-05T04:00:00+00:00",
-   "last_price": 1401.14,
-   "entry": 1407.43,
-   "stop": 1318.48,
-   "target": 1585.33,
-   "risk_pct": 6.32,
-   "reward_pct": 12.64,
-   "rsi": 30.3,
-   "history": {
-    "fired": 16,
-    "target": 0,
-    "stop": 13,
-    "neither": 3,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "XLM-USD",
-   "kind": "crypto",
-   "bar": "4 saatlik",
-   "rules": [
-    "oversold_bounce"
-   ],
-   "rule": "oversold_bounce",
-   "rule_tr": "Asiri satimdan yukari donus",
-   "bar_close_utc": "2026-12-05T04:00:00+00:00",
-   "last_price": 0.10662,
-   "entry": 0.10598,
-   "stop": 0.09987,
-   "target": 0.1182,
-   "risk_pct": 5.76,
-   "reward_pct": 11.53,
-   "rsi": 30.9,
-   "history": {
-    "fired": 7,
-    "target": 0,
-    "stop": 4,
-    "neither": 3,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "BCH-USD",
-   "kind": "crypto",
-   "bar": "4 saatlik",
-   "rules": [
     "oversold"
    ],
    "rule": "oversold",
    "rule_tr": "Asiri satim (RSI 30 alti)",
-   "bar_close_utc": "2026-12-05T04:00:00+00:00",
-   "last_price": 165.2,
-   "entry": 169.09,
-   "stop": 156.162,
-   "target": 194.947,
-   "risk_pct": 7.65,
-   "reward_pct": 15.29,
-   "rsi": 25.8,
+   "bar_close_utc": "2026-12-05T08:00:00+00:00",
+   "last_price": 0.7067,
+   "entry": 0.7346,
+   "stop": 0.68477,
+   "target": 0.83426,
+   "risk_pct": 6.78,
+   "reward_pct": 13.57,
+   "rsi": 22.8,
    "history": {
     "fired": 30,
     "target": 0,
-    "stop": 21,
-    "neither": 9,
-    "look": 12
-   }
-  },
-  {
-   "symbol": "ETC-USD",
-   "kind": "crypto",
-   "bar": "4 saatlik",
-   "rules": [
-    "oversold"
-   ],
-   "rule": "oversold",
-   "rule_tr": "Asiri satim (RSI 30 alti)",
-   "bar_close_utc": "2026-12-05T04:00:00+00:00",
-   "last_price": 4.336,
-   "entry": 4.343,
-   "stop": 4.05,
-   "target": 4.93,
-   "risk_pct": 6.76,
-   "reward_pct": 13.51,
-   "rsi": 16.9,
-   "history": {
-    "fired": 16,
-    "target": 4,
-    "stop": 7,
-    "neither": 5,
+    "stop": 22,
+    "neither": 8,
     "look": 12
    }
   },
@@ -471,24 +160,72 @@
    ],
    "rule": "oversold",
    "rule_tr": "Asiri satim (RSI 30 alti)",
-   "bar_close_utc": "2026-12-05T04:00:00+00:00",
-   "last_price": 0.25976,
-   "entry": 0.25985,
-   "stop": 0.25419,
-   "target": 0.27117,
-   "risk_pct": 2.18,
-   "reward_pct": 4.36,
-   "rsi": 15.7,
+   "bar_close_utc": "2026-12-05T08:00:00+00:00",
+   "last_price": 0.25692,
+   "entry": 0.25728,
+   "stop": 0.25171,
+   "target": 0.26844,
+   "risk_pct": 2.17,
+   "reward_pct": 4.34,
+   "rsi": 14.6,
    "history": {
-    "fired": 26,
+    "fired": 27,
     "target": 3,
     "stop": 20,
-    "neither": 3,
+    "neither": 4,
     "look": 12
    }
   }
  ],
  "crypto_watch": [
+  {
+   "symbol": "XLM-USD",
+   "kind": "crypto",
+   "bar": "4 saatlik",
+   "rules": [],
+   "rule": "watch",
+   "rule_tr": "Izleme: 20 mumluk zirve kirilimi bekleniyor",
+   "bar_close_utc": "2026-12-05T08:00:00+00:00",
+   "last_price": 0.10156,
+   "entry": 0.12444,
+   "stop": 0.11837,
+   "target": 0.13658,
+   "risk_pct": 4.88,
+   "reward_pct": 9.76,
+   "distance_pct": 17.23,
+   "rsi": 31.4,
+   "history": {
+    "fired": 2,
+    "target": 0,
+    "stop": 2,
+    "neither": 0,
+    "look": 12
+   }
+  },
+  {
+   "symbol": "HBAR-USD",
+   "kind": "crypto",
+   "bar": "4 saatlik",
+   "rules": [],
+   "rule": "watch",
+   "rule_tr": "Izleme: 20 mumluk zirve kirilimi bekleniyor",
+   "bar_close_utc": "2026-12-05T08:00:00+00:00",
+   "last_price": 0.04219,
+   "entry": 0.05269,
+   "stop": 0.04954,
+   "target": 0.05899,
+   "risk_pct": 5.98,
+   "reward_pct": 11.95,
+   "distance_pct": 20.21,
+   "rsi": 30.6,
+   "history": {
+    "fired": 3,
+    "target": 0,
+    "stop": 3,
+    "neither": 0,
+    "look": 12
+   }
+  },
   {
    "symbol": "NEAR-USD",
    "kind": "crypto",
@@ -496,15 +233,15 @@
    "rules": [],
    "rule": "watch",
    "rule_tr": "Izleme: 20 mumluk zirve kirilimi bekleniyor",
-   "bar_close_utc": "2026-12-05T04:00:00+00:00",
-   "last_price": 2.763,
+   "bar_close_utc": "2026-12-05T08:00:00+00:00",
+   "last_price": 2.537,
    "entry": 3.555,
-   "stop": 3.26,
-   "target": 4.146,
-   "risk_pct": 8.31,
-   "reward_pct": 16.62,
-   "distance_pct": 24.4,
-   "rsi": 39.7,
+   "stop": 3.258,
+   "target": 4.149,
+   "risk_pct": 8.36,
+   "reward_pct": 16.71,
+   "distance_pct": 31.24,
+   "rsi": 35.7,
    "history": {
     "fired": 6,
     "target": 1,
