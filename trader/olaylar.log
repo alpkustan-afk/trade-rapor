@@ -178,3 +178,7 @@
 {"symbol": "XLM-USD", "event": "triggered", "level": 0.12124, "time": "07.12 00:10", "entry": 0.12124, "stop": 0.11405, "target": 0.13563}
 {"symbol": "XLM-USD", "event": "triggered", "level": 0.12181, "time": "07.12 12:00", "entry": 0.12181, "stop": 0.115, "target": 0.13543}
 {"symbol": "XLM-USD", "event": "triggered", "level": 0.12175, "time": "07.12 13:45", "entry": 0.12175, "stop": 0.11514, "target": 0.13497}
+{"symbol": "AGEN", "event": "stop", "level": 7.4, "time": "07.12 18:55", "entry": 7.57, "stop": 7.4, "target": 7.91}
+{"symbol": "BV", "event": "stop", "level": 10.25, "time": "07.12 18:50", "entry": 10.39, "stop": 10.25, "target": 10.67}
+{"symbol": "CHTR", "event": "stop", "level": 152.55, "time": "07.12 18:35", "entry": 155.05, "stop": 152.55, "target": 160.05}
+{"symbol": "DFTX", "event": "stop", "level": 35.38, "time": "07.12 18:35", "entry": 35.95, "stop": 35.38, "target": 37.09}
