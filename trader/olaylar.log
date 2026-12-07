@@ -182,3 +182,8 @@
 {"symbol": "BV", "event": "stop", "level": 10.25, "time": "07.12 18:50", "entry": 10.39, "stop": 10.25, "target": 10.67}
 {"symbol": "CHTR", "event": "stop", "level": 152.55, "time": "07.12 18:35", "entry": 155.05, "stop": 152.55, "target": 160.05}
 {"symbol": "DFTX", "event": "stop", "level": 35.38, "time": "07.12 18:35", "entry": 35.95, "stop": 35.38, "target": 37.09}
+{"symbol": "ARVN", "event": "stop", "level": 8.115, "time": "07.12 20:35", "entry": 8.28, "stop": 8.115, "target": 8.61}
+{"symbol": "CAI", "event": "stop", "level": 17.33, "time": "07.12 19:25", "entry": 17.7, "stop": 17.33, "target": 18.44}
+{"symbol": "CDE", "event": "stop", "level": 13.175, "time": "07.12 19:25", "entry": 13.38, "stop": 13.175, "target": 13.79}
+{"symbol": "DOCU", "event": "stop", "level": 90.39, "time": "07.12 20:20", "entry": 92.85, "stop": 90.39, "target": 97.77}
+{"symbol": "EQX", "event": "stop", "level": 10.08, "time": "07.12 19:15", "entry": 10.24, "stop": 10.08, "target": 10.56}
