@@ -198,3 +198,5 @@
 {"symbol": "FIVN", "event": "stop", "level": 26.46, "time": "07.12 21:55", "entry": 26.83, "stop": 26.46, "target": 27.57}
 {"symbol": "OMC", "event": "stop", "level": 94.845, "time": "07.12 21:55", "entry": 95.21, "stop": 94.845, "target": 95.94}
 {"symbol": "RELX", "event": "stop", "level": 42.56, "time": "07.12 21:55", "entry": 42.72, "stop": 42.56, "target": 43.04}
+{"symbol": "HALO", "event": "target", "level": 101.81, "time": "07.12 23:10", "entry": 100.34, "stop": 99.605, "target": 101.81}
+{"symbol": "AMGN", "event": "stop", "level": 483.865, "time": "07.12 23:05", "entry": 486.75, "stop": 483.865, "target": 492.52}
