@@ -177,3 +177,4 @@
 {"symbol": "XLM-USD", "event": "triggered", "level": 0.12125, "time": "06.12 19:10", "entry": 0.12125, "stop": 0.11409, "target": 0.13555}
 {"symbol": "XLM-USD", "event": "triggered", "level": 0.12124, "time": "07.12 00:10", "entry": 0.12124, "stop": 0.11405, "target": 0.13563}
 {"symbol": "XLM-USD", "event": "triggered", "level": 0.12181, "time": "07.12 12:00", "entry": 0.12181, "stop": 0.115, "target": 0.13543}
+{"symbol": "XLM-USD", "event": "triggered", "level": 0.12175, "time": "07.12 13:45", "entry": 0.12175, "stop": 0.11514, "target": 0.13497}
