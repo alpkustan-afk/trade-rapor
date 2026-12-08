@@ -213,3 +213,7 @@
 {"symbol": "GTN", "event": "stop", "level": 6.965, "time": "08.12 18:45", "entry": 7.01, "stop": 6.965, "target": 7.1}
 {"symbol": "CRTO", "event": "target", "level": 24.3, "time": "08.12 20:15", "entry": 23.2, "stop": 22.65, "target": 24.3}
 {"symbol": "LIFE", "event": "stop", "level": 37.04, "time": "08.12 19:45", "entry": 38.12, "stop": 37.04, "target": 40.28}
+{"symbol": "ABNB", "event": "stop", "level": 184.89, "time": "08.12 20:50", "entry": 186.57, "stop": 184.89, "target": 189.93}
+{"symbol": "AXON", "event": "stop", "level": 386.715, "time": "08.12 20:20", "entry": 394.5, "stop": 386.715, "target": 410.07}
+{"symbol": "CRM", "event": "stop", "level": 183.065, "time": "08.12 20:20", "entry": 185.33, "stop": 183.065, "target": 189.86}
+{"symbol": "CSCO", "event": "target", "level": 119.29, "time": "08.12 20:55", "entry": 115.11, "stop": 113.02, "target": 119.29}
