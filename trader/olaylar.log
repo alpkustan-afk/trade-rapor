@@ -217,3 +217,5 @@
 {"symbol": "AXON", "event": "stop", "level": 386.715, "time": "08.12 20:20", "entry": 394.5, "stop": 386.715, "target": 410.07}
 {"symbol": "CRM", "event": "stop", "level": 183.065, "time": "08.12 20:20", "entry": 185.33, "stop": 183.065, "target": 189.86}
 {"symbol": "CSCO", "event": "target", "level": 119.29, "time": "08.12 20:55", "entry": 115.11, "stop": 113.02, "target": 119.29}
+{"symbol": "ABNB", "event": "stop", "level": 184.89, "time": "08.12 21:45", "entry": 186.57, "stop": 184.89, "target": 189.93}
+{"symbol": "CRM", "event": "stop", "level": 183.065, "time": "08.12 21:45", "entry": 185.33, "stop": 183.065, "target": 189.86}
