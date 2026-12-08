@@ -205,3 +205,9 @@
 {"symbol": "DOT-USD", "event": "triggered", "level": 0.5374, "time": "08.12 13:30", "entry": 0.5374, "stop": 0.50958, "target": 0.59304}
 {"symbol": "BCH-USD", "event": "triggered", "level": 190.35, "time": "08.12 13:50", "entry": 190.35, "stop": 179.963, "target": 211.124}
 {"symbol": "ETC-USD", "event": "triggered", "level": 4.83, "time": "08.12 14:00", "entry": 4.83, "stop": 4.626, "target": 5.238}
+{"symbol": "ABNB", "event": "stop", "level": 184.89, "time": "08.12 18:55", "entry": 186.57, "stop": 184.89, "target": 189.93}
+{"symbol": "ALH", "event": "stop", "level": 25.75, "time": "08.12 18:55", "entry": 26.09, "stop": 25.75, "target": 26.77}
+{"symbol": "AXON", "event": "stop", "level": 386.715, "time": "08.12 19:05", "entry": 394.5, "stop": 386.715, "target": 410.07}
+{"symbol": "CRM", "event": "stop", "level": 183.065, "time": "08.12 18:30", "entry": 185.33, "stop": 183.065, "target": 189.86}
+{"symbol": "GDYN", "event": "stop", "level": 14.85, "time": "08.12 18:30", "entry": 14.96, "stop": 14.85, "target": 15.18}
+{"symbol": "GTN", "event": "stop", "level": 6.965, "time": "08.12 18:45", "entry": 7.01, "stop": 6.965, "target": 7.1}
