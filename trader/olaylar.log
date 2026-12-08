@@ -201,3 +201,7 @@
 {"symbol": "HALO", "event": "target", "level": 101.81, "time": "07.12 23:10", "entry": 100.34, "stop": 99.605, "target": 101.81}
 {"symbol": "AMGN", "event": "stop", "level": 483.865, "time": "07.12 23:05", "entry": 486.75, "stop": 483.865, "target": 492.52}
 {"symbol": "XLM-USD", "event": "triggered", "level": 0.126, "time": "08.12 01:50", "entry": 0.126, "stop": 0.11936, "target": 0.13928}
+{"symbol": "TRX-USD", "event": "triggered", "level": 0.26691, "time": "08.12 13:30", "entry": 0.26691, "stop": 0.26386, "target": 0.27302}
+{"symbol": "DOT-USD", "event": "triggered", "level": 0.5374, "time": "08.12 13:30", "entry": 0.5374, "stop": 0.50958, "target": 0.59304}
+{"symbol": "BCH-USD", "event": "triggered", "level": 190.35, "time": "08.12 13:50", "entry": 190.35, "stop": 179.963, "target": 211.124}
+{"symbol": "ETC-USD", "event": "triggered", "level": 4.83, "time": "08.12 14:00", "entry": 4.83, "stop": 4.626, "target": 5.238}
