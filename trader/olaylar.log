@@ -220,3 +220,4 @@
 {"symbol": "ABNB", "event": "stop", "level": 184.89, "time": "08.12 21:45", "entry": 186.57, "stop": 184.89, "target": 189.93}
 {"symbol": "CRM", "event": "stop", "level": 183.065, "time": "08.12 21:45", "entry": 185.33, "stop": 183.065, "target": 189.86}
 {"symbol": "TRX-USD", "event": "triggered", "level": 0.26846, "time": "08.12 22:45", "entry": 0.26846, "stop": 0.26539, "target": 0.27459}
+{"symbol": "CMCSA", "event": "target", "level": 27.361, "time": "08.12 23:35", "entry": 25.16, "stop": 24.06, "target": 27.361}

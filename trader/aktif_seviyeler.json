@@ -1,6 +1,16 @@
 {
- "created_at": "2026-12-08T23:32+03:00",
+ "created_at": "2026-12-09T00:29+03:00",
  "items": [
+  {
+   "symbol": "TRX-USD",
+   "kind": "crypto",
+   "rule": "breakout_20",
+   "entry": 0.26846,
+   "stop": 0.26537,
+   "target": 0.27463,
+   "since": "2026-12-09T00:29+03:00",
+   "status": "open"
+  },
   {
    "symbol": "SOL-USD",
    "kind": "crypto",
@@ -8,7 +18,7 @@
    "entry": 59.97,
    "stop": 56.969,
    "target": 65.973,
-   "since": "2026-12-08T23:32+03:00",
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
@@ -18,7 +28,7 @@
    "entry": 1433.76,
    "stop": 1365.39,
    "target": 1570.49,
-   "since": "2026-12-08T23:32+03:00",
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
@@ -28,7 +38,7 @@
    "entry": 1.028,
    "stop": 0.98116,
    "target": 1.12,
-   "since": "2026-12-08T23:32+03:00",
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
@@ -38,127 +48,127 @@
    "entry": 446.51,
    "stop": 427.292,
    "target": 484.947,
-   "since": "2026-12-08T23:32+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "MOD",
-   "kind": "stock",
-   "rule": "breakout_20",
-   "entry": 189.06,
-   "stop": 167.159,
-   "target": 232.863,
-   "since": "2026-12-08T23:32+03:00",
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
    "symbol": "RBLX",
    "kind": "stock",
    "rule": "breakout_20",
-   "entry": 64.5,
-   "stop": 59.227,
-   "target": 75.046,
-   "since": "2026-12-08T23:32+03:00",
+   "entry": 68.43,
+   "stop": 62.98,
+   "target": 79.329,
+   "since": "2026-12-09T00:29+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "S",
+   "kind": "stock",
+   "rule": "breakout_20",
+   "entry": 33.68,
+   "stop": 31.017,
+   "target": 39.007,
+   "since": "2026-12-09T00:29+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "CHTR",
+   "kind": "stock",
+   "rule": "breakout_20",
+   "entry": 178.39,
+   "stop": 164.966,
+   "target": 205.237,
+   "since": "2026-12-09T00:29+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "CSCO",
+   "kind": "stock",
+   "rule": "breakout_20",
+   "entry": 117.01,
+   "stop": 110.355,
+   "target": 130.321,
+   "since": "2026-12-09T00:29+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "META",
+   "kind": "stock",
+   "rule": "breakout_20",
+   "entry": 660.62,
+   "stop": 623.717,
+   "target": 734.425,
+   "since": "2026-12-09T00:29+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "BAH",
+   "kind": "stock",
+   "rule": "breakout_20",
+   "entry": 109.2,
+   "stop": 103.417,
+   "target": 120.765,
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
    "symbol": "REGN",
    "kind": "stock",
    "rule": "breakout_20",
-   "entry": 1035.23,
-   "stop": 993.708,
-   "target": 1118.27,
-   "since": "2026-12-08T23:32+03:00",
+   "entry": 1060.48,
+   "stop": 1017.89,
+   "target": 1145.65,
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
-   "symbol": "DIS",
-   "kind": "stock",
-   "rule": "breakout_20",
-   "entry": 132.94,
-   "stop": 128.59,
-   "target": 141.639,
-   "since": "2026-12-08T23:32+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "GOOG",
-   "kind": "stock",
-   "rule": "reclaim_ma20",
-   "entry": 283.98,
-   "stop": 268.284,
-   "target": 315.373,
-   "since": "2026-12-08T23:32+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "CMCSA",
-   "kind": "stock",
-   "rule": "reclaim_ma20",
-   "entry": 25.16,
-   "stop": 24.06,
-   "target": 27.361,
-   "since": "2026-12-08T23:32+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "MSTR",
+   "symbol": "CRCL",
    "kind": "stock",
    "rule": "oversold_bounce",
-   "entry": 65.07,
-   "stop": 52.817,
-   "target": 89.575,
-   "since": "2026-12-08T23:32+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "COIN",
-   "kind": "stock",
-   "rule": "oversold_bounce",
-   "entry": 98.55,
-   "stop": 85.758,
-   "target": 124.134,
-   "since": "2026-12-08T23:32+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "MSFT",
-   "kind": "stock",
-   "rule": "oversold_bounce",
-   "entry": 458.57,
-   "stop": 435.67,
-   "target": 504.37,
-   "since": "2026-12-08T23:32+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "COF",
-   "kind": "stock",
-   "rule": "oversold_bounce",
-   "entry": 177.74,
-   "stop": 169.853,
-   "target": 193.514,
-   "since": "2026-12-08T23:32+03:00",
+   "entry": 46.42,
+   "stop": 40.03,
+   "target": 59.2,
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
    "symbol": "NOW",
    "kind": "stock",
-   "rule": "oversold",
-   "entry": 83.49,
-   "stop": 76.014,
-   "target": 98.442,
-   "since": "2026-12-08T23:32+03:00",
+   "rule": "oversold_bounce",
+   "entry": 86.17,
+   "stop": 78.796,
+   "target": 100.917,
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
    "symbol": "CRM",
    "kind": "stock",
+   "rule": "oversold_bounce",
+   "entry": 183.38,
+   "stop": 169.907,
+   "target": 210.327,
+   "since": "2026-12-09T00:29+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "MSTR",
+   "kind": "stock",
    "rule": "oversold",
-   "entry": 180.21,
-   "stop": 166.423,
-   "target": 207.785,
-   "since": "2026-12-08T23:32+03:00",
+   "entry": 64.4,
+   "stop": 52.476,
+   "target": 88.247,
+   "since": "2026-12-09T00:29+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "COF",
+   "kind": "stock",
+   "rule": "oversold",
+   "entry": 176.17,
+   "stop": 168.357,
+   "target": 191.797,
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
@@ -168,7 +178,7 @@
    "entry": 3.36e-06,
    "stop": 3.229e-06,
    "target": 3.621e-06,
-   "since": "2026-12-08T23:32+03:00",
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
@@ -178,7 +188,7 @@
    "entry": 48727.22,
    "stop": 46298.47,
    "target": 53584.71,
-   "since": "2026-12-08T23:32+03:00",
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
@@ -188,7 +198,7 @@
    "entry": 5.85,
    "stop": 5.592,
    "target": 6.367,
-   "since": "2026-12-08T23:32+03:00",
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
@@ -198,7 +208,7 @@
    "entry": 36.147,
    "stop": 34.541,
    "target": 39.36,
-   "since": "2026-12-08T23:32+03:00",
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
@@ -208,7 +218,7 @@
    "entry": 0.8157,
    "stop": 0.78049,
    "target": 0.88611,
-   "since": "2026-12-08T23:32+03:00",
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
@@ -218,7 +228,7 @@
    "entry": 0.13244,
    "stop": 0.12685,
    "target": 0.14361,
-   "since": "2026-12-08T23:32+03:00",
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
@@ -228,7 +238,7 @@
    "entry": 0.5453,
    "stop": 0.51867,
    "target": 0.59855,
-   "since": "2026-12-08T23:32+03:00",
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
@@ -238,7 +248,7 @@
    "entry": 3.04,
    "stop": 2.837,
    "target": 3.446,
-   "since": "2026-12-08T23:32+03:00",
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
@@ -248,7 +258,7 @@
    "entry": 0.12621,
    "stop": 0.1202,
    "target": 0.13823,
-   "since": "2026-12-08T23:32+03:00",
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
@@ -258,7 +268,7 @@
    "entry": 4.865,
    "stop": 4.663,
    "target": 5.27,
-   "since": "2026-12-08T23:32+03:00",
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
@@ -268,7 +278,7 @@
    "entry": 0.05079,
    "stop": 0.04846,
    "target": 0.05544,
-   "since": "2026-12-08T23:32+03:00",
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
@@ -278,7 +288,7 @@
    "entry": 193.4,
    "stop": 183.156,
    "target": 213.888,
-   "since": "2026-12-08T23:32+03:00",
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
@@ -288,7 +298,7 @@
    "entry": 7.759,
    "stop": 7.417,
    "target": 8.444,
-   "since": "2026-12-08T23:32+03:00",
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
@@ -298,7 +308,7 @@
    "entry": 0.4254,
    "stop": 0.40353,
    "target": 0.46914,
-   "since": "2026-12-08T23:32+03:00",
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   },
   {
@@ -308,7 +318,7 @@
    "entry": 0.05523,
    "stop": 0.05251,
    "target": 0.06067,
-   "since": "2026-12-08T23:32+03:00",
+   "since": "2026-12-09T00:29+03:00",
    "status": "open"
   }
  ]
