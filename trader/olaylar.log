@@ -219,3 +219,4 @@
 {"symbol": "CSCO", "event": "target", "level": 119.29, "time": "08.12 20:55", "entry": 115.11, "stop": 113.02, "target": 119.29}
 {"symbol": "ABNB", "event": "stop", "level": 184.89, "time": "08.12 21:45", "entry": 186.57, "stop": 184.89, "target": 189.93}
 {"symbol": "CRM", "event": "stop", "level": 183.065, "time": "08.12 21:45", "entry": 185.33, "stop": 183.065, "target": 189.86}
+{"symbol": "TRX-USD", "event": "triggered", "level": 0.26846, "time": "08.12 22:45", "entry": 0.26846, "stop": 0.26539, "target": 0.27459}
