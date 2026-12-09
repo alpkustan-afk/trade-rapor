@@ -223,3 +223,5 @@
 {"symbol": "CMCSA", "event": "target", "level": 27.361, "time": "08.12 23:35", "entry": 25.16, "stop": 24.06, "target": 27.361}
 {"symbol": "TRX-USD", "event": "triggered", "level": 0.26931, "time": "09.12 11:30", "entry": 0.26931, "stop": 0.26641, "target": 0.27513}
 {"symbol": "BTC-USD", "event": "triggered", "level": 48727.22, "time": "09.12 13:20", "entry": 48727.22, "stop": 46497.45, "target": 53186.75}
+{"symbol": "TRX-USD", "event": "triggered", "level": 0.26931, "time": "09.12 14:15", "entry": 0.26931, "stop": 0.26648, "target": 0.27498}
+{"symbol": "BTC-USD", "event": "triggered", "level": 48727.22, "time": "09.12 14:30", "entry": 48727.22, "stop": 46497.45, "target": 53186.75}
