@@ -242,3 +242,9 @@
 {"symbol": "BAH", "event": "stop", "level": 109.485, "time": "09.12 21:50", "entry": 110.2, "stop": 109.485, "target": 111.63}
 {"symbol": "BILI", "event": "stop", "level": 12.455, "time": "09.12 21:50", "entry": 12.54, "stop": 12.455, "target": 12.71}
 {"symbol": "BMNR", "event": "stop", "level": 12.22, "time": "09.12 22:00", "entry": 12.45, "stop": 12.22, "target": 12.91}
+{"symbol": "AVAX-USD", "event": "stop", "level": 5.658, "time": "09.12 22:35", "entry": 5.901, "stop": 5.658, "target": 6.387}
+{"symbol": "NEAR-USD", "event": "stop", "level": 2.716, "time": "09.12 22:35", "entry": 2.91, "stop": 2.716, "target": 3.297}
+{"symbol": "FIL-USD", "event": "stop", "level": 0.38962, "time": "09.12 22:35", "entry": 0.4109, "stop": 0.38962, "target": 0.45346}
+{"symbol": "LINK-USD", "event": "stop", "level": 7.264, "time": "09.12 22:35", "entry": 7.601, "stop": 7.264, "target": 8.276}
+{"symbol": "DOGE-USD", "event": "stop", "level": 0.04804, "time": "09.12 22:35", "entry": 0.05025, "stop": 0.04804, "target": 0.05466}
+{"symbol": "BLBD", "event": "target", "level": 42.32, "time": "09.12 22:35", "entry": 41.19, "stop": 40.625, "target": 42.32}
