@@ -226,3 +226,9 @@
 {"symbol": "TRX-USD", "event": "triggered", "level": 0.26931, "time": "09.12 14:15", "entry": 0.26931, "stop": 0.26648, "target": 0.27498}
 {"symbol": "BTC-USD", "event": "triggered", "level": 48727.22, "time": "09.12 14:30", "entry": 48727.22, "stop": 46497.45, "target": 53186.75}
 {"symbol": "SHIB-USD", "event": "triggered", "level": 3.36e-06, "time": "09.12 16:30", "entry": 3.36e-06, "stop": 3.243e-06, "target": 3.594e-06}
+{"symbol": "ABBV", "event": "stop", "level": 289.105, "time": "09.12 19:00", "entry": 291.3, "stop": 289.105, "target": 295.69}
+{"symbol": "APLE", "event": "stop", "level": 20.31, "time": "09.12 19:05", "entry": 20.47, "stop": 20.31, "target": 20.79}
+{"symbol": "ARLO", "event": "stop", "level": 14.14, "time": "09.12 19:00", "entry": 14.27, "stop": 14.14, "target": 14.53}
+{"symbol": "BAH", "event": "stop", "level": 109.485, "time": "09.12 19:00", "entry": 110.2, "stop": 109.485, "target": 111.63}
+{"symbol": "BILI", "event": "stop", "level": 12.455, "time": "09.12 19:00", "entry": 12.54, "stop": 12.455, "target": 12.71}
+{"symbol": "BLBD", "event": "stop", "level": 40.625, "time": "09.12 19:00", "entry": 41.19, "stop": 40.625, "target": 42.32}
