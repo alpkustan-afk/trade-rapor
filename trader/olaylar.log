@@ -235,3 +235,10 @@
 {"symbol": "ADPT", "event": "stop", "level": 31.58, "time": "09.12 19:20", "entry": 32.08, "stop": 31.58, "target": 33.08}
 {"symbol": "ASST", "event": "stop", "level": 10.8, "time": "09.12 19:40", "entry": 11.13, "stop": 10.8, "target": 11.79}
 {"symbol": "BMNR", "event": "stop", "level": 12.22, "time": "09.12 19:40", "entry": 12.45, "stop": 12.22, "target": 12.91}
+{"symbol": "ETC-USD", "event": "stop", "level": 4.588, "time": "09.12 22:05", "entry": 4.778, "stop": 4.588, "target": 5.158}
+{"symbol": "ABBV", "event": "stop", "level": 289.105, "time": "09.12 22:00", "entry": 291.3, "stop": 289.105, "target": 295.69}
+{"symbol": "APLE", "event": "stop", "level": 20.31, "time": "09.12 21:50", "entry": 20.47, "stop": 20.31, "target": 20.79}
+{"symbol": "ASST", "event": "stop", "level": 10.8, "time": "09.12 22:05", "entry": 11.13, "stop": 10.8, "target": 11.79}
+{"symbol": "BAH", "event": "stop", "level": 109.485, "time": "09.12 21:50", "entry": 110.2, "stop": 109.485, "target": 111.63}
+{"symbol": "BILI", "event": "stop", "level": 12.455, "time": "09.12 21:50", "entry": 12.54, "stop": 12.455, "target": 12.71}
+{"symbol": "BMNR", "event": "stop", "level": 12.22, "time": "09.12 22:00", "entry": 12.45, "stop": 12.22, "target": 12.91}
