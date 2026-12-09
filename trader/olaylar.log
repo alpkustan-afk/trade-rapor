@@ -225,3 +225,4 @@
 {"symbol": "BTC-USD", "event": "triggered", "level": 48727.22, "time": "09.12 13:20", "entry": 48727.22, "stop": 46497.45, "target": 53186.75}
 {"symbol": "TRX-USD", "event": "triggered", "level": 0.26931, "time": "09.12 14:15", "entry": 0.26931, "stop": 0.26648, "target": 0.27498}
 {"symbol": "BTC-USD", "event": "triggered", "level": 48727.22, "time": "09.12 14:30", "entry": 48727.22, "stop": 46497.45, "target": 53186.75}
+{"symbol": "SHIB-USD", "event": "triggered", "level": 3.36e-06, "time": "09.12 16:30", "entry": 3.36e-06, "stop": 3.243e-06, "target": 3.594e-06}
