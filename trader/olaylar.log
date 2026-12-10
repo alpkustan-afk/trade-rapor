@@ -255,3 +255,12 @@
 {"symbol": "COR", "event": "stop", "level": 360.52, "time": "09.12 23:25", "entry": 363.91, "stop": 360.52, "target": 370.69}
 {"symbol": "DOT-USD", "event": "triggered", "level": 0.5453, "time": "10.12 06:25", "entry": 0.5453, "stop": 0.52003, "target": 0.59585}
 {"symbol": "DOT-USD", "event": "triggered", "level": 0.5461, "time": "10.12 10:10", "entry": 0.5461, "stop": 0.52082, "target": 0.59665}
+{"symbol": "BXP", "event": "stop", "level": 63.225, "time": "10.12 19:05", "entry": 63.58, "stop": 63.225, "target": 64.29}
+{"symbol": "CUZ", "event": "stop", "level": 29.615, "time": "10.12 19:05", "entry": 29.79, "stop": 29.615, "target": 30.14}
+{"symbol": "HSAI", "event": "stop", "level": 12.965, "time": "10.12 19:05", "entry": 13.06, "stop": 12.965, "target": 13.25}
+{"symbol": "MP", "event": "stop", "level": 38.13, "time": "10.12 19:05", "entry": 38.61, "stop": 38.13, "target": 39.57}
+{"symbol": "NYT", "event": "stop", "level": 73.955, "time": "10.12 19:05", "entry": 74.24, "stop": 73.955, "target": 74.81}
+{"symbol": "SG", "event": "stop", "level": 13.085, "time": "10.12 19:15", "entry": 13.37, "stop": 13.085, "target": 13.94}
+{"symbol": "TME", "event": "stop", "level": 10.38, "time": "10.12 19:05", "entry": 10.46, "stop": 10.38, "target": 10.62}
+{"symbol": "ULCC", "event": "stop", "level": 8.395, "time": "10.12 19:05", "entry": 8.5, "stop": 8.395, "target": 8.71}
+{"symbol": "CHTR", "event": "stop", "level": 180.565, "time": "10.12 19:05", "entry": 182.27, "stop": 180.565, "target": 185.68}
