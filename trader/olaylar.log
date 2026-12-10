@@ -253,3 +253,4 @@
 {"symbol": "BMNR", "event": "stop", "level": 12.22, "time": "09.12 23:25", "entry": 12.45, "stop": 12.22, "target": 12.91}
 {"symbol": "CL", "event": "stop", "level": 98.78, "time": "09.12 23:25", "entry": 99.33, "stop": 98.78, "target": 100.43}
 {"symbol": "COR", "event": "stop", "level": 360.52, "time": "09.12 23:25", "entry": 363.91, "stop": 360.52, "target": 370.69}
+{"symbol": "DOT-USD", "event": "triggered", "level": 0.5453, "time": "10.12 06:25", "entry": 0.5453, "stop": 0.52003, "target": 0.59585}
