@@ -264,3 +264,5 @@
 {"symbol": "TME", "event": "stop", "level": 10.38, "time": "10.12 19:05", "entry": 10.46, "stop": 10.38, "target": 10.62}
 {"symbol": "ULCC", "event": "stop", "level": 8.395, "time": "10.12 19:05", "entry": 8.5, "stop": 8.395, "target": 8.71}
 {"symbol": "CHTR", "event": "stop", "level": 180.565, "time": "10.12 19:05", "entry": 182.27, "stop": 180.565, "target": 185.68}
+{"symbol": "MAMA", "event": "stop", "level": 8.96, "time": "10.12 20:40", "entry": 9.23, "stop": 8.96, "target": 9.77}
+{"symbol": "QXO", "event": "stop", "level": 12.03, "time": "10.12 20:40", "entry": 12.2, "stop": 12.03, "target": 12.54}
