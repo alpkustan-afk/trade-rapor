@@ -288,3 +288,10 @@
 {"symbol": "MNRO", "event": "target", "level": 6.49, "time": "11.12 18:55", "entry": 6.27, "stop": 6.16, "target": 6.49}
 {"symbol": "LTC-USD", "event": "triggered", "level": 37.068, "time": "11.12 18:55", "entry": 37.068, "stop": 35.652, "target": 39.9}
 {"symbol": "DOT-USD", "event": "triggered", "level": 0.5568, "time": "11.12 20:45", "entry": 0.5568, "stop": 0.53268, "target": 0.60504}
+{"symbol": "GKOS", "event": "stop", "level": 253.23, "time": "11.12 22:20", "entry": 257.05, "stop": 253.23, "target": 264.69}
+{"symbol": "LPLA", "event": "target", "level": 253.65, "time": "11.12 21:55", "entry": 250.68, "stop": 249.195, "target": 253.65}
+{"symbol": "VKTX", "event": "stop", "level": 39.855, "time": "11.12 21:55", "entry": 41.15, "stop": 39.855, "target": 43.74}
+{"symbol": "SNY", "event": "target", "level": 52.81, "time": "11.12 21:55", "entry": 52.59, "stop": 52.48, "target": 52.81}
+{"symbol": "SPWR", "event": "stop", "level": 7.73, "time": "11.12 21:55", "entry": 8.62, "stop": 7.73, "target": 10.4}
+{"symbol": "DAKT", "event": "stop", "level": 14.515, "time": "11.12 21:55", "entry": 14.88, "stop": 14.515, "target": 15.61}
+{"symbol": "WSM", "event": "stop", "level": 183.215, "time": "11.12 23:02", "entry": 186.65, "stop": 183.215, "target": 193.52}
