@@ -280,3 +280,10 @@
 {"symbol": "LTC-USD", "event": "triggered", "level": 36.652, "time": "11.12 07:10", "entry": 36.652, "stop": 35.229, "target": 39.499}
 {"symbol": "LTC-USD", "event": "triggered", "level": 36.652, "time": "11.12 10:10", "entry": 36.652, "stop": 35.252, "target": 39.451}
 {"symbol": "LTC-USD", "event": "triggered", "level": 37.097, "time": "11.12 15:50", "entry": 37.097, "stop": 35.685, "target": 39.921}
+{"symbol": "GKOS", "event": "target", "level": 264.69, "time": "11.12 19:20", "entry": 257.05, "stop": 253.23, "target": 264.69}
+{"symbol": "VSTM", "event": "stop", "level": 8.37, "time": "11.12 18:55", "entry": 8.54, "stop": 8.37, "target": 8.88}
+{"symbol": "EVLV", "event": "target", "level": 5.23, "time": "11.12 19:20", "entry": 5.14, "stop": 5.095, "target": 5.23}
+{"symbol": "FG", "event": "target", "level": 18.85, "time": "11.12 18:55", "entry": 18.53, "stop": 18.37, "target": 18.85}
+{"symbol": "LPLA", "event": "target", "level": 253.65, "time": "11.12 19:35", "entry": 250.68, "stop": 249.195, "target": 253.65}
+{"symbol": "MNRO", "event": "target", "level": 6.49, "time": "11.12 18:55", "entry": 6.27, "stop": 6.16, "target": 6.49}
+{"symbol": "LTC-USD", "event": "triggered", "level": 37.068, "time": "11.12 18:55", "entry": 37.068, "stop": 35.652, "target": 39.9}
