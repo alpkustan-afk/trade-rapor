@@ -279,3 +279,4 @@
 {"symbol": "RVLV", "event": "stop", "level": 20.09, "time": "10.12 22:00", "entry": 20.37, "stop": 20.09, "target": 20.93}
 {"symbol": "LTC-USD", "event": "triggered", "level": 36.652, "time": "11.12 07:10", "entry": 36.652, "stop": 35.229, "target": 39.499}
 {"symbol": "LTC-USD", "event": "triggered", "level": 36.652, "time": "11.12 10:10", "entry": 36.652, "stop": 35.252, "target": 39.451}
+{"symbol": "LTC-USD", "event": "triggered", "level": 37.097, "time": "11.12 15:50", "entry": 37.097, "stop": 35.685, "target": 39.921}
