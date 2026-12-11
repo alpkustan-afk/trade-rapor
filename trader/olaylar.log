@@ -277,3 +277,4 @@
 {"symbol": "OXM", "event": "target", "level": 22.82, "time": "10.12 22:50", "entry": 20.49, "stop": 19.325, "target": 22.82}
 {"symbol": "RIOT", "event": "stop", "level": 18.36, "time": "10.12 22:00", "entry": 18.72, "stop": 18.36, "target": 19.44}
 {"symbol": "RVLV", "event": "stop", "level": 20.09, "time": "10.12 22:00", "entry": 20.37, "stop": 20.09, "target": 20.93}
+{"symbol": "LTC-USD", "event": "triggered", "level": 36.652, "time": "11.12 07:10", "entry": 36.652, "stop": 35.229, "target": 39.499}
