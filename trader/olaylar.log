@@ -287,3 +287,4 @@
 {"symbol": "LPLA", "event": "target", "level": 253.65, "time": "11.12 19:35", "entry": 250.68, "stop": 249.195, "target": 253.65}
 {"symbol": "MNRO", "event": "target", "level": 6.49, "time": "11.12 18:55", "entry": 6.27, "stop": 6.16, "target": 6.49}
 {"symbol": "LTC-USD", "event": "triggered", "level": 37.068, "time": "11.12 18:55", "entry": 37.068, "stop": 35.652, "target": 39.9}
+{"symbol": "DOT-USD", "event": "triggered", "level": 0.5568, "time": "11.12 20:45", "entry": 0.5568, "stop": 0.53268, "target": 0.60504}
