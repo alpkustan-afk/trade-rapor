@@ -1,14 +1,24 @@
 {
- "created_at": "2026-12-12T19:15+03:00",
+ "created_at": "2026-12-12T21:53+03:00",
  "items": [
+  {
+   "symbol": "TRX-USD",
+   "kind": "crypto",
+   "rule": "breakout_20",
+   "entry": 0.27245,
+   "stop": 0.27031,
+   "target": 0.27673,
+   "since": "2026-12-12T21:53+03:00",
+   "status": "open"
+  },
   {
    "symbol": "DOT-USD",
    "kind": "crypto",
    "rule": "reclaim_ma20",
    "entry": 0.5443,
-   "stop": 0.52366,
-   "target": 0.58558,
-   "since": "2026-12-12T19:15+03:00",
+   "stop": 0.52368,
+   "target": 0.58555,
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -16,19 +26,19 @@
    "kind": "crypto",
    "rule": "reclaim_ma20",
    "entry": 1.01,
-   "stop": 0.976,
+   "stop": 0.97591,
    "target": 1.077,
-   "since": "2026-12-12T19:15+03:00",
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
    "symbol": "BTC-USD",
    "kind": "crypto",
    "rule": "reclaim_ma20",
-   "entry": 48091.32,
-   "stop": 46566.4,
-   "target": 51141.15,
-   "since": "2026-12-12T19:15+03:00",
+   "entry": 48086.36,
+   "stop": 46560.64,
+   "target": 51137.8,
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -38,7 +48,7 @@
    "entry": 4.626,
    "stop": 4.489,
    "target": 4.9,
-   "since": "2026-12-12T19:15+03:00",
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -48,7 +58,7 @@
    "entry": 161.28,
    "stop": 147.827,
    "target": 188.186,
-   "since": "2026-12-12T19:15+03:00",
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -58,7 +68,7 @@
    "entry": 687.34,
    "stop": 648.48,
    "target": 765.059,
-   "since": "2026-12-12T19:15+03:00",
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -68,7 +78,7 @@
    "entry": 148.86,
    "stop": 129.329,
    "target": 187.922,
-   "since": "2026-12-12T19:15+03:00",
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -78,7 +88,7 @@
    "entry": 128.85,
    "stop": 114.582,
    "target": 157.385,
-   "since": "2026-12-12T19:15+03:00",
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -88,7 +98,7 @@
    "entry": 350.8,
    "stop": 321.873,
    "target": 408.654,
-   "since": "2026-12-12T19:15+03:00",
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -98,7 +108,7 @@
    "entry": 60.77,
    "stop": 58.37,
    "target": 65.569,
-   "since": "2026-12-12T19:15+03:00",
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -108,7 +118,7 @@
    "entry": 45.33,
    "stop": 43.651,
    "target": 48.687,
-   "since": "2026-12-12T19:15+03:00",
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -118,7 +128,7 @@
    "entry": 60.16,
    "stop": 48.884,
    "target": 82.713,
-   "since": "2026-12-12T19:15+03:00",
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -128,7 +138,7 @@
    "entry": 75.55,
    "stop": 68.404,
    "target": 89.842,
-   "since": "2026-12-12T19:15+03:00",
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -138,7 +148,7 @@
    "entry": 164.55,
    "stop": 151.446,
    "target": 190.758,
-   "since": "2026-12-12T19:15+03:00",
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -148,7 +158,7 @@
    "entry": 60.37,
    "stop": 57.216,
    "target": 66.679,
-   "since": "2026-12-12T19:15+03:00",
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -158,27 +168,27 @@
    "entry": 198.47,
    "stop": 191.368,
    "target": 212.674,
-   "since": "2026-12-12T19:15+03:00",
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
    "symbol": "XLM-USD",
    "kind": "crypto",
    "rule": "watch",
-   "entry": 0.1263,
-   "stop": 0.12139,
-   "target": 0.13613,
-   "since": "2026-12-12T19:15+03:00",
+   "entry": 0.12624,
+   "stop": 0.12135,
+   "target": 0.13601,
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
    "symbol": "AVAX-USD",
    "kind": "crypto",
    "rule": "watch",
-   "entry": 5.98,
-   "stop": 5.784,
-   "target": 6.372,
-   "since": "2026-12-12T19:15+03:00",
+   "entry": 5.979,
+   "stop": 5.782,
+   "target": 6.373,
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -186,9 +196,9 @@
    "kind": "crypto",
    "rule": "watch",
    "entry": 40.663,
-   "stop": 38.969,
-   "target": 44.051,
-   "since": "2026-12-12T19:15+03:00",
+   "stop": 38.972,
+   "target": 44.045,
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -196,9 +206,9 @@
    "kind": "crypto",
    "rule": "watch",
    "entry": 466.73,
-   "stop": 454.671,
-   "target": 490.848,
-   "since": "2026-12-12T19:15+03:00",
+   "stop": 454.745,
+   "target": 490.7,
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -206,9 +216,9 @@
    "kind": "crypto",
    "rule": "watch",
    "entry": 193.29,
-   "stop": 186.429,
-   "target": 207.011,
-   "since": "2026-12-12T19:15+03:00",
+   "stop": 186.481,
+   "target": 206.909,
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -218,17 +228,17 @@
    "entry": 0.04931,
    "stop": 0.04772,
    "target": 0.05249,
-   "since": "2026-12-12T19:15+03:00",
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
    "symbol": "ETH-USD",
    "kind": "crypto",
    "rule": "watch",
-   "entry": 1539.76,
-   "stop": 1493.33,
-   "target": 1632.62,
-   "since": "2026-12-12T19:15+03:00",
+   "entry": 1539.72,
+   "stop": 1493.41,
+   "target": 1632.34,
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -238,7 +248,7 @@
    "entry": 3.41e-06,
    "stop": 3.321e-06,
    "target": 3.588e-06,
-   "since": "2026-12-12T19:15+03:00",
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -248,17 +258,17 @@
    "entry": 0.4152,
    "stop": 0.39796,
    "target": 0.44968,
-   "since": "2026-12-12T19:15+03:00",
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
    "symbol": "XRP-USD",
    "kind": "crypto",
    "rule": "watch",
-   "entry": 0.8336,
-   "stop": 0.81143,
-   "target": 0.87794,
-   "since": "2026-12-12T19:15+03:00",
+   "entry": 0.8332,
+   "stop": 0.81103,
+   "target": 0.87754,
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -267,18 +277,18 @@
    "rule": "watch",
    "entry": 0.13346,
    "stop": 0.12955,
-   "target": 0.14127,
-   "since": "2026-12-12T19:15+03:00",
+   "target": 0.14128,
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
    "symbol": "LINK-USD",
    "kind": "crypto",
    "rule": "watch",
-   "entry": 7.69,
-   "stop": 7.436,
-   "target": 8.198,
-   "since": "2026-12-12T19:15+03:00",
+   "entry": 7.693,
+   "stop": 7.44,
+   "target": 8.199,
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -286,9 +296,9 @@
    "kind": "crypto",
    "rule": "watch",
    "entry": 0.05104,
-   "stop": 0.04948,
+   "stop": 0.04949,
    "target": 0.05415,
-   "since": "2026-12-12T19:15+03:00",
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
@@ -296,19 +306,19 @@
    "kind": "crypto",
    "rule": "watch",
    "entry": 63.24,
-   "stop": 61.28,
-   "target": 67.16,
-   "since": "2026-12-12T19:15+03:00",
+   "stop": 61.293,
+   "target": 67.135,
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   },
   {
    "symbol": "NEAR-USD",
    "kind": "crypto",
    "rule": "watch",
-   "entry": 2.995,
-   "stop": 2.863,
-   "target": 3.258,
-   "since": "2026-12-12T19:15+03:00",
+   "entry": 2.996,
+   "stop": 2.864,
+   "target": 3.259,
+   "since": "2026-12-12T21:53+03:00",
    "status": "open"
   }
  ]
