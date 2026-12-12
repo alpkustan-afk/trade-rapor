@@ -298,3 +298,4 @@
 {"symbol": "AMBA", "event": "stop", "level": 31.02, "time": "11.12 23:50", "entry": 31.4, "stop": 31.02, "target": 32.16}
 {"symbol": "EVLV", "event": "target", "level": 5.23, "time": "11.12 23:00", "entry": 5.14, "stop": 5.095, "target": 5.23}
 {"symbol": "PNC", "event": "stop", "level": 199.24, "time": "11.12 23:00", "entry": 200.18, "stop": 199.24, "target": 202.06}
+{"symbol": "AVAX-USD", "event": "triggered", "level": 5.942, "time": "12.12 07:50", "entry": 5.942, "stop": 5.726, "target": 6.374}
