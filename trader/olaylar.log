@@ -304,3 +304,4 @@
 {"symbol": "ETC-USD", "event": "triggered", "level": 4.735, "time": "13.12 10:25", "entry": 4.735, "stop": 4.609, "target": 4.987}
 {"symbol": "LTC-USD", "event": "triggered", "level": 40.663, "time": "13.12 11:45", "entry": 40.663, "stop": 39.072, "target": 43.845}
 {"symbol": "XLM-USD", "event": "triggered", "level": 0.1263, "time": "13.12 11:05", "entry": 0.1263, "stop": 0.12194, "target": 0.13503}
+{"symbol": "ETC-USD", "event": "stop", "level": 4.939, "time": "13.12 13:50", "entry": 5.098, "stop": 4.939, "target": 5.417}
