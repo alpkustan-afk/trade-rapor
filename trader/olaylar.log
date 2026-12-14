@@ -314,3 +314,10 @@
 {"symbol": "HBAR-USD", "event": "triggered", "level": 0.04815, "time": "14.12 05:35", "entry": 0.04815, "stop": 0.04688, "target": 0.0507}
 {"symbol": "FIL-USD", "event": "triggered", "level": 0.4095, "time": "14.12 05:40", "entry": 0.4095, "stop": 0.39467, "target": 0.43917}
 {"symbol": "LINK-USD", "event": "triggered", "level": 7.332, "time": "14.12 09:10", "entry": 7.332, "stop": 7.123, "target": 7.75}
+{"symbol": "AAL", "event": "stop", "level": 12.93, "time": "14.12 19:15", "entry": 13.03, "stop": 12.93, "target": 13.23}
+{"symbol": "AGNC", "event": "stop", "level": 8.105, "time": "14.12 19:40", "entry": 8.19, "stop": 8.105, "target": 8.36}
+{"symbol": "BRVE", "event": "target", "level": 30.38, "time": "14.12 19:10", "entry": 28.33, "stop": 27.305, "target": 30.38}
+{"symbol": "BSX", "event": "target", "level": 45.49, "time": "14.12 19:10", "entry": 44.81, "stop": 44.47, "target": 45.49}
+{"symbol": "C", "event": "stop", "level": 107.87, "time": "14.12 19:25", "entry": 108.61, "stop": 107.87, "target": 110.09}
+{"symbol": "CDE", "event": "target", "level": 12.73, "time": "14.12 19:10", "entry": 12.56, "stop": 12.475, "target": 12.73}
+{"symbol": "CFG", "event": "stop", "level": 55.275, "time": "14.12 19:10", "entry": 55.63, "stop": 55.275, "target": 56.34}
