@@ -321,3 +321,6 @@
 {"symbol": "C", "event": "stop", "level": 107.87, "time": "14.12 19:25", "entry": 108.61, "stop": 107.87, "target": 110.09}
 {"symbol": "CDE", "event": "target", "level": 12.73, "time": "14.12 19:10", "entry": 12.56, "stop": 12.475, "target": 12.73}
 {"symbol": "CFG", "event": "stop", "level": 55.275, "time": "14.12 19:10", "entry": 55.63, "stop": 55.275, "target": 56.34}
+{"symbol": "COF", "event": "stop", "level": 171.095, "time": "14.12 20:10", "entry": 173.08, "stop": 171.095, "target": 177.05}
+{"symbol": "CRC", "event": "stop", "level": 40.175, "time": "14.12 20:10", "entry": 40.64, "stop": 40.175, "target": 41.57}
+{"symbol": "CRNC", "event": "stop", "level": 8.495, "time": "14.12 20:10", "entry": 8.71, "stop": 8.495, "target": 9.14}
