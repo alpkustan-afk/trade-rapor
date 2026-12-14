@@ -308,3 +308,4 @@
 {"symbol": "TRX-USD", "event": "triggered", "level": 0.27553, "time": "13.12 18:35", "entry": 0.27553, "stop": 0.27352, "target": 0.27954}
 {"symbol": "ETC-USD", "event": "triggered", "level": 5.16, "time": "13.12 19:50", "entry": 5.16, "stop": 4.963, "target": 5.554}
 {"symbol": "ETC-USD", "event": "triggered", "level": 5.16, "time": "13.12 21:55", "entry": 5.16, "stop": 4.963, "target": 5.554}
+{"symbol": "DOT-USD", "event": "triggered", "level": 0.5618, "time": "14.12 03:15", "entry": 0.5618, "stop": 0.54309, "target": 0.59923}
