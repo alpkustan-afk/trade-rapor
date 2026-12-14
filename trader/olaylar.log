@@ -309,3 +309,7 @@
 {"symbol": "ETC-USD", "event": "triggered", "level": 5.16, "time": "13.12 19:50", "entry": 5.16, "stop": 4.963, "target": 5.554}
 {"symbol": "ETC-USD", "event": "triggered", "level": 5.16, "time": "13.12 21:55", "entry": 5.16, "stop": 4.963, "target": 5.554}
 {"symbol": "DOT-USD", "event": "triggered", "level": 0.5618, "time": "14.12 03:15", "entry": 0.5618, "stop": 0.54309, "target": 0.59923}
+{"symbol": "TRX-USD", "event": "triggered", "level": 0.2767, "time": "14.12 05:40", "entry": 0.2767, "stop": 0.27481, "target": 0.28048}
+{"symbol": "SHIB-USD", "event": "triggered", "level": 3.29e-06, "time": "14.12 05:40", "entry": 3.29e-06, "stop": 3.218e-06, "target": 3.434e-06}
+{"symbol": "HBAR-USD", "event": "triggered", "level": 0.04815, "time": "14.12 05:35", "entry": 0.04815, "stop": 0.04688, "target": 0.0507}
+{"symbol": "FIL-USD", "event": "triggered", "level": 0.4095, "time": "14.12 05:40", "entry": 0.4095, "stop": 0.39467, "target": 0.43917}
