@@ -324,3 +324,11 @@
 {"symbol": "COF", "event": "stop", "level": 171.095, "time": "14.12 20:10", "entry": 173.08, "stop": 171.095, "target": 177.05}
 {"symbol": "CRC", "event": "stop", "level": 40.175, "time": "14.12 20:10", "entry": 40.64, "stop": 40.175, "target": 41.57}
 {"symbol": "CRNC", "event": "stop", "level": 8.495, "time": "14.12 20:10", "entry": 8.71, "stop": 8.495, "target": 9.14}
+{"symbol": "AGNC", "event": "stop", "level": 8.105, "time": "14.12 22:10", "entry": 8.19, "stop": 8.105, "target": 8.36}
+{"symbol": "BSX", "event": "target", "level": 45.49, "time": "14.12 22:15", "entry": 44.81, "stop": 44.47, "target": 45.49}
+{"symbol": "C", "event": "stop", "level": 107.87, "time": "14.12 22:10", "entry": 108.61, "stop": 107.87, "target": 110.09}
+{"symbol": "COF", "event": "stop", "level": 171.095, "time": "14.12 22:10", "entry": 173.08, "stop": 171.095, "target": 177.05}
+{"symbol": "CRC", "event": "stop", "level": 40.175, "time": "14.12 22:10", "entry": 40.64, "stop": 40.175, "target": 41.57}
+{"symbol": "CRNC", "event": "stop", "level": 8.495, "time": "14.12 22:10", "entry": 8.71, "stop": 8.495, "target": 9.14}
+{"symbol": "DASH", "event": "stop", "level": 174.59, "time": "14.12 22:10", "entry": 176.85, "stop": 174.59, "target": 181.37}
+{"symbol": "LTC-USD", "event": "triggered", "level": 40.749, "time": "14.12 22:15", "entry": 40.749, "stop": 39.268, "target": 43.711}
