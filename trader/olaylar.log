@@ -337,3 +337,4 @@
 {"symbol": "BEPC", "event": "target", "level": 35.16, "time": "14.12 23:05", "entry": 34.43, "stop": 34.065, "target": 35.16}
 {"symbol": "CFG", "event": "stop", "level": 55.275, "time": "14.12 22:55", "entry": 55.63, "stop": 55.275, "target": 56.34}
 {"symbol": "NEAR-USD", "event": "stop", "level": 2.268, "time": "15.12 01:30", "entry": 2.375, "stop": 2.268, "target": 2.588}
+{"symbol": "TRX-USD", "event": "triggered", "level": 0.27914, "time": "15.12 05:35", "entry": 0.27914, "stop": 0.27732, "target": 0.28278}
