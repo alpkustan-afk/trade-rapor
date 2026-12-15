@@ -352,3 +352,15 @@
 {"symbol": "LYB", "event": "stop", "level": 46.63, "time": "15.12 20:35", "entry": 47.2, "stop": 46.63, "target": 48.34}
 {"symbol": "PR", "event": "stop", "level": 18.905, "time": "15.12 20:35", "entry": 19.12, "stop": 18.905, "target": 19.55}
 {"symbol": "TRX-USD", "event": "triggered", "level": 0.27936, "time": "15.12 20:45", "entry": 0.27936, "stop": 0.2774, "target": 0.28329}
+{"symbol": "AXS", "event": "target", "level": 97.11, "time": "15.12 22:00", "entry": 96.31, "stop": 95.91, "target": 97.11}
+{"symbol": "CHRD", "event": "stop", "level": 115.95, "time": "15.12 22:00", "entry": 116.53, "stop": 115.95, "target": 117.69}
+{"symbol": "CHTR", "event": "stop", "level": 175.39, "time": "15.12 22:00", "entry": 176.85, "stop": 175.39, "target": 179.77}
+{"symbol": "COP", "event": "stop", "level": 124.32, "time": "15.12 22:00", "entry": 125.29, "stop": 124.32, "target": 127.23}
+{"symbol": "EQNR", "event": "stop", "level": 35.695, "time": "15.12 23:10", "entry": 35.95, "stop": 35.695, "target": 36.46}
+{"symbol": "EVRG", "event": "stop", "level": 81.585, "time": "15.12 22:00", "entry": 82.22, "stop": 81.585, "target": 83.49}
+{"symbol": "FE", "event": "stop", "level": 44.39, "time": "15.12 22:00", "entry": 44.56, "stop": 44.39, "target": 44.9}
+{"symbol": "FR", "event": "stop", "level": 55.65, "time": "15.12 22:00", "entry": 56.03, "stop": 55.65, "target": 56.79}
+{"symbol": "PR", "event": "stop", "level": 18.905, "time": "15.12 22:00", "entry": 19.12, "stop": 18.905, "target": 19.55}
+{"symbol": "TRLV", "event": "stop", "level": 10.445, "time": "15.12 23:15", "entry": 10.68, "stop": 10.445, "target": 11.15}
+{"symbol": "ADM", "event": "stop", "level": 61.675, "time": "15.12 22:00", "entry": 62.14, "stop": 61.675, "target": 63.07}
+{"symbol": "TRX-USD", "event": "triggered", "level": 0.27936, "time": "15.12 22:05", "entry": 0.27936, "stop": 0.27738, "target": 0.2833}
