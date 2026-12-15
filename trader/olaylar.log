@@ -364,3 +364,4 @@
 {"symbol": "TRLV", "event": "stop", "level": 10.445, "time": "15.12 23:15", "entry": 10.68, "stop": 10.445, "target": 11.15}
 {"symbol": "ADM", "event": "stop", "level": 61.675, "time": "15.12 22:00", "entry": 62.14, "stop": 61.675, "target": 63.07}
 {"symbol": "TRX-USD", "event": "triggered", "level": 0.27936, "time": "15.12 22:05", "entry": 0.27936, "stop": 0.27738, "target": 0.2833}
+{"symbol": "AFL", "event": "stop", "level": 111.655, "time": "15.12 23:40", "entry": 112.32, "stop": 111.655, "target": 113.65}
