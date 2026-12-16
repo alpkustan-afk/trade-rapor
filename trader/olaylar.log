@@ -391,3 +391,9 @@
 {"symbol": "CHTR", "event": "stop", "level": 172.37, "time": "16.12 21:25", "entry": 174.07, "stop": 172.37, "target": 177.47}
 {"symbol": "CRK", "event": "target", "level": 10.17, "time": "16.12 21:50", "entry": 10.01, "stop": 9.93, "target": 10.17}
 {"symbol": "NHP", "event": "target", "level": 16.52, "time": "16.12 22:30", "entry": 16.06, "stop": 15.83, "target": 16.52}
+{"symbol": "AMGN", "event": "target", "level": 468.51, "time": "16.12 22:40", "entry": 463.77, "stop": 461.4, "target": 468.51}
+{"symbol": "AVTR", "event": "target", "level": 13.16, "time": "16.12 22:40", "entry": 13.04, "stop": 12.98, "target": 13.16}
+{"symbol": "GRND", "event": "stop", "level": 17.465, "time": "16.12 22:40", "entry": 17.57, "stop": 17.465, "target": 17.78}
+{"symbol": "LOVE", "event": "stop", "level": 5.955, "time": "16.12 22:40", "entry": 6.18, "stop": 5.955, "target": 6.63}
+{"symbol": "RSI", "event": "stop", "level": 12.88, "time": "16.12 22:40", "entry": 13.02, "stop": 12.88, "target": 13.3}
+{"symbol": "CHTR", "event": "stop", "level": 172.37, "time": "16.12 22:40", "entry": 174.07, "stop": 172.37, "target": 177.47}
