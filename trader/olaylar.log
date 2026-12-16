@@ -372,3 +372,6 @@
 {"symbol": "CRK", "event": "stop", "level": 9.93, "time": "16.12 18:55", "entry": 10.01, "stop": 9.93, "target": 10.17}
 {"symbol": "RSI", "event": "stop", "level": 12.88, "time": "16.12 18:35", "entry": 13.02, "stop": 12.88, "target": 13.3}
 {"symbol": "UGI", "event": "target", "level": 31.47, "time": "16.12 18:20", "entry": 31.17, "stop": 31.02, "target": 31.47}
+{"symbol": "GRND", "event": "stop", "level": 17.465, "time": "16.12 19:15", "entry": 17.57, "stop": 17.465, "target": 17.78}
+{"symbol": "LOVE", "event": "stop", "level": 5.955, "time": "16.12 19:15", "entry": 6.18, "stop": 5.955, "target": 6.63}
+{"symbol": "CHTR", "event": "stop", "level": 172.37, "time": "16.12 19:15", "entry": 174.07, "stop": 172.37, "target": 177.47}
