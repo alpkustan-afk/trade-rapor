@@ -367,3 +367,8 @@
 {"symbol": "AFL", "event": "stop", "level": 111.655, "time": "15.12 23:40", "entry": 112.32, "stop": 111.655, "target": 113.65}
 {"symbol": "GRND", "event": "stop", "level": 17.465, "time": "16.12 18:10", "entry": 17.57, "stop": 17.465, "target": 17.78}
 {"symbol": "LOVE", "event": "stop", "level": 5.955, "time": "16.12 18:15", "entry": 6.18, "stop": 5.955, "target": 6.63}
+{"symbol": "AMGN", "event": "target", "level": 468.51, "time": "16.12 18:25", "entry": 463.77, "stop": 461.4, "target": 468.51}
+{"symbol": "AVTR", "event": "target", "level": 13.16, "time": "16.12 18:25", "entry": 13.04, "stop": 12.98, "target": 13.16}
+{"symbol": "CRK", "event": "stop", "level": 9.93, "time": "16.12 18:55", "entry": 10.01, "stop": 9.93, "target": 10.17}
+{"symbol": "RSI", "event": "stop", "level": 12.88, "time": "16.12 18:35", "entry": 13.02, "stop": 12.88, "target": 13.3}
+{"symbol": "UGI", "event": "target", "level": 31.47, "time": "16.12 18:20", "entry": 31.17, "stop": 31.02, "target": 31.47}
