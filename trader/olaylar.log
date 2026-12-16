@@ -381,3 +381,5 @@
 {"symbol": "GNW", "event": "target", "level": 6.9, "time": "16.12 19:50", "entry": 6.83, "stop": 6.795, "target": 6.9}
 {"symbol": "ICLR", "event": "target", "level": 206.66, "time": "16.12 20:25", "entry": 201.99, "stop": 199.655, "target": 206.66}
 {"symbol": "RSI", "event": "stop", "level": 12.88, "time": "16.12 19:50", "entry": 13.02, "stop": 12.88, "target": 13.3}
+{"symbol": "GRND", "event": "stop", "level": 17.465, "time": "16.12 20:40", "entry": 17.57, "stop": 17.465, "target": 17.78}
+{"symbol": "LOVE", "event": "stop", "level": 5.955, "time": "16.12 20:55", "entry": 6.18, "stop": 5.955, "target": 6.63}
