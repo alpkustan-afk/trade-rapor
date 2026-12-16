@@ -365,3 +365,5 @@
 {"symbol": "ADM", "event": "stop", "level": 61.675, "time": "15.12 22:00", "entry": 62.14, "stop": 61.675, "target": 63.07}
 {"symbol": "TRX-USD", "event": "triggered", "level": 0.27936, "time": "15.12 22:05", "entry": 0.27936, "stop": 0.27738, "target": 0.2833}
 {"symbol": "AFL", "event": "stop", "level": 111.655, "time": "15.12 23:40", "entry": 112.32, "stop": 111.655, "target": 113.65}
+{"symbol": "GRND", "event": "stop", "level": 17.465, "time": "16.12 18:10", "entry": 17.57, "stop": 17.465, "target": 17.78}
+{"symbol": "LOVE", "event": "stop", "level": 5.955, "time": "16.12 18:15", "entry": 6.18, "stop": 5.955, "target": 6.63}
