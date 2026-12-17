@@ -425,3 +425,8 @@
 {"symbol": "COP", "event": "target", "level": 126.88, "time": "17.12 21:25", "entry": 125.97, "stop": 125.515, "target": 126.88}
 {"symbol": "FIL-USD", "event": "triggered", "level": 0.4253, "time": "17.12 21:25", "entry": 0.4253, "stop": 0.40796, "target": 0.45998}
 {"symbol": "ETH-USD", "event": "triggered", "level": 1490.29, "time": "17.12 21:30", "entry": 1490.29, "stop": 1436.01, "target": 1598.85}
+{"symbol": "ADI", "event": "target", "level": 360.62, "time": "17.12 23:35", "entry": 353.55, "stop": 350.015, "target": 360.62}
+{"symbol": "AVGO", "event": "target", "level": 387.7, "time": "17.12 23:55", "entry": 376.81, "stop": 371.365, "target": 387.7}
+{"symbol": "ADA-USD", "event": "triggered", "level": 0.13043, "time": "17.12 23:20", "entry": 0.13043, "stop": 0.12621, "target": 0.13888}
+{"symbol": "XRP-USD", "event": "triggered", "level": 0.7837, "time": "17.12 23:15", "entry": 0.7837, "stop": 0.76057, "target": 0.82996}
+{"symbol": "SHIB-USD", "event": "triggered", "level": 3.28e-06, "time": "17.12 23:15", "entry": 3.28e-06, "stop": 3.191e-06, "target": 3.459e-06}
