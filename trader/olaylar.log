@@ -431,3 +431,4 @@
 {"symbol": "XRP-USD", "event": "triggered", "level": 0.7837, "time": "17.12 23:15", "entry": 0.7837, "stop": 0.76057, "target": 0.82996}
 {"symbol": "SHIB-USD", "event": "triggered", "level": 3.28e-06, "time": "17.12 23:15", "entry": 3.28e-06, "stop": 3.191e-06, "target": 3.459e-06}
 {"symbol": "HBAR-USD", "event": "triggered", "level": 0.04795, "time": "18.12 00:55", "entry": 0.04795, "stop": 0.04645, "target": 0.05095}
+{"symbol": "XLM-USD", "event": "triggered", "level": 0.122, "time": "18.12 01:50", "entry": 0.122, "stop": 0.11823, "target": 0.12953}
