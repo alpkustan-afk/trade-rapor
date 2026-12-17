@@ -405,3 +405,4 @@
 {"symbol": "ADA-USD", "event": "triggered", "level": 0.12649, "time": "17.12 12:35", "entry": 0.12649, "stop": 0.12253, "target": 0.13441}
 {"symbol": "FIL-USD", "event": "triggered", "level": 0.4101, "time": "17.12 13:15", "entry": 0.4101, "stop": 0.39325, "target": 0.4438}
 {"symbol": "ADA-USD", "event": "triggered", "level": 0.12649, "time": "17.12 13:15", "entry": 0.12649, "stop": 0.12253, "target": 0.13441}
+{"symbol": "DOT-USD", "event": "triggered", "level": 0.5748, "time": "17.12 15:35", "entry": 0.5748, "stop": 0.55255, "target": 0.6193}
