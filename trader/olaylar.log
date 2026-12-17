@@ -410,3 +410,7 @@
 {"symbol": "BCS", "event": "target", "level": 20.22, "time": "17.12 18:44", "entry": 20.08, "stop": 20.01, "target": 20.22}
 {"symbol": "CCJ", "event": "stop", "level": 66.33, "time": "17.12 18:30", "entry": 66.97, "stop": 66.33, "target": 68.25}
 {"symbol": "DOT-USD", "event": "triggered", "level": 0.5748, "time": "17.12 18:10", "entry": 0.5748, "stop": 0.55253, "target": 0.61933}
+{"symbol": "FIL-USD", "event": "target", "level": 0.45317, "time": "17.12 19:45", "entry": 0.4181, "stop": 0.40057, "target": 0.45317}
+{"symbol": "BMNR", "event": "target", "level": 12.14, "time": "17.12 20:00", "entry": 11.7, "stop": 11.48, "target": 12.14}
+{"symbol": "SOL-USD", "event": "triggered", "level": 58.25, "time": "17.12 20:05", "entry": 58.25, "stop": 56.374, "target": 62.002}
+{"symbol": "ETH-USD", "event": "triggered", "level": 1488.98, "time": "17.12 20:05", "entry": 1488.98, "stop": 1437.05, "target": 1592.83}
