@@ -414,3 +414,7 @@
 {"symbol": "BMNR", "event": "target", "level": 12.14, "time": "17.12 20:00", "entry": 11.7, "stop": 11.48, "target": 12.14}
 {"symbol": "SOL-USD", "event": "triggered", "level": 58.25, "time": "17.12 20:05", "entry": 58.25, "stop": 56.374, "target": 62.002}
 {"symbol": "ETH-USD", "event": "triggered", "level": 1488.98, "time": "17.12 20:05", "entry": 1488.98, "stop": 1437.05, "target": 1592.83}
+{"symbol": "AMD", "event": "target", "level": 499.54, "time": "17.12 21:00", "entry": 485.43, "stop": 478.375, "target": 499.54}
+{"symbol": "BHP", "event": "target", "level": 72.85, "time": "17.12 20:15", "entry": 72.36, "stop": 72.115, "target": 72.85}
+{"symbol": "CCJ", "event": "stop", "level": 66.33, "time": "17.12 20:15", "entry": 66.97, "stop": 66.33, "target": 68.25}
+{"symbol": "ADA-USD", "event": "triggered", "level": 0.13046, "time": "17.12 20:15", "entry": 0.13046, "stop": 0.12625, "target": 0.13889}
