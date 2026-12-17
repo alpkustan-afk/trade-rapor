@@ -402,3 +402,4 @@
 {"symbol": "AVAX-USD", "event": "triggered", "level": 5.839, "time": "17.12 08:40", "entry": 5.839, "stop": 5.654, "target": 6.209}
 {"symbol": "LINK-USD", "event": "triggered", "level": 7.348, "time": "17.12 08:35", "entry": 7.348, "stop": 7.085, "target": 7.873}
 {"symbol": "FIL-USD", "event": "triggered", "level": 0.4101, "time": "17.12 11:25", "entry": 0.4101, "stop": 0.39267, "target": 0.44497}
+{"symbol": "ADA-USD", "event": "triggered", "level": 0.12649, "time": "17.12 12:35", "entry": 0.12649, "stop": 0.12253, "target": 0.13441}
