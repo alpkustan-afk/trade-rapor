@@ -435,3 +435,6 @@
 {"symbol": "HBAR-USD", "event": "triggered", "level": 0.04795, "time": "18.12 04:00", "entry": 0.04795, "stop": 0.04645, "target": 0.05096}
 {"symbol": "ATI", "event": "stop", "level": 209.565, "time": "18.12 18:05", "entry": 211.52, "stop": 209.565, "target": 215.43}
 {"symbol": "LINK-USD", "event": "triggered", "level": 7.667, "time": "18.12 18:10", "entry": 7.667, "stop": 7.402, "target": 8.197}
+{"symbol": "MU", "event": "stop", "level": 765.979, "time": "18.12 18:30", "entry": 859.81, "stop": 765.979, "target": 1047.47}
+{"symbol": "ADTN", "event": "stop", "level": 6.755, "time": "18.12 18:30", "entry": 7.11, "stop": 6.755, "target": 7.82}
+{"symbol": "BXP", "event": "stop", "level": 62.84, "time": "18.12 18:20", "entry": 63.26, "stop": 62.84, "target": 64.1}
