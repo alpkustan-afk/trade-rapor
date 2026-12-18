@@ -447,3 +447,4 @@
 {"symbol": "APH", "event": "target", "level": 78.98, "time": "18.12 22:40", "entry": 77.71, "stop": 77.075, "target": 78.98}
 {"symbol": "APPN", "event": "stop", "level": 56.125, "time": "18.12 22:45", "entry": 57.92, "stop": 56.125, "target": 61.51}
 {"symbol": "BXP", "event": "stop", "level": 62.84, "time": "18.12 22:45", "entry": 63.26, "stop": 62.84, "target": 64.1}
+{"symbol": "ETC-USD", "event": "triggered", "level": 4.82, "time": "19.12 00:40", "entry": 4.82, "stop": 4.666, "target": 5.128}
