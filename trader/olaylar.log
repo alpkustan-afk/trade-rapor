@@ -441,3 +441,4 @@
 {"symbol": "APH", "event": "stop", "level": 77.075, "time": "18.12 19:15", "entry": 77.71, "stop": 77.075, "target": 78.98}
 {"symbol": "AXP", "event": "target", "level": 304.88, "time": "18.12 19:30", "entry": 301.87, "stop": 300.365, "target": 304.88}
 {"symbol": "ETH-USD", "event": "triggered", "level": 1503.73, "time": "18.12 19:40", "entry": 1503.73, "stop": 1444.67, "target": 1621.84}
+{"symbol": "BTSG", "event": "stop", "level": 68.59, "time": "18.12 20:50", "entry": 69.08, "stop": 68.59, "target": 70.06}
