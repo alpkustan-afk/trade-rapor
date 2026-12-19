@@ -495,3 +495,4 @@
 {"symbol": "XRP-USD", "event": "triggered", "level": 0.7916, "time": "19.12 06:55", "entry": 0.7916, "stop": 0.76785, "target": 0.8391}
 {"symbol": "LTC-USD", "event": "triggered", "level": 42.877, "time": "19.12 09:10", "entry": 42.877, "stop": 41.3, "target": 46.031}
 {"symbol": "XRP-USD", "event": "triggered", "level": 0.7938, "time": "19.12 09:10", "entry": 0.7938, "stop": 0.76914, "target": 0.84311}
+{"symbol": "TRX-USD", "event": "triggered", "level": 0.28272, "time": "19.12 11:05", "entry": 0.28272, "stop": 0.28049, "target": 0.28718}
