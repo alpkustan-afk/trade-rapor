@@ -496,3 +496,7 @@
 {"symbol": "LTC-USD", "event": "triggered", "level": 42.877, "time": "19.12 09:10", "entry": 42.877, "stop": 41.3, "target": 46.031}
 {"symbol": "XRP-USD", "event": "triggered", "level": 0.7938, "time": "19.12 09:10", "entry": 0.7938, "stop": 0.76914, "target": 0.84311}
 {"symbol": "TRX-USD", "event": "triggered", "level": 0.28272, "time": "19.12 11:05", "entry": 0.28272, "stop": 0.28049, "target": 0.28718}
+{"symbol": "ATOM-USD", "event": "triggered", "level": 0.9946, "time": "19.12 11:40", "entry": 0.9946, "stop": 0.96442, "target": 1.055}
+{"symbol": "AVAX-USD", "event": "triggered", "level": 6.194, "time": "19.12 11:40", "entry": 6.194, "stop": 6.017, "target": 6.548}
+{"symbol": "HBAR-USD", "event": "triggered", "level": 0.04899, "time": "19.12 11:40", "entry": 0.04899, "stop": 0.04747, "target": 0.05203}
+{"symbol": "ADA-USD", "event": "triggered", "level": 0.13585, "time": "19.12 12:05", "entry": 0.13585, "stop": 0.13156, "target": 0.14443}
