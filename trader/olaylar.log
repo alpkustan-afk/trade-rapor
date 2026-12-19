@@ -488,3 +488,8 @@
 {"symbol": "NEAR-USD", "event": "triggered", "level": 2.389, "time": "19.12 05:45", "entry": 2.389, "stop": 2.287, "target": 2.594}
 {"symbol": "BTC-USD", "event": "triggered", "level": 46438.81, "time": "19.12 05:45", "entry": 46438.81, "stop": 44863.96, "target": 49588.51}
 {"symbol": "FIL-USD", "event": "triggered", "level": 0.4774, "time": "19.12 05:45", "entry": 0.4774, "stop": 0.45368, "target": 0.52484}
+{"symbol": "AVAX-USD", "event": "triggered", "level": 6.09, "time": "19.12 06:40", "entry": 6.09, "stop": 5.911, "target": 6.448}
+{"symbol": "BNB-USD", "event": "triggered", "level": 447.29, "time": "19.12 06:40", "entry": 447.29, "stop": 435.325, "target": 471.22}
+{"symbol": "SOL-USD", "event": "triggered", "level": 58.56, "time": "19.12 06:40", "entry": 58.56, "stop": 56.479, "target": 62.723}
+{"symbol": "LTC-USD", "event": "triggered", "level": 42.877, "time": "19.12 07:00", "entry": 42.877, "stop": 41.297, "target": 46.037}
+{"symbol": "XRP-USD", "event": "triggered", "level": 0.7916, "time": "19.12 06:55", "entry": 0.7916, "stop": 0.76785, "target": 0.8391}
