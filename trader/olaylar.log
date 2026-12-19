@@ -459,3 +459,7 @@
 {"symbol": "LINK-USD", "event": "triggered", "level": 7.828, "time": "19.12 01:45", "entry": 7.828, "stop": 7.553, "target": 8.377}
 {"symbol": "DOGE-USD", "event": "triggered", "level": 0.04794, "time": "19.12 01:40", "entry": 0.04794, "stop": 0.04625, "target": 0.05132}
 {"symbol": "ETC-USD", "event": "triggered", "level": 4.82, "time": "19.12 02:05", "entry": 4.82, "stop": 4.666, "target": 5.128}
+{"symbol": "ETH-USD", "event": "triggered", "level": 1508.04, "time": "19.12 02:35", "entry": 1508.04, "stop": 1450.24, "target": 1623.63}
+{"symbol": "LINK-USD", "event": "triggered", "level": 7.828, "time": "19.12 02:35", "entry": 7.828, "stop": 7.554, "target": 8.377}
+{"symbol": "DOGE-USD", "event": "triggered", "level": 0.04794, "time": "19.12 02:35", "entry": 0.04794, "stop": 0.04625, "target": 0.05132}
+{"symbol": "ADA-USD", "event": "triggered", "level": 0.13131, "time": "19.12 03:00", "entry": 0.13131, "stop": 0.12696, "target": 0.14001}
