@@ -509,3 +509,4 @@
 {"symbol": "TRX-USD", "event": "triggered", "level": 0.28285, "time": "19.12 17:55", "entry": 0.28285, "stop": 0.28082, "target": 0.28693}
 {"symbol": "BNB-USD", "event": "triggered", "level": 457.1, "time": "19.12 18:05", "entry": 457.1, "stop": 445.397, "target": 480.506}
 {"symbol": "BTC-USD", "event": "triggered", "level": 47419.07, "time": "19.12 18:30", "entry": 47419.07, "stop": 45898.14, "target": 50460.93}
+{"symbol": "LTC-USD", "event": "triggered", "level": 43.842, "time": "19.12 23:30", "entry": 43.842, "stop": 42.358, "target": 46.811}
