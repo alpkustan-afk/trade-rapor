@@ -1,5 +1,5 @@
 {
- "created_at": "2026-12-19T07:20+03:00",
+ "created_at": "2026-12-19T08:59+03:00",
  "crypto": [
   {
    "symbol": "FIL-USD",
@@ -11,7 +11,7 @@
    "rule": "breakout_20",
    "rule_tr": "20 mumluk zirve kirilimi",
    "bar_close_utc": "2026-12-19T00:00:00+00:00",
-   "last_price": 0.4774,
+   "last_price": 0.4739,
    "entry": 0.4787,
    "stop": 0.45484,
    "target": 0.52642,
@@ -36,7 +36,7 @@
    "rule": "breakout_20",
    "rule_tr": "20 mumluk zirve kirilimi",
    "bar_close_utc": "2026-12-19T00:00:00+00:00",
-   "last_price": 2.435,
+   "last_price": 2.446,
    "entry": 2.436,
    "stop": 2.33,
    "target": 2.647,
@@ -61,7 +61,7 @@
    "rule": "breakout_20",
    "rule_tr": "20 mumluk zirve kirilimi",
    "bar_close_utc": "2026-12-19T00:00:00+00:00",
-   "last_price": 1557.18,
+   "last_price": 1566.44,
    "entry": 1556.91,
    "stop": 1495.97,
    "target": 1678.79,
@@ -86,7 +86,7 @@
    "rule": "breakout_20",
    "rule_tr": "20 mumluk zirve kirilimi",
    "bar_close_utc": "2026-12-19T00:00:00+00:00",
-   "last_price": 0.5948,
+   "last_price": 0.5923,
    "entry": 0.593,
    "stop": 0.57078,
    "target": 0.63745,
@@ -102,6 +102,31 @@
    }
   },
   {
+   "symbol": "SOL-USD",
+   "kind": "crypto",
+   "bar": "4 saatlik",
+   "rules": [
+    "breakout_20"
+   ],
+   "rule": "breakout_20",
+   "rule_tr": "20 mumluk zirve kirilimi",
+   "bar_close_utc": "2026-12-19T00:00:00+00:00",
+   "last_price": 60.16,
+   "entry": 59.79,
+   "stop": 57.618,
+   "target": 64.133,
+   "risk_pct": 3.63,
+   "reward_pct": 7.26,
+   "rsi": 66.3,
+   "history": {
+    "fired": 2,
+    "target": 0,
+    "stop": 2,
+    "neither": 0,
+    "look": 12
+   }
+  },
+  {
    "symbol": "DOGE-USD",
    "kind": "crypto",
    "bar": "4 saatlik",
@@ -111,7 +136,7 @@
    "rule": "breakout_20",
    "rule_tr": "20 mumluk zirve kirilimi",
    "bar_close_utc": "2026-12-19T00:00:00+00:00",
-   "last_price": 0.04951,
+   "last_price": 0.04963,
    "entry": 0.04952,
    "stop": 0.04773,
    "target": 0.05309,
@@ -136,7 +161,7 @@
    "rule": "breakout_20",
    "rule_tr": "20 mumluk zirve kirilimi",
    "bar_close_utc": "2026-12-19T00:00:00+00:00",
-   "last_price": 7.967,
+   "last_price": 8.013,
    "entry": 7.992,
    "stop": 7.71,
    "target": 8.557,
@@ -161,7 +186,7 @@
    "rule": "breakout_20",
    "rule_tr": "20 mumluk zirve kirilimi",
    "bar_close_utc": "2026-12-19T00:00:00+00:00",
-   "last_price": 47000.93,
+   "last_price": 47034.06,
    "entry": 46896.26,
    "stop": 45265.87,
    "target": 50157.04,
@@ -186,7 +211,7 @@
    "rule": "breakout_20",
    "rule_tr": "20 mumluk zirve kirilimi",
    "bar_close_utc": "2026-12-19T00:00:00+00:00",
-   "last_price": 0.13464,
+   "last_price": 0.13553,
    "entry": 0.1347,
    "stop": 0.13026,
    "target": 0.14358,
@@ -211,7 +236,7 @@
    "rule": "breakout_20",
    "rule_tr": "20 mumluk zirve kirilimi",
    "bar_close_utc": "2026-12-19T00:00:00+00:00",
-   "last_price": 5.064,
+   "last_price": 5.031,
    "entry": 5.039,
    "stop": 4.876,
    "target": 5.366,
@@ -236,7 +261,7 @@
    "rule": "breakout_20",
    "rule_tr": "20 mumluk zirve kirilimi",
    "bar_close_utc": "2026-12-19T00:00:00+00:00",
-   "last_price": 0.04849,
+   "last_price": 0.04859,
    "entry": 0.04828,
    "stop": 0.04673,
    "target": 0.05138,
@@ -261,7 +286,7 @@
    "rule": "breakout_20",
    "rule_tr": "20 mumluk zirve kirilimi",
    "bar_close_utc": "2026-12-19T00:00:00+00:00",
-   "last_price": 0.9864,
+   "last_price": 0.9867,
    "entry": 0.9895,
    "stop": 0.9583,
    "target": 1.052,
@@ -273,6 +298,31 @@
     "target": 0,
     "stop": 0,
     "neither": 1,
+    "look": 12
+   }
+  },
+  {
+   "symbol": "AVAX-USD",
+   "kind": "crypto",
+   "bar": "4 saatlik",
+   "rules": [
+    "breakout_20"
+   ],
+   "rule": "breakout_20",
+   "rule_tr": "20 mumluk zirve kirilimi",
+   "bar_close_utc": "2026-12-19T00:00:00+00:00",
+   "last_price": 6.144,
+   "entry": 6.128,
+   "stop": 5.947,
+   "target": 6.489,
+   "risk_pct": 2.95,
+   "reward_pct": 5.9,
+   "rsi": 68.5,
+   "history": {
+    "fired": 7,
+    "target": 0,
+    "stop": 3,
+    "neither": 4,
     "look": 12
    }
   },
@@ -302,6 +352,31 @@
    }
   },
   {
+   "symbol": "BNB-USD",
+   "kind": "crypto",
+   "bar": "4 saatlik",
+   "rules": [
+    "breakout_20"
+   ],
+   "rule": "breakout_20",
+   "rule_tr": "20 mumluk zirve kirilimi",
+   "bar_close_utc": "2026-12-19T00:00:00+00:00",
+   "last_price": 453.27,
+   "entry": 451.59,
+   "stop": 439.2,
+   "target": 476.369,
+   "risk_pct": 2.74,
+   "reward_pct": 5.49,
+   "rsi": 62.2,
+   "history": {
+    "fired": 1,
+    "target": 0,
+    "stop": 0,
+    "neither": 1,
+    "look": 12
+   }
+  },
+  {
    "symbol": "BCH-USD",
    "kind": "crypto",
    "bar": "4 saatlik",
@@ -311,7 +386,7 @@
    "rule": "reclaim_ma20",
    "rule_tr": "20'lik ortalamanin ustune donus",
    "bar_close_utc": "2026-12-19T00:00:00+00:00",
-   "last_price": 185.85,
+   "last_price": 186.51,
    "entry": 186.14,
    "stop": 179.697,
    "target": 199.025,
@@ -329,6 +404,30 @@
  ],
  "crypto_watch": [
   {
+   "symbol": "LTC-USD",
+   "kind": "crypto",
+   "bar": "4 saatlik",
+   "rules": [],
+   "rule": "watch",
+   "rule_tr": "Izleme: 20 mumluk zirve kirilimi bekleniyor",
+   "bar_close_utc": "2026-12-19T00:00:00+00:00",
+   "last_price": 42.786,
+   "entry": 42.877,
+   "stop": 41.3,
+   "target": 46.031,
+   "risk_pct": 3.68,
+   "reward_pct": 7.36,
+   "distance_pct": 0.18,
+   "rsi": 66.6,
+   "history": {
+    "fired": 8,
+    "target": 0,
+    "stop": 4,
+    "neither": 4,
+    "look": 12
+   }
+  },
+  {
    "symbol": "TRX-USD",
    "kind": "crypto",
    "bar": "4 saatlik",
@@ -336,7 +435,7 @@
    "rule": "watch",
    "rule_tr": "Izleme: 20 mumluk zirve kirilimi bekleniyor",
    "bar_close_utc": "2026-12-19T00:00:00+00:00",
-   "last_price": 0.28205,
+   "last_price": 0.2821,
    "entry": 0.28272,
    "stop": 0.28049,
    "target": 0.28718,
@@ -353,6 +452,30 @@
    }
   },
   {
+   "symbol": "XRP-USD",
+   "kind": "crypto",
+   "bar": "4 saatlik",
+   "rules": [],
+   "rule": "watch",
+   "rule_tr": "Izleme: 20 mumluk zirve kirilimi bekleniyor",
+   "bar_close_utc": "2026-12-19T00:00:00+00:00",
+   "last_price": 0.7926,
+   "entry": 0.7938,
+   "stop": 0.76914,
+   "target": 0.84311,
+   "risk_pct": 3.11,
+   "reward_pct": 6.21,
+   "distance_pct": 0.29,
+   "rsi": 63.7,
+   "history": {
+    "fired": 5,
+    "target": 0,
+    "stop": 5,
+    "neither": 0,
+    "look": 12
+   }
+  },
+  {
    "symbol": "XLM-USD",
    "kind": "crypto",
    "bar": "4 saatlik",
@@ -360,7 +483,7 @@
    "rule": "watch",
    "rule_tr": "Izleme: 20 mumluk zirve kirilimi bekleniyor",
    "bar_close_utc": "2026-12-19T00:00:00+00:00",
-   "last_price": 0.12119,
+   "last_price": 0.12106,
    "entry": 0.12284,
    "stop": 0.11883,
    "target": 0.13085,
@@ -379,7 +502,7 @@
  ],
  "stocks": [
   {
-   "symbol": "COHR",
+   "symbol": "APP",
    "kind": "stock",
    "bar": "gunluk",
    "rules": [
@@ -388,23 +511,23 @@
    "rule": "breakout_20",
    "rule_tr": "20 mumluk zirve kirilimi",
    "bar_close_utc": "2026-12-18T14:30:00+00:00",
-   "last_price": 293.34,
-   "entry": 293.34,
-   "stop": 259.351,
-   "target": 361.319,
-   "risk_pct": 11.59,
-   "reward_pct": 23.17,
-   "rsi": 65.0,
+   "last_price": 491.71,
+   "entry": 491.71,
+   "stop": 450.986,
+   "target": 573.157,
+   "risk_pct": 8.28,
+   "reward_pct": 16.56,
+   "rsi": 72.2,
    "history": {
-    "fired": 15,
+    "fired": 10,
     "target": 1,
-    "stop": 11,
-    "neither": 3,
+    "stop": 9,
+    "neither": 0,
     "look": 12
    }
   },
   {
-   "symbol": "ARM",
+   "symbol": "PANW",
    "kind": "stock",
    "bar": "gunluk",
    "rules": [
@@ -413,18 +536,18 @@
    "rule": "breakout_20",
    "rule_tr": "20 mumluk zirve kirilimi",
    "bar_close_utc": "2026-12-18T14:30:00+00:00",
-   "last_price": 195.25,
-   "entry": 195.25,
-   "stop": 174.292,
-   "target": 237.165,
-   "risk_pct": 10.73,
-   "reward_pct": 21.47,
-   "rsi": 57.8,
+   "last_price": 487.45,
+   "entry": 487.45,
+   "stop": 449.585,
+   "target": 563.18,
+   "risk_pct": 7.77,
+   "reward_pct": 15.54,
+   "rsi": 70.0,
    "history": {
-    "fired": 18,
+    "fired": 26,
     "target": 12,
-    "stop": 5,
-    "neither": 1,
+    "stop": 12,
+    "neither": 2,
     "look": 12
    }
   },
@@ -449,6 +572,31 @@
     "fired": 15,
     "target": 4,
     "stop": 7,
+    "neither": 4,
+    "look": 12
+   }
+  },
+  {
+   "symbol": "SPCX",
+   "kind": "stock",
+   "bar": "gunluk",
+   "rules": [
+    "breakout_20"
+   ],
+   "rule": "breakout_20",
+   "rule_tr": "20 mumluk zirve kirilimi",
+   "bar_close_utc": "2026-12-18T14:30:00+00:00",
+   "last_price": 154.0,
+   "entry": 154.0,
+   "stop": 142.851,
+   "target": 176.298,
+   "risk_pct": 7.24,
+   "reward_pct": 14.48,
+   "rsi": 62.7,
+   "history": {
+    "fired": 6,
+    "target": 0,
+    "stop": 2,
     "neither": 4,
     "look": 12
    }
@@ -502,9 +650,161 @@
     "neither": 3,
     "look": 12
    }
+  },
+  {
+   "symbol": "META",
+   "kind": "stock",
+   "bar": "gunluk",
+   "rules": [
+    "breakout_20"
+   ],
+   "rule": "breakout_20",
+   "rule_tr": "20 mumluk zirve kirilimi",
+   "bar_close_utc": "2026-12-18T14:30:00+00:00",
+   "last_price": 712.46,
+   "entry": 712.46,
+   "stop": 674.069,
+   "target": 789.242,
+   "risk_pct": 5.39,
+   "reward_pct": 10.78,
+   "rsi": 64.8,
+   "history": {
+    "fired": 14,
+    "target": 3,
+    "stop": 7,
+    "neither": 4,
+    "look": 12
+   }
+  },
+  {
+   "symbol": "NVDA",
+   "kind": "stock",
+   "bar": "gunluk",
+   "rules": [
+    "reclaim_ma20"
+   ],
+   "rule": "reclaim_ma20",
+   "rule_tr": "20'lik ortalamanin ustune donus",
+   "bar_close_utc": "2026-12-18T14:30:00+00:00",
+   "last_price": 141.22,
+   "entry": 141.22,
+   "stop": 127.045,
+   "target": 169.57,
+   "risk_pct": 10.04,
+   "reward_pct": 20.07,
+   "rsi": 46.1,
+   "history": {
+    "fired": 10,
+    "target": 3,
+    "stop": 5,
+    "neither": 2,
+    "look": 12
+   }
+  },
+  {
+   "symbol": "TSLA",
+   "kind": "stock",
+   "bar": "gunluk",
+   "rules": [
+    "reclaim_ma20"
+   ],
+   "rule": "reclaim_ma20",
+   "rule_tr": "20'lik ortalamanin ustune donus",
+   "bar_close_utc": "2026-12-18T14:30:00+00:00",
+   "last_price": 393.33,
+   "entry": 393.33,
+   "stop": 365.61,
+   "target": 448.769,
+   "risk_pct": 7.05,
+   "reward_pct": 14.09,
+   "rsi": 55.3,
+   "history": {
+    "fired": 11,
+    "target": 1,
+    "stop": 7,
+    "neither": 3,
+    "look": 12
+   }
+  },
+  {
+   "symbol": "GOOG",
+   "kind": "stock",
+   "bar": "gunluk",
+   "rules": [
+    "reclaim_ma20"
+   ],
+   "rule": "reclaim_ma20",
+   "rule_tr": "20'lik ortalamanin ustune donus",
+   "bar_close_utc": "2026-12-18T14:30:00+00:00",
+   "last_price": 278.61,
+   "entry": 278.61,
+   "stop": 264.014,
+   "target": 307.802,
+   "risk_pct": 5.24,
+   "reward_pct": 10.48,
+   "rsi": 49.1,
+   "history": {
+    "fired": 13,
+    "target": 1,
+    "stop": 9,
+    "neither": 3,
+    "look": 12
+   }
+  },
+  {
+   "symbol": "V",
+   "kind": "stock",
+   "bar": "gunluk",
+   "rules": [
+    "reclaim_ma20"
+   ],
+   "rule": "reclaim_ma20",
+   "rule_tr": "20'lik ortalamanin ustune donus",
+   "bar_close_utc": "2026-12-18T14:30:00+00:00",
+   "last_price": 428.21,
+   "entry": 428.21,
+   "stop": 415.682,
+   "target": 453.267,
+   "risk_pct": 2.93,
+   "reward_pct": 5.85,
+   "rsi": 54.3,
+   "history": {
+    "fired": 11,
+    "target": 2,
+    "stop": 2,
+    "neither": 7,
+    "look": 12
+   }
+  },
+  {
+   "symbol": "PG",
+   "kind": "stock",
+   "bar": "gunluk",
+   "rules": [
+    "reclaim_ma20"
+   ],
+   "rule": "reclaim_ma20",
+   "rule_tr": "20'lik ortalamanin ustune donus",
+   "bar_close_utc": "2026-12-18T14:30:00+00:00",
+   "last_price": 174.28,
+   "entry": 174.28,
+   "stop": 170.08,
+   "target": 182.68,
+   "risk_pct": 2.41,
+   "reward_pct": 4.82,
+   "rsi": 58.9,
+   "history": {
+    "fired": 16,
+    "target": 2,
+    "stop": 10,
+    "neither": 4,
+    "look": 12
+   }
   }
  ],
  "orb": [],
- "failed": [],
+ "failed": [
+  "BRK.B"
+ ],
  "notes": []
 }
