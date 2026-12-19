@@ -463,3 +463,6 @@
 {"symbol": "LINK-USD", "event": "triggered", "level": 7.828, "time": "19.12 02:35", "entry": 7.828, "stop": 7.554, "target": 8.377}
 {"symbol": "DOGE-USD", "event": "triggered", "level": 0.04794, "time": "19.12 02:35", "entry": 0.04794, "stop": 0.04625, "target": 0.05132}
 {"symbol": "ADA-USD", "event": "triggered", "level": 0.13131, "time": "19.12 03:00", "entry": 0.13131, "stop": 0.12696, "target": 0.14001}
+{"symbol": "AVAX-USD", "event": "triggered", "level": 6.085, "time": "19.12 03:30", "entry": 6.085, "stop": 5.907, "target": 6.441}
+{"symbol": "BNB-USD", "event": "triggered", "level": 447.29, "time": "19.12 03:30", "entry": 447.29, "stop": 435.318, "target": 471.235}
+{"symbol": "SOL-USD", "event": "triggered", "level": 58.57, "time": "19.12 03:30", "entry": 58.57, "stop": 56.494, "target": 62.721}
