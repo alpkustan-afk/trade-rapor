@@ -505,3 +505,4 @@
 {"symbol": "ATOM-USD", "event": "triggered", "level": 0.9946, "time": "19.12 13:05", "entry": 0.9946, "stop": 0.96442, "target": 1.055}
 {"symbol": "HBAR-USD", "event": "triggered", "level": 0.04899, "time": "19.12 13:00", "entry": 0.04899, "stop": 0.04747, "target": 0.05203}
 {"symbol": "BTC-USD", "event": "triggered", "level": 47293.12, "time": "19.12 16:10", "entry": 47293.12, "stop": 45722.51, "target": 50434.35}
+{"symbol": "TRX-USD", "event": "triggered", "level": 0.28285, "time": "19.12 16:45", "entry": 0.28285, "stop": 0.28083, "target": 0.2869}
