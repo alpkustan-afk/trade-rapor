@@ -466,3 +466,13 @@
 {"symbol": "AVAX-USD", "event": "triggered", "level": 6.085, "time": "19.12 03:30", "entry": 6.085, "stop": 5.907, "target": 6.441}
 {"symbol": "BNB-USD", "event": "triggered", "level": 447.29, "time": "19.12 03:30", "entry": 447.29, "stop": 435.318, "target": 471.235}
 {"symbol": "SOL-USD", "event": "triggered", "level": 58.57, "time": "19.12 03:30", "entry": 58.57, "stop": 56.494, "target": 62.721}
+{"symbol": "ADA-USD", "event": "triggered", "level": 0.13204, "time": "19.12 03:55", "entry": 0.13204, "stop": 0.12773, "target": 0.14067}
+{"symbol": "DOGE-USD", "event": "triggered", "level": 0.0484, "time": "19.12 03:55", "entry": 0.0484, "stop": 0.04671, "target": 0.05178}
+{"symbol": "HBAR-USD", "event": "triggered", "level": 0.04821, "time": "19.12 04:25", "entry": 0.04821, "stop": 0.0467, "target": 0.05123}
+{"symbol": "ATOM-USD", "event": "triggered", "level": 0.9685, "time": "19.12 04:25", "entry": 0.9685, "stop": 0.93954, "target": 1.026}
+{"symbol": "DOT-USD", "event": "triggered", "level": 0.5915, "time": "19.12 04:40", "entry": 0.5915, "stop": 0.56877, "target": 0.63696}
+{"symbol": "SHIB-USD", "event": "triggered", "level": 3.29e-06, "time": "19.12 04:25", "entry": 3.29e-06, "stop": 3.199e-06, "target": 3.471e-06}
+{"symbol": "NEAR-USD", "event": "triggered", "level": 2.389, "time": "19.12 04:00", "entry": 2.389, "stop": 2.287, "target": 2.594}
+{"symbol": "BTC-USD", "event": "triggered", "level": 46438.81, "time": "19.12 04:25", "entry": 46438.81, "stop": 44863.96, "target": 49588.51}
+{"symbol": "FIL-USD", "event": "triggered", "level": 0.4774, "time": "19.12 04:40", "entry": 0.4774, "stop": 0.45368, "target": 0.52484}
+{"symbol": "XRP-USD", "event": "triggered", "level": 0.7916, "time": "19.12 04:40", "entry": 0.7916, "stop": 0.76785, "target": 0.8391}
