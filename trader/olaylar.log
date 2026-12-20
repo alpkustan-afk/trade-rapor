@@ -517,3 +517,4 @@
 {"symbol": "SOL-USD", "event": "triggered", "level": 60.66, "time": "20.12 16:05", "entry": 60.66, "stop": 58.823, "target": 64.335}
 {"symbol": "ETC-USD", "event": "triggered", "level": 5.13, "time": "20.12 20:50", "entry": 5.13, "stop": 4.987, "target": 5.415}
 {"symbol": "LTC-USD", "event": "triggered", "level": 44.259, "time": "20.12 20:45", "entry": 44.259, "stop": 42.872, "target": 47.032}
+{"symbol": "LTC-USD", "event": "triggered", "level": 44.259, "time": "20.12 22:10", "entry": 44.259, "stop": 42.82, "target": 47.138}
