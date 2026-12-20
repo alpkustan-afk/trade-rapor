@@ -515,3 +515,5 @@
 {"symbol": "DOT-USD", "event": "triggered", "level": 0.6004, "time": "20.12 16:05", "entry": 0.6004, "stop": 0.5821, "target": 0.63701}
 {"symbol": "DOGE-USD", "event": "triggered", "level": 0.05057, "time": "20.12 16:05", "entry": 0.05057, "stop": 0.049, "target": 0.05371}
 {"symbol": "SOL-USD", "event": "triggered", "level": 60.66, "time": "20.12 16:05", "entry": 60.66, "stop": 58.823, "target": 64.335}
+{"symbol": "ETC-USD", "event": "triggered", "level": 5.13, "time": "20.12 20:50", "entry": 5.13, "stop": 4.987, "target": 5.415}
+{"symbol": "LTC-USD", "event": "triggered", "level": 44.259, "time": "20.12 20:45", "entry": 44.259, "stop": 42.872, "target": 47.032}
