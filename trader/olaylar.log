@@ -525,3 +525,6 @@
 {"symbol": "AVEX", "event": "stop", "level": 18.81, "time": "21.12 18:25", "entry": 19.13, "stop": 18.81, "target": 19.77}
 {"symbol": "CZR", "event": "stop", "level": 29.575, "time": "21.12 18:40", "entry": 29.61, "stop": 29.575, "target": 29.68}
 {"symbol": "DUOL", "event": "stop", "level": 176.895, "time": "21.12 19:10", "entry": 177.93, "stop": 176.895, "target": 180.0}
+{"symbol": "APG", "event": "stop", "level": 45.83, "time": "21.12 19:25", "entry": 46.01, "stop": 45.83, "target": 46.37}
+{"symbol": "CVNA", "event": "stop", "level": 80.345, "time": "21.12 19:25", "entry": 80.81, "stop": 80.345, "target": 81.74}
+{"symbol": "KBR", "event": "stop", "level": 36.09, "time": "21.12 19:25", "entry": 36.3, "stop": 36.09, "target": 36.72}
