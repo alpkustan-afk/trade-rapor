@@ -528,3 +528,4 @@
 {"symbol": "APG", "event": "stop", "level": 45.83, "time": "21.12 19:25", "entry": 46.01, "stop": 45.83, "target": 46.37}
 {"symbol": "CVNA", "event": "stop", "level": 80.345, "time": "21.12 19:25", "entry": 80.81, "stop": 80.345, "target": 81.74}
 {"symbol": "KBR", "event": "stop", "level": 36.09, "time": "21.12 19:25", "entry": 36.3, "stop": 36.09, "target": 36.72}
+{"symbol": "AXON", "event": "target", "level": 458.57, "time": "21.12 20:45", "entry": 448.35, "stop": 443.24, "target": 458.57}
