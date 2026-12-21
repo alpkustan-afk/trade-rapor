@@ -518,3 +518,7 @@
 {"symbol": "ETC-USD", "event": "triggered", "level": 5.13, "time": "20.12 20:50", "entry": 5.13, "stop": 4.987, "target": 5.415}
 {"symbol": "LTC-USD", "event": "triggered", "level": 44.259, "time": "20.12 20:45", "entry": 44.259, "stop": 42.872, "target": 47.032}
 {"symbol": "LTC-USD", "event": "triggered", "level": 44.259, "time": "20.12 22:10", "entry": 44.259, "stop": 42.82, "target": 47.138}
+{"symbol": "APG", "event": "stop", "level": 45.83, "time": "21.12 18:10", "entry": 46.01, "stop": 45.83, "target": 46.37}
+{"symbol": "AXON", "event": "stop", "level": 443.24, "time": "21.12 18:10", "entry": 448.35, "stop": 443.24, "target": 458.57}
+{"symbol": "CEG", "event": "stop", "level": 279.58, "time": "21.12 18:20", "entry": 282.58, "stop": 279.58, "target": 288.58}
+{"symbol": "CVNA", "event": "stop", "level": 80.345, "time": "21.12 18:10", "entry": 80.81, "stop": 80.345, "target": 81.74}
