@@ -540,3 +540,7 @@
 {"symbol": "DHC", "event": "target", "level": 8.45, "time": "22.12 18:30", "entry": 8.31, "stop": 8.24, "target": 8.45}
 {"symbol": "DLB", "event": "stop", "level": 51.865, "time": "22.12 18:25", "entry": 52.3, "stop": 51.865, "target": 53.17}
 {"symbol": "HP", "event": "stop", "level": 35.735, "time": "22.12 18:50", "entry": 35.9, "stop": 35.735, "target": 36.23}
+{"symbol": "CHPT", "event": "stop", "level": 12.52, "time": "22.12 19:30", "entry": 12.96, "stop": 12.52, "target": 13.84}
+{"symbol": "MT", "event": "stop", "level": 60.21, "time": "22.12 18:55", "entry": 60.49, "stop": 60.21, "target": 61.05}
+{"symbol": "MUX", "event": "stop", "level": 10.375, "time": "22.12 19:15", "entry": 10.53, "stop": 10.375, "target": 10.84}
+{"symbol": "RIO", "event": "stop", "level": 77.33, "time": "22.12 19:20", "entry": 77.74, "stop": 77.33, "target": 78.56}
