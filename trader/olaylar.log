@@ -560,3 +560,4 @@
 {"symbol": "BNB-USD", "event": "triggered", "level": 457.36, "time": "23.12 00:10", "entry": 457.36, "stop": 446.92, "target": 478.239}
 {"symbol": "BTC-USD", "event": "triggered", "level": 47417.23, "time": "23.12 00:10", "entry": 47417.23, "stop": 46133.25, "target": 49985.19}
 {"symbol": "DOGE-USD", "event": "triggered", "level": 0.05111, "time": "23.12 00:25", "entry": 0.05111, "stop": 0.04954, "target": 0.05425}
+{"symbol": "SOL-USD", "event": "triggered", "level": 61.48, "time": "23.12 01:05", "entry": 61.48, "stop": 59.724, "target": 64.992}
