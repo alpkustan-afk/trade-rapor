@@ -535,3 +535,8 @@
 {"symbol": "MLM", "event": "stop", "level": 549.505, "time": "21.12 21:55", "entry": 553.71, "stop": 549.505, "target": 562.12}
 {"symbol": "APG", "event": "stop", "level": 45.83, "time": "21.12 23:00", "entry": 46.01, "stop": 45.83, "target": 46.37}
 {"symbol": "BCH-USD", "event": "stop", "level": 178.128, "time": "22.12 09:40", "entry": 184.09, "stop": 178.128, "target": 196.014}
+{"symbol": "AGLT", "event": "stop", "level": 15.655, "time": "22.12 18:10", "entry": 16.32, "stop": 15.655, "target": 17.65}
+{"symbol": "AMX", "event": "target", "level": 25.07, "time": "22.12 18:30", "entry": 24.94, "stop": 24.875, "target": 25.07}
+{"symbol": "DHC", "event": "target", "level": 8.45, "time": "22.12 18:30", "entry": 8.31, "stop": 8.24, "target": 8.45}
+{"symbol": "DLB", "event": "stop", "level": 51.865, "time": "22.12 18:25", "entry": 52.3, "stop": 51.865, "target": 53.17}
+{"symbol": "HP", "event": "stop", "level": 35.735, "time": "22.12 18:50", "entry": 35.9, "stop": 35.735, "target": 36.23}
