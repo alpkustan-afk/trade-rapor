@@ -557,3 +557,6 @@
 {"symbol": "MUX", "event": "stop", "level": 10.375, "time": "22.12 21:30", "entry": 10.53, "stop": 10.375, "target": 10.84}
 {"symbol": "SPXC", "event": "stop", "level": 157.59, "time": "22.12 23:20", "entry": 160.14, "stop": 157.59, "target": 165.24}
 {"symbol": "AKAM", "event": "stop", "level": 118.305, "time": "22.12 23:35", "entry": 119.48, "stop": 118.305, "target": 121.83}
+{"symbol": "BNB-USD", "event": "triggered", "level": 457.36, "time": "23.12 00:10", "entry": 457.36, "stop": 446.92, "target": 478.239}
+{"symbol": "BTC-USD", "event": "triggered", "level": 47417.23, "time": "23.12 00:10", "entry": 47417.23, "stop": 46133.25, "target": 49985.19}
+{"symbol": "DOGE-USD", "event": "triggered", "level": 0.05111, "time": "23.12 00:25", "entry": 0.05111, "stop": 0.04954, "target": 0.05425}
