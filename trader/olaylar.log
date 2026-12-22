@@ -544,3 +544,10 @@
 {"symbol": "MT", "event": "stop", "level": 60.21, "time": "22.12 18:55", "entry": 60.49, "stop": 60.21, "target": 61.05}
 {"symbol": "MUX", "event": "stop", "level": 10.375, "time": "22.12 19:15", "entry": 10.53, "stop": 10.375, "target": 10.84}
 {"symbol": "RIO", "event": "stop", "level": 77.33, "time": "22.12 19:20", "entry": 77.74, "stop": 77.33, "target": 78.56}
+{"symbol": "CEG", "event": "stop", "level": 278.7, "time": "22.12 20:00", "entry": 280.46, "stop": 278.7, "target": 283.98}
+{"symbol": "DLB", "event": "stop", "level": 51.865, "time": "22.12 19:55", "entry": 52.3, "stop": 51.865, "target": 53.17}
+{"symbol": "FER", "event": "stop", "level": 61.27, "time": "22.12 20:05", "entry": 61.58, "stop": 61.27, "target": 62.2}
+{"symbol": "HP", "event": "stop", "level": 35.735, "time": "22.12 19:55", "entry": 35.9, "stop": 35.735, "target": 36.23}
+{"symbol": "RLAY", "event": "stop", "level": 25.15, "time": "22.12 20:05", "entry": 25.43, "stop": 25.15, "target": 25.99}
+{"symbol": "SMWB", "event": "stop", "level": 8.865, "time": "22.12 20:00", "entry": 9.22, "stop": 8.865, "target": 9.93}
+{"symbol": "SPXC", "event": "stop", "level": 157.59, "time": "22.12 19:55", "entry": 160.14, "stop": 157.59, "target": 165.24}
