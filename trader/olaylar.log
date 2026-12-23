@@ -580,3 +580,13 @@
 {"symbol": "SOL-USD", "event": "stop", "level": 58.664, "time": "23.12 05:50", "entry": 60.6, "stop": 58.664, "target": 64.472}
 {"symbol": "BNB-USD", "event": "stop", "level": 448.002, "time": "23.12 06:55", "entry": 460.58, "stop": 448.002, "target": 485.737}
 {"symbol": "ADA-USD", "event": "stop", "level": 0.12562, "time": "23.12 06:50", "entry": 0.13025, "stop": 0.12562, "target": 0.13951}
+{"symbol": "AEHR", "event": "stop", "level": 51.25, "time": "23.12 18:15", "entry": 52.15, "stop": 51.25, "target": 53.95}
+{"symbol": "AGLT", "event": "stop", "level": 16.62, "time": "23.12 18:15", "entry": 17.49, "stop": 16.62, "target": 19.23}
+{"symbol": "ALGM", "event": "stop", "level": 32.91, "time": "23.12 18:15", "entry": 33.25, "stop": 32.91, "target": 33.93}
+{"symbol": "ALLY", "event": "stop", "level": 37.44, "time": "23.12 18:20", "entry": 37.72, "stop": 37.44, "target": 38.28}
+{"symbol": "AMPX", "event": "stop", "level": 8.3, "time": "23.12 18:15", "entry": 8.4, "stop": 8.3, "target": 8.6}
+{"symbol": "ARM", "event": "stop", "level": 185.7, "time": "23.12 18:15", "entry": 188.11, "stop": 185.7, "target": 192.93}
+{"symbol": "BKV", "event": "stop", "level": 10.815, "time": "23.12 18:25", "entry": 10.95, "stop": 10.815, "target": 11.22}
+{"symbol": "CHA", "event": "stop", "level": 14.22, "time": "23.12 18:15", "entry": 14.34, "stop": 14.22, "target": 14.58}
+{"symbol": "CMC", "event": "stop", "level": 59.55, "time": "23.12 18:15", "entry": 60.02, "stop": 59.55, "target": 60.96}
+{"symbol": "COMP", "event": "stop", "level": 10.43, "time": "23.12 18:15", "entry": 10.48, "stop": 10.43, "target": 10.58}
