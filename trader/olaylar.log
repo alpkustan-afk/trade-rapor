@@ -570,3 +570,6 @@
 {"symbol": "LINK-USD", "event": "triggered", "level": 8.072, "time": "23.12 01:20", "entry": 8.072, "stop": 7.844, "target": 8.527}
 {"symbol": "ETH-USD", "event": "triggered", "level": 1578.96, "time": "23.12 01:20", "entry": 1578.96, "stop": 1528.45, "target": 1679.97}
 {"symbol": "TRX-USD", "event": "triggered", "level": 0.28334, "time": "23.12 03:45", "entry": 0.28334, "stop": 0.28111, "target": 0.28781}
+{"symbol": "DOGE-USD", "event": "stop", "level": 0.04928, "time": "23.12 05:05", "entry": 0.05119, "stop": 0.04928, "target": 0.05501}
+{"symbol": "ADA-USD", "event": "stop", "level": 0.12563, "time": "23.12 05:05", "entry": 0.13025, "stop": 0.12563, "target": 0.13948}
+{"symbol": "SOL-USD", "event": "stop", "level": 58.204, "time": "23.12 05:05", "entry": 60.32, "stop": 58.204, "target": 64.553}
