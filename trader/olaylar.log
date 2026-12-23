@@ -569,3 +569,4 @@
 {"symbol": "BCH-USD", "event": "triggered", "level": 188.55, "time": "23.12 01:20", "entry": 188.55, "stop": 182.425, "target": 200.801}
 {"symbol": "LINK-USD", "event": "triggered", "level": 8.072, "time": "23.12 01:20", "entry": 8.072, "stop": 7.844, "target": 8.527}
 {"symbol": "ETH-USD", "event": "triggered", "level": 1578.96, "time": "23.12 01:20", "entry": 1578.96, "stop": 1528.45, "target": 1679.97}
+{"symbol": "TRX-USD", "event": "triggered", "level": 0.28334, "time": "23.12 03:45", "entry": 0.28334, "stop": 0.28111, "target": 0.28781}
