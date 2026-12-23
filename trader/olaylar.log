@@ -575,3 +575,6 @@
 {"symbol": "SOL-USD", "event": "stop", "level": 58.204, "time": "23.12 05:05", "entry": 60.32, "stop": 58.204, "target": 64.553}
 {"symbol": "BNB-USD", "event": "stop", "level": 448.01, "time": "23.12 05:35", "entry": 460.58, "stop": 448.01, "target": 485.719}
 {"symbol": "LINK-USD", "event": "stop", "level": 7.602, "time": "23.12 05:35", "entry": 7.871, "stop": 7.602, "target": 8.409}
+{"symbol": "DOGE-USD", "event": "stop", "level": 0.04926, "time": "23.12 06:25", "entry": 0.05103, "stop": 0.04926, "target": 0.05457}
+{"symbol": "LTC-USD", "event": "stop", "level": 42.058, "time": "23.12 05:50", "entry": 43.53, "stop": 42.058, "target": 46.473}
+{"symbol": "SOL-USD", "event": "stop", "level": 58.664, "time": "23.12 05:50", "entry": 60.6, "stop": 58.664, "target": 64.472}
