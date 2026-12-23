@@ -590,3 +590,4 @@
 {"symbol": "CHA", "event": "stop", "level": 14.22, "time": "23.12 18:15", "entry": 14.34, "stop": 14.22, "target": 14.58}
 {"symbol": "CMC", "event": "stop", "level": 59.55, "time": "23.12 18:15", "entry": 60.02, "stop": 59.55, "target": 60.96}
 {"symbol": "COMP", "event": "stop", "level": 10.43, "time": "23.12 18:15", "entry": 10.48, "stop": 10.43, "target": 10.58}
+{"symbol": "CSTM", "event": "stop", "level": 21.595, "time": "23.12 18:50", "entry": 21.68, "stop": 21.595, "target": 21.85}
