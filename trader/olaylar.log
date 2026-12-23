@@ -600,3 +600,8 @@
 {"symbol": "COMP", "event": "stop", "level": 10.43, "time": "23.12 19:50", "entry": 10.48, "stop": 10.43, "target": 10.58}
 {"symbol": "FLUT", "event": "stop", "level": 72.365, "time": "23.12 19:50", "entry": 73.3, "stop": 72.365, "target": 75.17}
 {"symbol": "FPS", "event": "stop", "level": 23.55, "time": "23.12 19:50", "entry": 23.83, "stop": 23.55, "target": 24.39}
+{"symbol": "ARM", "event": "stop", "level": 185.7, "time": "23.12 21:30", "entry": 188.11, "stop": 185.7, "target": 192.93}
+{"symbol": "CSTM", "event": "stop", "level": 21.595, "time": "23.12 21:30", "entry": 21.68, "stop": 21.595, "target": 21.85}
+{"symbol": "FLUT", "event": "stop", "level": 72.365, "time": "23.12 21:30", "entry": 73.3, "stop": 72.365, "target": 75.17}
+{"symbol": "HRB", "event": "target", "level": 47.85, "time": "23.12 21:30", "entry": 47.29, "stop": 47.01, "target": 47.85}
+{"symbol": "IRM", "event": "target", "level": 114.8, "time": "23.12 21:30", "entry": 113.83, "stop": 113.345, "target": 114.8}
