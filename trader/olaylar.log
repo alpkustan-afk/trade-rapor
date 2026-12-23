@@ -605,3 +605,4 @@
 {"symbol": "FLUT", "event": "stop", "level": 72.365, "time": "23.12 21:30", "entry": 73.3, "stop": 72.365, "target": 75.17}
 {"symbol": "HRB", "event": "target", "level": 47.85, "time": "23.12 21:30", "entry": 47.29, "stop": 47.01, "target": 47.85}
 {"symbol": "IRM", "event": "target", "level": 114.8, "time": "23.12 21:30", "entry": 113.83, "stop": 113.345, "target": 114.8}
+{"symbol": "COMP", "event": "stop", "level": 10.43, "time": "23.12 21:55", "entry": 10.48, "stop": 10.43, "target": 10.58}
