@@ -591,3 +591,12 @@
 {"symbol": "CMC", "event": "stop", "level": 59.55, "time": "23.12 18:15", "entry": 60.02, "stop": 59.55, "target": 60.96}
 {"symbol": "COMP", "event": "stop", "level": 10.43, "time": "23.12 18:15", "entry": 10.48, "stop": 10.43, "target": 10.58}
 {"symbol": "CSTM", "event": "stop", "level": 21.595, "time": "23.12 18:50", "entry": 21.68, "stop": 21.595, "target": 21.85}
+{"symbol": "AEHR", "event": "stop", "level": 51.25, "time": "23.12 19:50", "entry": 52.15, "stop": 51.25, "target": 53.95}
+{"symbol": "ALGM", "event": "stop", "level": 32.91, "time": "23.12 19:50", "entry": 33.25, "stop": 32.91, "target": 33.93}
+{"symbol": "AMPX", "event": "stop", "level": 8.3, "time": "23.12 19:50", "entry": 8.4, "stop": 8.3, "target": 8.6}
+{"symbol": "ARM", "event": "stop", "level": 185.7, "time": "23.12 19:50", "entry": 188.11, "stop": 185.7, "target": 192.93}
+{"symbol": "BKV", "event": "stop", "level": 10.815, "time": "23.12 19:50", "entry": 10.95, "stop": 10.815, "target": 11.22}
+{"symbol": "CMC", "event": "stop", "level": 59.55, "time": "23.12 19:50", "entry": 60.02, "stop": 59.55, "target": 60.96}
+{"symbol": "COMP", "event": "stop", "level": 10.43, "time": "23.12 19:50", "entry": 10.48, "stop": 10.43, "target": 10.58}
+{"symbol": "FLUT", "event": "stop", "level": 72.365, "time": "23.12 19:50", "entry": 73.3, "stop": 72.365, "target": 75.17}
+{"symbol": "FPS", "event": "stop", "level": 23.55, "time": "23.12 19:50", "entry": 23.83, "stop": 23.55, "target": 24.39}
