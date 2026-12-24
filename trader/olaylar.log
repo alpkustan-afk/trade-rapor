@@ -631,3 +631,5 @@
 {"symbol": "ETC-USD", "event": "triggered", "level": 5.123, "time": "24.12 18:10", "entry": 5.123, "stop": 4.981, "target": 5.408}
 {"symbol": "BTC-USD", "event": "triggered", "level": 49473.4, "time": "24.12 18:10", "entry": 49473.4, "stop": 48124.14, "target": 52171.91}
 {"symbol": "ADA-USD", "event": "triggered", "level": 0.13384, "time": "24.12 18:10", "entry": 0.13384, "stop": 0.12964, "target": 0.14225}
+{"symbol": "ATEC", "event": "stop", "level": 8.14, "time": "24.12 19:05", "entry": 8.21, "stop": 8.14, "target": 8.35}
+{"symbol": "AB", "event": "stop", "level": 31.535, "time": "24.12 18:50", "entry": 31.8, "stop": 31.535, "target": 32.33}
