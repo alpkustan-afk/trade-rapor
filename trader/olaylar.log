@@ -633,3 +633,8 @@
 {"symbol": "ADA-USD", "event": "triggered", "level": 0.13384, "time": "24.12 18:10", "entry": 0.13384, "stop": 0.12964, "target": 0.14225}
 {"symbol": "ATEC", "event": "stop", "level": 8.14, "time": "24.12 19:05", "entry": 8.21, "stop": 8.14, "target": 8.35}
 {"symbol": "AB", "event": "stop", "level": 31.535, "time": "24.12 18:50", "entry": 31.8, "stop": 31.535, "target": 32.33}
+{"symbol": "F", "event": "target", "level": 12.68, "time": "24.12 19:50", "entry": 12.62, "stop": 12.59, "target": 12.68}
+{"symbol": "NTAP", "event": "target", "level": 206.03, "time": "24.12 19:50", "entry": 204.04, "stop": 203.045, "target": 206.03}
+{"symbol": "SBRA", "event": "target", "level": 22.63, "time": "24.12 20:40", "entry": 22.48, "stop": 22.405, "target": 22.63}
+{"symbol": "EXE", "event": "target", "level": 86.02, "time": "24.12 19:50", "entry": 85.24, "stop": 84.85, "target": 86.02}
+{"symbol": "BTC-USD", "event": "triggered", "level": 49851.82, "time": "24.12 19:50", "entry": 49851.82, "stop": 48414.28, "target": 52726.9}
