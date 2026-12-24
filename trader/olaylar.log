@@ -638,3 +638,4 @@
 {"symbol": "SBRA", "event": "target", "level": 22.63, "time": "24.12 20:40", "entry": 22.48, "stop": 22.405, "target": 22.63}
 {"symbol": "EXE", "event": "target", "level": 86.02, "time": "24.12 19:50", "entry": 85.24, "stop": 84.85, "target": 86.02}
 {"symbol": "BTC-USD", "event": "triggered", "level": 49851.82, "time": "24.12 19:50", "entry": 49851.82, "stop": 48414.28, "target": 52726.9}
+{"symbol": "AVAX-USD", "event": "stop", "level": 5.895, "time": "24.12 21:45", "entry": 6.07, "stop": 5.895, "target": 6.42}
