@@ -612,3 +612,4 @@
 {"symbol": "IRM", "event": "target", "level": 114.8, "time": "23.12 22:50", "entry": 113.83, "stop": 113.345, "target": 114.8}
 {"symbol": "LSCC", "event": "stop", "level": 185.84, "time": "23.12 22:50", "entry": 188.97, "stop": 185.84, "target": 195.23}
 {"symbol": "TRX-USD", "event": "triggered", "level": 0.28459, "time": "24.12 05:35", "entry": 0.28459, "stop": 0.28225, "target": 0.28926}
+{"symbol": "HBAR-USD", "event": "triggered", "level": 0.04747, "time": "24.12 16:30", "entry": 0.04747, "stop": 0.04605, "target": 0.05032}
