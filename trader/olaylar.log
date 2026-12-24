@@ -639,3 +639,5 @@
 {"symbol": "EXE", "event": "target", "level": 86.02, "time": "24.12 19:50", "entry": 85.24, "stop": 84.85, "target": 86.02}
 {"symbol": "BTC-USD", "event": "triggered", "level": 49851.82, "time": "24.12 19:50", "entry": 49851.82, "stop": 48414.28, "target": 52726.9}
 {"symbol": "AVAX-USD", "event": "stop", "level": 5.895, "time": "24.12 21:45", "entry": 6.07, "stop": 5.895, "target": 6.42}
+{"symbol": "HBAR-USD", "event": "stop", "level": 0.04683, "time": "24.12 22:30", "entry": 0.04831, "stop": 0.04683, "target": 0.05128}
+{"symbol": "XRP-USD", "event": "stop", "level": 0.79539, "time": "24.12 22:30", "entry": 0.8193, "stop": 0.79539, "target": 0.86713}
