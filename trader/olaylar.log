@@ -613,3 +613,6 @@
 {"symbol": "LSCC", "event": "stop", "level": 185.84, "time": "23.12 22:50", "entry": 188.97, "stop": 185.84, "target": 195.23}
 {"symbol": "TRX-USD", "event": "triggered", "level": 0.28459, "time": "24.12 05:35", "entry": 0.28459, "stop": 0.28225, "target": 0.28926}
 {"symbol": "HBAR-USD", "event": "triggered", "level": 0.04747, "time": "24.12 16:30", "entry": 0.04747, "stop": 0.04605, "target": 0.05032}
+{"symbol": "AVAX-USD", "event": "triggered", "level": 5.983, "time": "24.12 17:50", "entry": 5.983, "stop": 5.816, "target": 6.317}
+{"symbol": "XLM-USD", "event": "triggered", "level": 0.11807, "time": "24.12 17:10", "entry": 0.11807, "stop": 0.11487, "target": 0.12449}
+{"symbol": "XRP-USD", "event": "triggered", "level": 0.7998, "time": "24.12 17:50", "entry": 0.7998, "stop": 0.77835, "target": 0.8427}
