@@ -644,3 +644,4 @@
 {"symbol": "XLM-USD", "event": "stop", "level": 0.11697, "time": "24.12 23:00", "entry": 0.12046, "stop": 0.11697, "target": 0.12746}
 {"symbol": "AVAX-USD", "event": "stop", "level": 5.895, "time": "24.12 22:45", "entry": 6.07, "stop": 5.895, "target": 6.42}
 {"symbol": "BTC-USD", "event": "triggered", "level": 49919.22, "time": "25.12 10:50", "entry": 49919.22, "stop": 48433.09, "target": 52891.48}
+{"symbol": "XRP-USD", "event": "triggered", "level": 0.8237, "time": "25.12 12:45", "entry": 0.8237, "stop": 0.79915, "target": 0.87279}
