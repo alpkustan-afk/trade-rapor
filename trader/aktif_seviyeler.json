@@ -1,5 +1,5 @@
 {
- "created_at": "2026-12-30T23:50+03:00",
+ "created_at": "2026-12-31T02:12+03:00",
  "items": [
   {
    "symbol": "NEAR-USD",
@@ -8,97 +8,127 @@
    "entry": 2.538,
    "stop": 2.418,
    "target": 2.779,
-   "since": "2026-12-30T23:50+03:00",
+   "since": "2026-12-31T02:12+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "OKTA",
+   "kind": "stock",
+   "rule": "breakout_20",
+   "entry": 254.05,
+   "stop": 233.846,
+   "target": 294.458,
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
    "symbol": "RBRK",
    "kind": "stock",
    "rule": "breakout_20",
-   "entry": 149.42,
-   "stop": 137.488,
-   "target": 173.283,
-   "since": "2026-12-30T23:50+03:00",
+   "entry": 164.62,
+   "stop": 151.641,
+   "target": 190.578,
+   "since": "2026-12-31T02:12+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "NET",
+   "kind": "stock",
+   "rule": "breakout_20",
+   "entry": 417.01,
+   "stop": 384.854,
+   "target": 481.322,
+   "since": "2026-12-31T02:12+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "S",
+   "kind": "stock",
+   "rule": "breakout_20",
+   "entry": 39.41,
+   "stop": 36.7,
+   "target": 44.83,
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
    "symbol": "PANW",
    "kind": "stock",
    "rule": "breakout_20",
-   "entry": 507.71,
-   "stop": 476.207,
-   "target": 570.715,
-   "since": "2026-12-30T23:50+03:00",
+   "entry": 522.92,
+   "stop": 490.652,
+   "target": 587.455,
+   "since": "2026-12-31T02:12+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "AKAM",
+   "kind": "stock",
+   "rule": "breakout_20",
+   "entry": 125.32,
+   "stop": 117.781,
+   "target": 140.397,
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
    "symbol": "FTNT",
    "kind": "stock",
    "rule": "breakout_20",
-   "entry": 208.01,
-   "stop": 195.419,
-   "target": 233.192,
-   "since": "2026-12-30T23:50+03:00",
+   "entry": 214.82,
+   "stop": 201.951,
+   "target": 240.558,
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
-   "symbol": "VLO",
+   "symbol": "PLTR",
    "kind": "stock",
    "rule": "breakout_20",
-   "entry": 377.71,
-   "stop": 360.135,
-   "target": 412.861,
-   "since": "2026-12-30T23:50+03:00",
+   "entry": 212.92,
+   "stop": 201.753,
+   "target": 235.254,
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
    "symbol": "CSCO",
    "kind": "stock",
    "rule": "breakout_20",
-   "entry": 134.95,
-   "stop": 128.675,
-   "target": 147.499,
-   "since": "2026-12-30T23:50+03:00",
+   "entry": 137.38,
+   "stop": 131.013,
+   "target": 150.115,
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
-   "symbol": "MCD",
+   "symbol": "ABT",
    "kind": "stock",
    "rule": "breakout_20",
-   "entry": 290.14,
-   "stop": 283.242,
-   "target": 303.936,
-   "since": "2026-12-30T23:50+03:00",
+   "entry": 111.44,
+   "stop": 107.579,
+   "target": 119.163,
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
-   "symbol": "IONQ",
+   "symbol": "NOW",
    "kind": "stock",
    "rule": "reclaim_ma20",
-   "entry": 32.05,
-   "stop": 27.716,
-   "target": 40.719,
-   "since": "2026-12-30T23:50+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "MRNA",
-   "kind": "stock",
-   "rule": "reclaim_ma20",
-   "entry": 251.0,
-   "stop": 222.838,
-   "target": 307.324,
-   "since": "2026-12-30T23:50+03:00",
+   "entry": 81.02,
+   "stop": 76.089,
+   "target": 90.882,
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
    "symbol": "CRM",
    "kind": "stock",
-   "rule": "oversold_bounce",
-   "entry": 156.29,
-   "stop": 147.096,
-   "target": 174.677,
-   "since": "2026-12-30T23:50+03:00",
+   "rule": "oversold",
+   "entry": 152.95,
+   "stop": 143.788,
+   "target": 171.274,
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
@@ -108,7 +138,7 @@
    "entry": 0.28747,
    "stop": 0.28616,
    "target": 0.2901,
-   "since": "2026-12-30T23:50+03:00",
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
@@ -118,7 +148,7 @@
    "entry": 1614.28,
    "stop": 1575.3,
    "target": 1692.24,
-   "since": "2026-12-30T23:50+03:00",
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
@@ -128,7 +158,7 @@
    "entry": 0.453,
    "stop": 0.4372,
    "target": 0.4846,
-   "since": "2026-12-30T23:50+03:00",
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
@@ -138,7 +168,7 @@
    "entry": 472.51,
    "stop": 464.559,
    "target": 488.412,
-   "since": "2026-12-30T23:50+03:00",
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
@@ -148,7 +178,7 @@
    "entry": 0.12759,
    "stop": 0.12399,
    "target": 0.13478,
-   "since": "2026-12-30T23:50+03:00",
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
@@ -158,7 +188,7 @@
    "entry": 50301.78,
    "stop": 49230.97,
    "target": 52443.41,
-   "since": "2026-12-30T23:50+03:00",
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
@@ -168,7 +198,7 @@
    "entry": 61.29,
    "stop": 59.748,
    "target": 64.375,
-   "since": "2026-12-30T23:50+03:00",
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
@@ -178,7 +208,7 @@
    "entry": 0.547,
    "stop": 0.52902,
    "target": 0.58296,
-   "since": "2026-12-30T23:50+03:00",
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
@@ -188,7 +218,7 @@
    "entry": 0.9445,
    "stop": 0.92028,
    "target": 0.99294,
-   "since": "2026-12-30T23:50+03:00",
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
@@ -198,7 +228,7 @@
    "entry": 190.24,
    "stop": 185.177,
    "target": 200.366,
-   "since": "2026-12-30T23:50+03:00",
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
@@ -208,7 +238,7 @@
    "entry": 5.838,
    "stop": 5.697,
    "target": 6.12,
-   "since": "2026-12-30T23:50+03:00",
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
@@ -218,7 +248,7 @@
    "entry": 0.04924,
    "stop": 0.04794,
    "target": 0.05184,
-   "since": "2026-12-30T23:50+03:00",
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
@@ -228,7 +258,7 @@
    "entry": 0.04783,
    "stop": 0.04645,
    "target": 0.05059,
-   "since": "2026-12-30T23:50+03:00",
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
@@ -238,7 +268,7 @@
    "entry": 4.964,
    "stop": 4.836,
    "target": 5.219,
-   "since": "2026-12-30T23:50+03:00",
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
@@ -248,7 +278,7 @@
    "entry": 7.957,
    "stop": 7.731,
    "target": 8.408,
-   "since": "2026-12-30T23:50+03:00",
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
@@ -258,7 +288,7 @@
    "entry": 3.25e-06,
    "stop": 3.174e-06,
    "target": 3.401e-06,
-   "since": "2026-12-30T23:50+03:00",
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
@@ -268,7 +298,7 @@
    "entry": 0.809,
    "stop": 0.79218,
    "target": 0.84264,
-   "since": "2026-12-30T23:50+03:00",
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
@@ -278,7 +308,7 @@
    "entry": 42.946,
    "stop": 41.889,
    "target": 45.059,
-   "since": "2026-12-30T23:50+03:00",
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   },
   {
@@ -288,7 +318,7 @@
    "entry": 0.1161,
    "stop": 0.11315,
    "target": 0.122,
-   "since": "2026-12-30T23:50+03:00",
+   "since": "2026-12-31T02:12+03:00",
    "status": "open"
   }
  ]
