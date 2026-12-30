@@ -657,3 +657,4 @@
 {"symbol": "TRX-USD", "event": "triggered", "level": 0.287, "time": "27.12 13:05", "entry": 0.287, "stop": 0.28579, "target": 0.28942}
 {"symbol": "LTC-USD", "event": "triggered", "level": 42.888, "time": "27.12 16:25", "entry": 42.888, "stop": 41.872, "target": 44.92}
 {"symbol": "NEAR-USD", "event": "stop", "level": 2.161, "time": "28.12 07:20", "entry": 2.24, "stop": 2.161, "target": 2.398}
+{"symbol": "NEAR-USD", "event": "triggered", "level": 2.311, "time": "30.12 03:10", "entry": 2.311, "stop": 2.221, "target": 2.49}
