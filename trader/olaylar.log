@@ -658,3 +658,9 @@
 {"symbol": "LTC-USD", "event": "triggered", "level": 42.888, "time": "27.12 16:25", "entry": 42.888, "stop": 41.872, "target": 44.92}
 {"symbol": "NEAR-USD", "event": "stop", "level": 2.161, "time": "28.12 07:20", "entry": 2.24, "stop": 2.161, "target": 2.398}
 {"symbol": "NEAR-USD", "event": "triggered", "level": 2.311, "time": "30.12 03:10", "entry": 2.311, "stop": 2.221, "target": 2.49}
+{"symbol": "AKAM", "event": "stop", "level": 127.275, "time": "30.12 21:10", "entry": 129.29, "stop": 127.275, "target": 133.32}
+{"symbol": "ALOY", "event": "stop", "level": 5.08, "time": "30.12 20:25", "entry": 5.26, "stop": 5.08, "target": 5.62}
+{"symbol": "CLS", "event": "stop", "level": 231.685, "time": "30.12 20:10", "entry": 235.25, "stop": 231.685, "target": 242.38}
+{"symbol": "DPC", "event": "stop", "level": 35.405, "time": "30.12 20:10", "entry": 35.83, "stop": 35.405, "target": 36.68}
+{"symbol": "DXC", "event": "stop", "level": 14.685, "time": "30.12 21:25", "entry": 14.76, "stop": 14.685, "target": 14.91}
+{"symbol": "HPE", "event": "stop", "level": 49.57, "time": "30.12 20:35", "entry": 50.08, "stop": 49.57, "target": 51.1}
