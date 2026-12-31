@@ -1,5 +1,5 @@
 {
- "created_at": "2026-12-31T20:27+03:00",
+ "created_at": "2026-12-31T23:59+03:00",
  "items": [
   {
    "symbol": "OKTA",
@@ -8,7 +8,7 @@
    "entry": 254.05,
    "stop": 233.846,
    "target": 294.458,
-   "since": "2026-12-31T20:27+03:00",
+   "since": "2026-12-31T23:59+03:00",
    "status": "open"
   },
   {
@@ -18,7 +18,7 @@
    "entry": 164.62,
    "stop": 151.641,
    "target": 190.578,
-   "since": "2026-12-31T20:27+03:00",
+   "since": "2026-12-31T23:59+03:00",
    "status": "open"
   },
   {
@@ -28,7 +28,7 @@
    "entry": 417.01,
    "stop": 384.853,
    "target": 481.324,
-   "since": "2026-12-31T20:27+03:00",
+   "since": "2026-12-31T23:59+03:00",
    "status": "open"
   },
   {
@@ -38,7 +38,7 @@
    "entry": 39.41,
    "stop": 36.7,
    "target": 44.83,
-   "since": "2026-12-31T20:27+03:00",
+   "since": "2026-12-31T23:59+03:00",
    "status": "open"
   },
   {
@@ -48,7 +48,7 @@
    "entry": 522.92,
    "stop": 490.652,
    "target": 587.455,
-   "since": "2026-12-31T20:27+03:00",
+   "since": "2026-12-31T23:59+03:00",
    "status": "open"
   },
   {
@@ -58,7 +58,7 @@
    "entry": 125.32,
    "stop": 117.781,
    "target": 140.397,
-   "since": "2026-12-31T20:27+03:00",
+   "since": "2026-12-31T23:59+03:00",
    "status": "open"
   },
   {
@@ -68,7 +68,7 @@
    "entry": 214.82,
    "stop": 201.951,
    "target": 240.558,
-   "since": "2026-12-31T20:27+03:00",
+   "since": "2026-12-31T23:59+03:00",
    "status": "open"
   },
   {
@@ -78,7 +78,7 @@
    "entry": 212.92,
    "stop": 201.748,
    "target": 235.263,
-   "since": "2026-12-31T20:27+03:00",
+   "since": "2026-12-31T23:59+03:00",
    "status": "open"
   },
   {
@@ -88,7 +88,7 @@
    "entry": 137.38,
    "stop": 131.01,
    "target": 150.119,
-   "since": "2026-12-31T20:27+03:00",
+   "since": "2026-12-31T23:59+03:00",
    "status": "open"
   },
   {
@@ -98,7 +98,7 @@
    "entry": 111.44,
    "stop": 107.579,
    "target": 119.163,
-   "since": "2026-12-31T20:27+03:00",
+   "since": "2026-12-31T23:59+03:00",
    "status": "open"
   },
   {
@@ -108,7 +108,7 @@
    "entry": 81.02,
    "stop": 76.089,
    "target": 90.882,
-   "since": "2026-12-31T20:27+03:00",
+   "since": "2026-12-31T23:59+03:00",
    "status": "open"
   },
   {
@@ -118,127 +118,7 @@
    "entry": 152.95,
    "stop": 143.785,
    "target": 171.279,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "BSY",
-   "kind": "stock",
-   "rule": "orb",
-   "entry": 36.13,
-   "stop": 35.94,
-   "target": 36.51,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "CRWD",
-   "kind": "stock",
-   "rule": "orb",
-   "entry": 276.41,
-   "stop": 273.13,
-   "target": 282.97,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "DOCS",
-   "kind": "stock",
-   "rule": "orb",
-   "entry": 30.65,
-   "stop": 30.35,
-   "target": 31.25,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "DOCU",
-   "kind": "stock",
-   "rule": "orb",
-   "entry": 82.54,
-   "stop": 81.79,
-   "target": 84.04,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "FTNT",
-   "kind": "stock",
-   "rule": "orb",
-   "entry": 217.1,
-   "stop": 214.875,
-   "target": 221.55,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "NET",
-   "kind": "stock",
-   "rule": "orb",
-   "entry": 420.72,
-   "stop": 416.595,
-   "target": 428.97,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "OKTA",
-   "kind": "stock",
-   "rule": "orb",
-   "entry": 256.59,
-   "stop": 252.755,
-   "target": 264.26,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "PANW",
-   "kind": "stock",
-   "rule": "orb",
-   "entry": 530.41,
-   "stop": 525.0,
-   "target": 541.23,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "QMCO",
-   "kind": "stock",
-   "rule": "orb",
-   "entry": 23.33,
-   "stop": 22.845,
-   "target": 24.3,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "RBLX",
-   "kind": "stock",
-   "rule": "orb",
-   "entry": 79.15,
-   "stop": 78.645,
-   "target": 80.16,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "SNOW",
-   "kind": "stock",
-   "rule": "orb",
-   "entry": 313.35,
-   "stop": 310.095,
-   "target": 319.86,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "P",
-   "kind": "stock",
-   "rule": "orb",
-   "entry": 138.95,
-   "stop": 138.165,
-   "target": 140.52,
-   "since": "2026-12-31T20:27+03:00",
+   "since": "2026-12-31T23:59+03:00",
    "status": "open"
   },
   {
@@ -246,79 +126,9 @@
    "kind": "crypto",
    "rule": "watch",
    "entry": 0.28723,
-   "stop": 0.28586,
-   "target": 0.28997,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "ETH-USD",
-   "kind": "crypto",
-   "rule": "watch",
-   "entry": 1655.52,
-   "stop": 1611.73,
-   "target": 1743.1,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "BNB-USD",
-   "kind": "crypto",
-   "rule": "watch",
-   "entry": 478.4,
-   "stop": 468.85,
-   "target": 497.5,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "LTC-USD",
-   "kind": "crypto",
-   "rule": "watch",
-   "entry": 41.755,
-   "stop": 40.535,
-   "target": 44.195,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "DOGE-USD",
-   "kind": "crypto",
-   "rule": "watch",
-   "entry": 0.04832,
-   "stop": 0.04689,
-   "target": 0.05117,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "ETC-USD",
-   "kind": "crypto",
-   "rule": "watch",
-   "entry": 4.912,
-   "stop": 4.764,
-   "target": 5.207,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "BTC-USD",
-   "kind": "crypto",
-   "rule": "watch",
-   "entry": 51642.8,
-   "stop": 50314.74,
-   "target": 54298.93,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "ADA-USD",
-   "kind": "crypto",
-   "rule": "watch",
-   "entry": 0.13139,
-   "stop": 0.12722,
-   "target": 0.13973,
-   "since": "2026-12-31T20:27+03:00",
+   "stop": 0.2859,
+   "target": 0.2899,
+   "since": "2026-12-31T23:59+03:00",
    "status": "open"
   },
   {
@@ -326,9 +136,49 @@
    "kind": "crypto",
    "rule": "watch",
    "entry": 0.4652,
-   "stop": 0.44883,
-   "target": 0.49795,
-   "since": "2026-12-31T20:27+03:00",
+   "stop": 0.44893,
+   "target": 0.49775,
+   "since": "2026-12-31T23:59+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "BNB-USD",
+   "kind": "crypto",
+   "rule": "watch",
+   "entry": 478.4,
+   "stop": 468.882,
+   "target": 497.436,
+   "since": "2026-12-31T23:59+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "ETH-USD",
+   "kind": "crypto",
+   "rule": "watch",
+   "entry": 1655.52,
+   "stop": 1610.97,
+   "target": 1744.62,
+   "since": "2026-12-31T23:59+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "LTC-USD",
+   "kind": "crypto",
+   "rule": "watch",
+   "entry": 41.755,
+   "stop": 40.545,
+   "target": 44.175,
+   "since": "2026-12-31T23:59+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "BTC-USD",
+   "kind": "crypto",
+   "rule": "watch",
+   "entry": 51642.8,
+   "stop": 50316.69,
+   "target": 54295.02,
+   "since": "2026-12-31T23:59+03:00",
    "status": "open"
   },
   {
@@ -336,59 +186,19 @@
    "kind": "crypto",
    "rule": "watch",
    "entry": 0.7767,
-   "stop": 0.75745,
+   "stop": 0.75746,
    "target": 0.81519,
-   "since": "2026-12-31T20:27+03:00",
+   "since": "2026-12-31T23:59+03:00",
    "status": "open"
   },
   {
-   "symbol": "SOL-USD",
+   "symbol": "DOGE-USD",
    "kind": "crypto",
    "rule": "watch",
-   "entry": 62.94,
-   "stop": 61.061,
-   "target": 66.697,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "BCH-USD",
-   "kind": "crypto",
-   "rule": "watch",
-   "entry": 193.53,
-   "stop": 187.336,
-   "target": 205.917,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "NEAR-USD",
-   "kind": "crypto",
-   "rule": "watch",
-   "entry": 2.696,
-   "stop": 2.565,
-   "target": 2.958,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "ATOM-USD",
-   "kind": "crypto",
-   "rule": "watch",
-   "entry": 1.019,
-   "stop": 0.98306,
-   "target": 1.091,
-   "since": "2026-12-31T20:27+03:00",
-   "status": "open"
-  },
-  {
-   "symbol": "DOT-USD",
-   "kind": "crypto",
-   "rule": "watch",
-   "entry": 0.5552,
-   "stop": 0.53541,
-   "target": 0.59478,
-   "since": "2026-12-31T20:27+03:00",
+   "entry": 0.04832,
+   "stop": 0.04692,
+   "target": 0.05112,
+   "since": "2026-12-31T23:59+03:00",
    "status": "open"
   },
   {
@@ -396,9 +206,69 @@
    "kind": "crypto",
    "rule": "watch",
    "entry": 0.11232,
-   "stop": 0.10895,
-   "target": 0.11905,
-   "since": "2026-12-31T20:27+03:00",
+   "stop": 0.10897,
+   "target": 0.119,
+   "since": "2026-12-31T23:59+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "BCH-USD",
+   "kind": "crypto",
+   "rule": "watch",
+   "entry": 193.53,
+   "stop": 187.468,
+   "target": 205.654,
+   "since": "2026-12-31T23:59+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "SOL-USD",
+   "kind": "crypto",
+   "rule": "watch",
+   "entry": 62.94,
+   "stop": 61.101,
+   "target": 66.618,
+   "since": "2026-12-31T23:59+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "ADA-USD",
+   "kind": "crypto",
+   "rule": "watch",
+   "entry": 0.13139,
+   "stop": 0.1272,
+   "target": 0.13978,
+   "since": "2026-12-31T23:59+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "AVAX-USD",
+   "kind": "crypto",
+   "rule": "watch",
+   "entry": 5.839,
+   "stop": 5.669,
+   "target": 6.179,
+   "since": "2026-12-31T23:59+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "DOT-USD",
+   "kind": "crypto",
+   "rule": "watch",
+   "entry": 0.5552,
+   "stop": 0.53586,
+   "target": 0.59389,
+   "since": "2026-12-31T23:59+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "ETC-USD",
+   "kind": "crypto",
+   "rule": "watch",
+   "entry": 4.912,
+   "stop": 4.761,
+   "target": 5.214,
+   "since": "2026-12-31T23:59+03:00",
    "status": "open"
   },
   {
@@ -408,17 +278,17 @@
    "entry": 3.12e-06,
    "stop": 3.029e-06,
    "target": 3.301e-06,
-   "since": "2026-12-31T20:27+03:00",
+   "since": "2026-12-31T23:59+03:00",
    "status": "open"
   },
   {
-   "symbol": "AVAX-USD",
+   "symbol": "ATOM-USD",
    "kind": "crypto",
    "rule": "watch",
-   "entry": 5.839,
-   "stop": 5.666,
-   "target": 6.185,
-   "since": "2026-12-31T20:27+03:00",
+   "entry": 1.019,
+   "stop": 0.98329,
+   "target": 1.091,
+   "since": "2026-12-31T23:59+03:00",
    "status": "open"
   },
   {
@@ -426,9 +296,19 @@
    "kind": "crypto",
    "rule": "watch",
    "entry": 7.937,
-   "stop": 7.671,
-   "target": 8.469,
-   "since": "2026-12-31T20:27+03:00",
+   "stop": 7.672,
+   "target": 8.467,
+   "since": "2026-12-31T23:59+03:00",
+   "status": "open"
+  },
+  {
+   "symbol": "NEAR-USD",
+   "kind": "crypto",
+   "rule": "watch",
+   "entry": 2.696,
+   "stop": 2.565,
+   "target": 2.958,
+   "since": "2026-12-31T23:59+03:00",
    "status": "open"
   },
   {
@@ -436,9 +316,9 @@
    "kind": "crypto",
    "rule": "watch",
    "entry": 0.04701,
-   "stop": 0.04534,
-   "target": 0.05034,
-   "since": "2026-12-31T20:27+03:00",
+   "stop": 0.04535,
+   "target": 0.05033,
+   "since": "2026-12-31T23:59+03:00",
    "status": "open"
   }
  ]
