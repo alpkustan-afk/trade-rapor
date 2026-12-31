@@ -665,3 +665,6 @@
 {"symbol": "DXC", "event": "stop", "level": 14.685, "time": "30.12 21:25", "entry": 14.76, "stop": 14.685, "target": 14.91}
 {"symbol": "HPE", "event": "stop", "level": 49.57, "time": "30.12 20:35", "entry": 50.08, "stop": 49.57, "target": 51.1}
 {"symbol": "FIL-USD", "event": "triggered", "level": 0.453, "time": "31.12 03:00", "entry": 0.453, "stop": 0.4372, "target": 0.4846}
+{"symbol": "TRX-USD", "event": "triggered", "level": 0.28721, "time": "31.12 04:10", "entry": 0.28721, "stop": 0.28584, "target": 0.28994}
+{"symbol": "ETH-USD", "event": "triggered", "level": 1614.28, "time": "31.12 03:25", "entry": 1614.28, "stop": 1573.95, "target": 1694.94}
+{"symbol": "DOT-USD", "event": "triggered", "level": 0.547, "time": "31.12 03:35", "entry": 0.547, "stop": 0.52838, "target": 0.58425}
