@@ -1,6 +1,6 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-31T23:01:39Z",
+  "created_at": "2027-01-01T21:24:54Z",
   "mode": "daily",
   "as_of": "2026-12-31 close",
   "universe": 5894,
@@ -261,7 +261,7 @@
       ],
       "price": 85.97,
       "close_date": "2026-12-31",
-      "rsi": 56.9,
+      "rsi": 57.0,
       "volume": 4969375
     },
     {
