@@ -672,3 +672,5 @@
 {"symbol": "ETC-USD", "event": "triggered", "level": 4.897, "time": "31.12 17:00", "entry": 4.897, "stop": 4.759, "target": 5.173}
 {"symbol": "LTC-USD", "event": "stop", "level": 39.478, "time": "02.01 01:40", "entry": 40.568, "stop": 39.478, "target": 42.747}
 {"symbol": "XRP-USD", "event": "stop", "level": 0.73363, "time": "02.01 00:40", "entry": 0.7504, "stop": 0.73363, "target": 0.78393}
+{"symbol": "LTC-USD", "event": "stop", "level": 39.477, "time": "02.01 02:05", "entry": 40.568, "stop": 39.477, "target": 42.75}
+{"symbol": "XRP-USD", "event": "stop", "level": 0.73366, "time": "02.01 02:05", "entry": 0.7504, "stop": 0.73366, "target": 0.78388}
